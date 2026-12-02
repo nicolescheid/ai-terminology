@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-01T08:51:52.777Z",
+    "generatedAt": "2026-12-02T14:53:22.745Z",
     "unreadCount": 14,
-    "totalCount": 404,
+    "totalCount": 405,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -10464,7 +10464,7 @@
       "writtenAt": "2026-12-01T08:19:38.428Z",
       "runId": "76e5278b-f644-497f-99de-d13c02eac4dd",
       "phase": 1,
-      "status": "unread",
+      "status": "dismissed",
       "subject": "Lexi run paused: unread_notes_over_7d",
       "details": "13 Note(s) for Nicole have been unread for more than 7 days (oldest: 38d). Read or action them to resume publication.",
       "evidence": {
@@ -10475,6 +10475,29 @@
             "oldestUnreadAgeDays": 38,
             "oldestWrittenAt": "2026-10-23T21:00:16.038Z",
             "details": "13 Note(s) for Nicole have been unread for more than 7 days (oldest: 38d). Read or action them to resume publication."
+          }
+        ]
+      },
+      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally.",
+      "supersededByRunId": "27a48b5b-1c8d-40db-b8c7-b378c2cd6cf0"
+    },
+    {
+      "id": "228218fe20985376",
+      "type": "run_paused",
+      "writtenAt": "2026-12-02T14:53:22.745Z",
+      "runId": "27a48b5b-1c8d-40db-b8c7-b378c2cd6cf0",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Lexi run paused: unread_notes_over_7d",
+      "details": "13 Note(s) for Nicole have been unread for more than 7 days (oldest: 39d). Read or action them to resume publication.",
+      "evidence": {
+        "pauseReasons": [
+          {
+            "type": "unread_notes_over_7d",
+            "unreadCount": 13,
+            "oldestUnreadAgeDays": 39,
+            "oldestWrittenAt": "2026-10-23T21:00:16.038Z",
+            "details": "13 Note(s) for Nicole have been unread for more than 7 days (oldest: 39d). Read or action them to resume publication."
           }
         ]
       },
