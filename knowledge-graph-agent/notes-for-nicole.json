@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T19:19:26.496Z",
-    "unreadCount": 14,
+    "generatedAt": "2026-12-03T22:54:57.992Z",
+    "unreadCount": 13,
     "totalCount": 406,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
@@ -10510,7 +10510,7 @@
       "writtenAt": "2026-12-03T19:19:26.496Z",
       "runId": "f746d25f-ba4c-4d0b-816b-9a37621953ad",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Lexi run paused: unread_notes_over_7d",
       "details": "13 Note(s) for Nicole have been unread for more than 7 days (oldest: 40d). Read or action them to resume publication.",
       "evidence": {
@@ -10524,25 +10524,14 @@
           }
         ]
       },
-      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally."
+      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally.",
+      "readAt": "2026-12-03T22:54:57.992Z"
     }
   ],
   "usedLinks": {
-    "xUcGjGA8MWoX3w2N": "2026-10-17T03:37:05.523Z",
-    "QGS7nJf0kxo6km4Y": "2026-10-17T20:54:11.831Z",
-    "47h4QXe8ZI3BrDpb": "2026-10-19T03:51:23.943Z",
-    "y4ECWNCo_ZXGw8HF": "2026-10-19T22:50:58.878Z",
-    "KU29P4lkS3punBbZ": "2026-10-20T06:14:07.194Z",
-    "XFfFmMhtLtD-Li3r": "2026-10-21T22:03:30.565Z",
-    "VMAaMC5BdmwtYYsp": "2026-10-23T05:29:45.755Z",
-    "t7Rw36bug8BM3HVf": "2026-10-26T23:09:29.734Z",
-    "IyyvGjPhWzr-E5k2": "2026-10-28T23:19:41.154Z",
-    "uoTLhJ7PQvJwCvGE": "2026-10-31T00:06:48.961Z",
-    "KNpfAbfMhTEFrrU5": "2026-10-31T00:07:02.422Z",
-    "wPCbjBYLTmtPG696": "2026-11-03T01:52:16.287Z",
-    "i7XArLAni9_kbKkD": "2026-11-03T01:52:31.383Z",
     "67JIdL4MgFgSYfsp": "2026-11-07T02:19:21.812Z",
     "C8P02oVU-Ne_J9L9": "2026-11-08T23:09:15.536Z",
-    "IjQwYX9GQ2JHSlFE": "2026-11-11T00:27:54.149Z"
+    "IjQwYX9GQ2JHSlFE": "2026-11-11T00:27:54.149Z",
+    "TUe7Yyde6Md0PhYe": "2026-12-03T22:54:57.992Z"
   }
 }
