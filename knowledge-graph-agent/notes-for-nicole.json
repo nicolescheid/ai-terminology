@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T22:54:57.992Z",
-    "unreadCount": 13,
-    "totalCount": 406,
+    "generatedAt": "2026-12-05T00:38:29.901Z",
+    "unreadCount": 14,
+    "totalCount": 407,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -10526,6 +10526,28 @@
       },
       "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally.",
       "readAt": "2026-12-03T22:54:57.992Z"
+    },
+    {
+      "id": "9ce7f1e2ff9ba7e9",
+      "type": "run_paused",
+      "writtenAt": "2026-12-05T00:38:29.901Z",
+      "runId": "41273832-ae42-434c-9a8b-fea37d9785a6",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Lexi run paused: unread_notes_over_7d",
+      "details": "13 Note(s) for Nicole have been unread for more than 7 days (oldest: 42d). Read or action them to resume publication.",
+      "evidence": {
+        "pauseReasons": [
+          {
+            "type": "unread_notes_over_7d",
+            "unreadCount": 13,
+            "oldestUnreadAgeDays": 42,
+            "oldestWrittenAt": "2026-10-23T21:00:16.038Z",
+            "details": "13 Note(s) for Nicole have been unread for more than 7 days (oldest: 42d). Read or action them to resume publication."
+          }
+        ]
+      },
+      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally."
     }
   ],
   "usedLinks": {
