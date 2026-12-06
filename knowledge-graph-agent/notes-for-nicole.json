@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T00:37:39.344Z",
-    "unreadCount": 13,
+    "generatedAt": "2026-12-06T12:30:58.098Z",
+    "unreadCount": 0,
     "totalCount": 408,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
@@ -8816,7 +8816,7 @@
       "writtenAt": "2026-10-23T21:00:16.038Z",
       "runId": "c6ecfc6f-c4ef-416c-9ac1-1debe46599c2",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Offline Policy-Relative Difficulty'",
       "details": "The term 'Offline Policy-Relative Difficulty' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -8828,7 +8828,8 @@
         "sourceUrl": "https://huggingface.co/blog/microsoft/thinkingbox-training",
         "sourceLabel": "Hugging Face Blog"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "9882ed8ad0f226a9",
@@ -8836,7 +8837,7 @@
       "writtenAt": "2026-10-23T21:00:16.038Z",
       "runId": "c6ecfc6f-c4ef-416c-9ac1-1debe46599c2",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Speech-Native Training'",
       "details": "The term 'Speech-Native Training' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -8848,7 +8849,8 @@
         "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1017906/jack-dorsey-block-dessa-ai-voice-speech",
         "sourceLabel": "The Verge — AI"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "14a1343bf11650bc",
@@ -8856,7 +8858,7 @@
       "writtenAt": "2026-10-26T22:18:30.604Z",
       "runId": "00c2cf49-a823-43f4-b198-b4c992d37fb3",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Connectomics'",
       "details": "The term 'Connectomics' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -8868,7 +8870,8 @@
         "sourceUrl": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
         "sourceLabel": "Google AI Blog"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "6d8a1c0e271428ab",
@@ -9127,7 +9130,7 @@
       "writtenAt": "2026-10-29T22:27:01.225Z",
       "runId": "e0d176ff-b281-4ab7-a218-65241ffb95db",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Systems Engineering Approach to AI Safety'",
       "details": "The term 'Systems Engineering Approach to AI Safety' matches the contested-cluster pattern 'AI safety' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -9139,7 +9142,8 @@
         "sourceUrl": "https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/",
         "sourceLabel": "Stratechery"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "171538073965491e",
@@ -9864,7 +9868,7 @@
       "writtenAt": "2026-11-17T02:22:00.950Z",
       "runId": "92bfecd8-0757-4118-9782-9a19a2ecbcb0",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'lastweekin.ai' appears in 11 recent longlist entries",
       "details": "In the past 30 days, 11 longlist entries have at least one source from lastweekin.ai. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -9887,7 +9891,8 @@
         "recentEntryCount": 141
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "e666351c794e1002",
@@ -9895,7 +9900,7 @@
       "writtenAt": "2026-11-17T02:22:00.950Z",
       "runId": "92bfecd8-0757-4118-9782-9a19a2ecbcb0",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'normaltech.ai' appears in 4 recent longlist entries",
       "details": "In the past 30 days, 4 longlist entries have at least one source from normaltech.ai. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -9911,7 +9916,8 @@
         "recentEntryCount": 141
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "f1e623a476397b57",
@@ -9919,7 +9925,7 @@
       "writtenAt": "2026-11-17T02:22:00.950Z",
       "runId": "92bfecd8-0757-4118-9782-9a19a2ecbcb0",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'blog.google' appears in 8 recent longlist entries",
       "details": "In the past 30 days, 8 longlist entries have at least one source from blog.google. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -9939,7 +9945,8 @@
         "recentEntryCount": 141
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "6e097f23b00e93c5",
@@ -9947,7 +9954,7 @@
       "writtenAt": "2026-11-17T02:22:00.950Z",
       "runId": "92bfecd8-0757-4118-9782-9a19a2ecbcb0",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'simonwillison.net' appears in 16 recent longlist entries",
       "details": "In the past 30 days, 16 longlist entries have at least one source from simonwillison.net. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -9975,7 +9982,8 @@
         "recentEntryCount": 141
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "dbdc88658d1b56d1",
@@ -9983,7 +9991,7 @@
       "writtenAt": "2026-11-17T02:22:00.950Z",
       "runId": "92bfecd8-0757-4118-9782-9a19a2ecbcb0",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'theverge.com' appears in 33 recent longlist entries",
       "details": "In the past 30 days, 33 longlist entries have at least one source from theverge.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -10028,7 +10036,8 @@
         "recentEntryCount": 141
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "3be9f46953d05122",
@@ -10036,7 +10045,7 @@
       "writtenAt": "2026-11-17T02:22:00.950Z",
       "runId": "92bfecd8-0757-4118-9782-9a19a2ecbcb0",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'huggingface.co' appears in 39 recent longlist entries",
       "details": "In the past 30 days, 39 longlist entries have at least one source from huggingface.co. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -10087,7 +10096,8 @@
         "recentEntryCount": 141
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "b2b98dc46c262903",
@@ -10256,7 +10266,7 @@
       "writtenAt": "2026-11-24T04:13:33.447Z",
       "runId": "9808b73f-c269-43b2-9e82-38fcb2af5695",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'blog.google' appears in 3 recent longlist entries",
       "details": "In the past 30 days, 3 longlist entries have at least one source from blog.google. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -10271,7 +10281,8 @@
         "recentEntryCount": 57
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "cc15b6f636152c09",
@@ -10279,7 +10290,7 @@
       "writtenAt": "2026-11-24T04:13:33.447Z",
       "runId": "9808b73f-c269-43b2-9e82-38fcb2af5695",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'anthropic.com' appears in 2 recent longlist entries",
       "details": "In the past 30 days, 2 longlist entries have at least one source from anthropic.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -10293,7 +10304,8 @@
         "recentEntryCount": 57
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "26d3f2e67a844639",
@@ -10301,7 +10313,7 @@
       "writtenAt": "2026-11-24T04:13:33.447Z",
       "runId": "9808b73f-c269-43b2-9e82-38fcb2af5695",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'simonwillison.net' appears in 5 recent longlist entries",
       "details": "In the past 30 days, 5 longlist entries have at least one source from simonwillison.net. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -10318,7 +10330,8 @@
         "recentEntryCount": 57
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-06T12:30:58.098Z"
     },
     {
       "id": "9c56f5575dcc2030",
