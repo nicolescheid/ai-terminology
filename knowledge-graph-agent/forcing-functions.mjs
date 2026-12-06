@@ -45,6 +45,11 @@ export function detectGlobalPauseReasons(notes, config) {
       unreadCount: oldUnread.length,
       oldestUnreadAgeDays: ageDays,
       oldestWrittenAt,
+      // IDs of the notes driving the pause, so the paused-run email can
+      // include them in its signed "Mark these notes read" link. Without
+      // this, clicking that link only marks the run_paused notice read and
+      // the pause self-renews on the next run.
+      entryIds: oldUnread.map(n => n.id),
       details: `${oldUnread.length} Note(s) for Nicole have been unread for more than 7 days (oldest: ${ageDays}d). Read or action them to resume publication.`
     });
   }

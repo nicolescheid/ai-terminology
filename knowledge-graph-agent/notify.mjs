@@ -86,12 +86,18 @@ export function createNotifier({ token = process.env.LEXI_NOTIFY_TOKEN, endpoint
       }
       if (newNotes.length > 15) lines.push(`…and ${newNotes.length - 15} more on /manager.`);
       const unread = notes?.meta?.unreadCount ?? 0;
+      // When a pause is driven by old unread notes, the whole point of the
+      // mark-read button is to clear those — not just this run's own
+      // run_paused notice. Union both ID sets so one click can unpause.
+      const currentUnreadIds = newNotes.filter(n => n.status === "unread").map(n => n.id);
+      const pauseEntryIds = (pauseReasons || []).flatMap(r => Array.isArray(r.entryIds) ? r.entryIds : []);
+      const noteIds = [...new Set([...currentUnreadIds, ...pauseEntryIds])];
       return this.sendAlert({
         subject: paused ? `${runLabel}: paused` : `${runLabel}: ${newNotes.length} note${newNotes.length === 1 ? "" : "s"} for you`,
         intro: `${newNotes.length} new note(s), ${unread} unread in total. Unread notes older than 7 days pause my runs.`,
         lines,
         link: { href: DASHBOARD_URL, label: "Open /manager" },
-        noteIds: newNotes.filter(n => n.status === "unread").map(n => n.id)
+        noteIds
       });
     },
 
