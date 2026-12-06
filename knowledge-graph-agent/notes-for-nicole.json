@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T23:50:35.758Z",
-    "unreadCount": 14,
+    "generatedAt": "2026-12-06T00:37:39.344Z",
+    "unreadCount": 13,
     "totalCount": 408,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
@@ -10556,7 +10556,7 @@
       "writtenAt": "2026-12-05T23:50:35.758Z",
       "runId": "c3cf7bba-77d8-4de3-9bd4-8a3919a32d41",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Lexi run paused: unread_notes_over_7d",
       "details": "13 Note(s) for Nicole have been unread for more than 7 days (oldest: 43d). Read or action them to resume publication.",
       "evidence": {
@@ -10570,13 +10570,15 @@
           }
         ]
       },
-      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally."
+      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally.",
+      "readAt": "2026-12-06T00:37:39.344Z"
     }
   ],
   "usedLinks": {
     "67JIdL4MgFgSYfsp": "2026-11-07T02:19:21.812Z",
     "C8P02oVU-Ne_J9L9": "2026-11-08T23:09:15.536Z",
     "IjQwYX9GQ2JHSlFE": "2026-11-11T00:27:54.149Z",
-    "TUe7Yyde6Md0PhYe": "2026-12-03T22:54:57.992Z"
+    "TUe7Yyde6Md0PhYe": "2026-12-03T22:54:57.992Z",
+    "Vc0HjBU5KJ5RW_Wr": "2026-12-06T00:37:39.344Z"
   }
 }
