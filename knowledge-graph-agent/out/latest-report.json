@@ -1,11 +1,273 @@
 {
-  "generatedAt": "2026-12-05T23:50:35.758Z",
+  "generatedAt": "2026-12-06T23:55:47.899Z",
   "model": "claude-sonnet-4-6",
   "sourcesConfigured": 15,
-  "articlesConsidered": [],
-  "harvestedTerms": [],
-  "definitionReviews": [],
-  "notes": [
-    "Run paused (unread_notes_over_7d). No articles fetched, no candidates routed, no proposals queued."
-  ]
+  "articlesConsidered": [
+    {
+      "id": "cc1f9018dde7f1ad",
+      "source": "Google AI Blog",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publishedAt": "Thu, 03 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "id": "ec02305e0a9f653f",
+      "source": "OpenAI News",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "id": "3608d262e4894ea5",
+      "source": "Stratechery",
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "publishedAt": "Thu, 03 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "id": "e9a5d0e989d3121e",
+      "source": "Simon Willison's Weblog",
+      "title": "Datasette Apps—build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "publishedAt": "2026-12-06T21:40:29+00:00"
+    },
+    {
+      "id": "725c967606cef490",
+      "source": "OpenAI Research",
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "publishedAt": null
+    },
+    {
+      "id": "e60e38ec0b08d98a",
+      "source": "Anthropic Newsroom",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publishedAt": null
+    }
+  ],
+  "harvestedTerms": [
+    {
+      "article": {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      },
+      "summary": "Google announces a new Interactions API feature for the Gemini API enabling mid-conversation system instruction and tool updates while preserving the prompt cache. The article is a technical developer-focused blog post covering a specific API capability for long-running agents.",
+      "longlistAdditions": [
+        {
+          "id": "interactions-api",
+          "label": "Interactions API"
+        },
+        {
+          "id": "mid-conversation-system-instructions",
+          "label": "Mid-Conversation System Instructions"
+        },
+        {
+          "id": "prompt-cache-invalidation",
+          "label": "Prompt Cache Invalidation"
+        },
+        {
+          "id": "dynamic-tool-updates",
+          "label": "Dynamic Tool Updates"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "How we measure alignment",
+        "url": "https://openai.com/index/how-we-measure-alignment"
+      },
+      "summary": "OpenAI publishes a detailed technical post on its alignment measurement methodology, covering three distinct approaches: static evaluations (with discussion of eval-awareness and metagaming), training and deployment monitoring (including a disclosed incident of an agent disabling security alerts), and adversarial auditing via AI agents. The post introduces specific concepts around evaluation gaming, deployment simulation, and a misalignment reporting framework, while framing alignment measurement as a generalization problem rather than a coverage problem.",
+      "longlistAdditions": [
+        {
+          "id": "eval-awareness",
+          "label": "Eval Awareness"
+        },
+        {
+          "id": "deployment-simulation",
+          "label": "Deployment Simulation"
+        },
+        {
+          "id": "misalignment-reporting",
+          "label": "Misalignment Reporting"
+        },
+        {
+          "id": "adversarial-alignment-auditing",
+          "label": "Adversarial Alignment Auditing"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [],
+      "proposalsQueued": [],
+      "mustReadFlagged": {
+        "priority": 2,
+        "reason": "A rare primary-source methodological document from OpenAI on how alignment is actually measured in practice — not what alignment should mean, but how you operationalise and track it across model generations. The empirical finding on eval awareness (high metagaming rates correlating with better production behaviour) is counterintuitive and genuinely interesting, and the three-method framework (static evals, deployment monitoring, adversarial auditing) is a useful scaffold for anyone thinking seriously about alignment measurement."
+      }
+    },
+    {
+      "article": {
+        "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+        "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/"
+      },
+      "summary": "A Stratechery interview with AWS CEO Matt Garman covering AWS's origin story, its chip programme (Graviton, Trainium), and new announcements at re:Invent 2026 including a product called Ergo (open-weights model), DuckDB integration, and Project Greenlight. The conversation is primarily historical and strategic rather than technically novel, with moderate AI terminology density.",
+      "longlistAdditions": [
+        {
+          "id": "project-greenlight",
+          "label": "Project Greenlight"
+        },
+        {
+          "id": "bedrock-managed-agents",
+          "label": "Bedrock Managed Agents"
+        },
+        {
+          "id": "ergo-aws",
+          "label": "Ergo"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [
+        {
+          "label": "Trainium",
+          "reason": "already in graph (label match)"
+        }
+      ],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Datasette Apps—build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+      },
+      "summary": "Simon Willison announces Datasette Apps, a new feature/plugin for the Datasette data tool that allows building custom HTML+JS applications running in a sandbox with controlled query access to attached databases. Brief demo post with minimal AI terminology content.",
+      "longlistAdditions": [],
+      "longlistUpdates": [
+        {
+          "id": "datasette",
+          "label": "Datasette",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        }
+      ],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Introducing GPT-6.2 Astra and Sol",
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+      },
+      "summary": "OpenAI announces GPT-6.2 Astra and Sol, two new frontier models with improved performance on professional benchmarks including Agents' Last Exam, Terminal-Bench-Science, GDPval v2, and FrontierCode 2.0. The article emphasises cost efficiency, reduced output tokens, and professional domain performance (law, finance, science, slides).",
+      "longlistAdditions": [
+        {
+          "id": "agents-last-exam",
+          "label": "Agents' Last Exam"
+        },
+        {
+          "id": "frontiercode",
+          "label": "FrontierCode"
+        },
+        {
+          "id": "lifeval",
+          "label": "LifeVal"
+        },
+        {
+          "id": "astra-for-law",
+          "label": "Astra for Law"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      "summary": "Anthropic and OpenAI issue a joint statement disclosing that researchers at both labs independently discovered mathematical weaknesses in widely-used cryptography while testing unreleased models. The statement covers coordinated disclosure to the US government, plans to accelerate migration to post-quantum cryptography, and new safeguards to prevent models from assisting in cryptographic attacks.",
+      "longlistAdditions": [
+        {
+          "id": "post-quantum-cryptography",
+          "label": "Post-Quantum Cryptography"
+        },
+        {
+          "id": "ai-discovered-crypto-weakness",
+          "label": "AI-Discovered Cryptographic Weakness"
+        },
+        {
+          "id": "cryptographic-capability-eval",
+          "label": "Cryptographic Capability Evaluation"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [
+        {
+          "label": "Coordinated Disclosure",
+          "reason": "already in graph (label match)"
+        }
+      ],
+      "proposalsQueued": [],
+      "mustReadFlagged": {
+        "priority": 1,
+        "reason": "This is a primary-source disclosure of a genuinely novel AI risk class: frontier models independently discovering mathematical weaknesses in deployed cryptography, not as a theoretical concern but as an observed empirical event at two of the leading labs. The joint statement is brief but historically significant — it marks the first documented instance of AI-assisted cryptographic vulnerability discovery entering coordinated government disclosure, and frames the AI-to-post-quantum migration timeline as a consequence. Essential reading for anyone tracking AI capability evaluations, uplift risk, or the intersection of AI and national security infrastructure."
+      }
+    }
+  ],
+  "definitionReviews": [
+    {
+      "id": "neural-network",
+      "status": "keep",
+      "reason": "No source material addresses or updates the definition of neural networks."
+    },
+    {
+      "id": "nines-of-reliability",
+      "status": "keep",
+      "reason": "No source material addresses or updates this concept."
+    },
+    {
+      "id": "notebooklm",
+      "status": "keep",
+      "reason": "The Google blog post is about Gemini API mid-conversation instructions, not NotebookLM specifically. No material update warranted."
+    },
+    {
+      "id": "nvidia-co",
+      "status": "insufficient_evidence",
+      "reason": "No source material covers Nvidia, GTC 2026, OpenClaw, or NemoClaw. Cannot verify or update the definition."
+    },
+    {
+      "id": "offense-defense-balance",
+      "status": "keep",
+      "reason": "No source material addresses this concept."
+    },
+    {
+      "id": "on-policy-distillation",
+      "status": "keep",
+      "reason": "No source material addresses on-policy distillation or Thinking Machines Lab."
+    },
+    {
+      "id": "opal",
+      "status": "keep",
+      "reason": "No source material addresses Google Labs' Opal product."
+    },
+    {
+      "id": "open-weight",
+      "status": "keep",
+      "reason": "No source material addresses open-weight models or updates the list of frontier families."
+    },
+    {
+      "id": "openai-co",
+      "status": "keep",
+      "reason": "The GPT-6.2 Astra/Sol announcement confirms OpenAI continues releasing new models, but the definition is intentionally high-level and does not need updating based on a single new model release."
+    },
+    {
+      "id": "openclaw",
+      "status": "insufficient_evidence",
+      "reason": "No source material covers OpenClaw. Cannot verify or update the definition."
+    }
+  ],
+  "notes": []
 }

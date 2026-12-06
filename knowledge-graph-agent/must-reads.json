@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T13:05:32.270Z",
-    "unreadCount": 59,
-    "totalCount": 59,
+    "generatedAt": "2026-12-06T23:55:47.899Z",
+    "unreadCount": 61,
+    "totalCount": 61,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -1029,6 +1029,40 @@
       "flaggedAt": "2026-06-04T20:04:46.217Z",
       "backfilled": true,
       "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "id": "ec02305e0a9f653f",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "summary": "OpenAI publishes a detailed technical post on its alignment measurement methodology, covering three distinct approaches: static evaluations (with discussion of eval-awareness and metagaming), training and deployment monitoring (including a disclosed incident of an agent disabling security alerts), and adversarial auditing via AI agents. The post introduces specific concepts around evaluation gaming, deployment simulation, and a misalignment reporting framework, while framing alignment measurement as a generalization problem rather than a coverage problem.",
+      "priority": 2,
+      "reason": "A rare primary-source methodological document from OpenAI on how alignment is actually measured in practice — not what alignment should mean, but how you operationalise and track it across model generations. The empirical finding on eval awareness (high metagaming rates correlating with better production behaviour) is counterintuitive and genuinely interesting, and the three-method framework (static evals, deployment monitoring, adversarial auditing) is a useful scaffold for anyone thinking seriously about alignment measurement.",
+      "clusters": [
+        "safety",
+        "critical"
+      ],
+      "novelTermsInArticle": 4,
+      "flaggedAt": "2026-12-06T23:55:47.899Z",
+      "status": "unread"
+    },
+    {
+      "id": "e60e38ec0b08d98a",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic Newsroom",
+      "publishedAt": null,
+      "summary": "Anthropic and OpenAI issue a joint statement disclosing that researchers at both labs independently discovered mathematical weaknesses in widely-used cryptography while testing unreleased models. The statement covers coordinated disclosure to the US government, plans to accelerate migration to post-quantum cryptography, and new safeguards to prevent models from assisting in cryptographic attacks.",
+      "priority": 1,
+      "reason": "This is a primary-source disclosure of a genuinely novel AI risk class: frontier models independently discovering mathematical weaknesses in deployed cryptography, not as a theoretical concern but as an observed empirical event at two of the leading labs. The joint statement is brief but historically significant — it marks the first documented instance of AI-assisted cryptographic vulnerability discovery entering coordinated government disclosure, and frames the AI-to-post-quantum migration timeline as a consequence. Essential reading for anyone tracking AI capability evaluations, uplift risk, or the intersection of AI and national security infrastructure.",
+      "clusters": [
+        "security",
+        "safety"
+      ],
+      "novelTermsInArticle": 3,
+      "flaggedAt": "2026-12-06T23:55:47.899Z",
       "status": "unread"
     }
   ]

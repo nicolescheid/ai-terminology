@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-05T23:50:35.758Z",
-  "reviewCursor": 294,
+  "lastRunAt": "2026-12-06T23:55:47.899Z",
+  "reviewCursor": 304,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -1681,6 +1681,42 @@
       "title": "You can generate and edit Google Docs files directly in Gemini chats now",
       "publishedAt": "2026-10-29T14:45:31-04:00",
       "seenAt": "2026-10-29T22:27:01.225Z"
+    },
+    "cc1f9018dde7f1ad": {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "publishedAt": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "seenAt": "2026-12-06T23:55:47.899Z"
+    },
+    "ec02305e0a9f653f": {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "title": "How we measure alignment",
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "seenAt": "2026-12-06T23:55:47.899Z"
+    },
+    "3608d262e4894ea5": {
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "publishedAt": "Thu, 03 Dec 2026 11:00:00 +0000",
+      "seenAt": "2026-12-06T23:55:47.899Z"
+    },
+    "e9a5d0e989d3121e": {
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "title": "Datasette Apps—build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "publishedAt": "2026-12-06T21:40:29+00:00",
+      "seenAt": "2026-12-06T23:55:47.899Z"
+    },
+    "725c967606cef490": {
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "publishedAt": null,
+      "seenAt": "2026-12-06T23:55:47.899Z"
+    },
+    "e60e38ec0b08d98a": {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "publishedAt": null,
+      "seenAt": "2026-12-06T23:55:47.899Z"
     }
   },
   "nodeReviews": {
@@ -2315,29 +2351,29 @@
       "reason": "No source materially updates this definition. The Gemini Docs editing article is not about multimodality in the sense defined."
     },
     "nvidia-co": {
-      "lastReviewedAt": "2026-05-11T07:07:01.775Z",
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
       "status": "insufficient_evidence",
-      "reason": "No source material touches on Nvidia, GTC 2026, Jensen Huang, OpenClaw, or NemoClaw. Cannot verify or update the existing definition from these excerpts."
+      "reason": "No source material covers Nvidia, GTC 2026, OpenClaw, or NemoClaw. Cannot verify or update the definition."
     },
     "opal": {
-      "lastReviewedAt": "2026-05-11T07:07:01.775Z",
-      "status": "insufficient_evidence",
-      "reason": "None of the source excerpts mention Opal, Google Labs' no-code AI builder, or its agent step feature. No basis to update or challenge the existing definition."
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
+      "status": "keep",
+      "reason": "No source material addresses Google Labs' Opal product."
     },
     "open-weight": {
-      "lastReviewedAt": "2026-05-11T07:07:01.775Z",
-      "status": "insufficient_evidence",
-      "reason": "No source discusses open-weight models, their licensing, or the specific model families listed. Cannot update the definition from these excerpts."
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
+      "status": "keep",
+      "reason": "No source material addresses open-weight models or updates the list of frontier families."
     },
     "openai-co": {
-      "lastReviewedAt": "2026-05-11T07:07:01.775Z",
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
       "status": "keep",
-      "reason": "No source material contradicts or materially adds to the existing definition of OpenAI. The definition remains accurate based on available evidence."
+      "reason": "The GPT-6.2 Astra/Sol announcement confirms OpenAI continues releasing new models, but the definition is intentionally high-level and does not need updating based on a single new model release."
     },
     "openclaw": {
-      "lastReviewedAt": "2026-05-11T07:07:01.775Z",
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
       "status": "insufficient_evidence",
-      "reason": "No source excerpt covers OpenClaw, its features, or Jensen Huang's GTC 2026 remarks about it. Cannot verify or update the definition."
+      "reason": "No source material covers OpenClaw. Cannot verify or update the definition."
     },
     "openclaw-company": {
       "lastReviewedAt": "2026-05-11T07:07:01.775Z",
@@ -3190,9 +3226,29 @@
       "reason": "No source addresses neocloud providers. Definition stands."
     },
     "neural-network": {
-      "lastReviewedAt": "2026-10-29T22:27:01.225Z",
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
       "status": "keep",
-      "reason": "No source materially updates this foundational definition. Definition stands."
+      "reason": "No source material addresses or updates the definition of neural networks."
+    },
+    "nines-of-reliability": {
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
+      "status": "keep",
+      "reason": "No source material addresses or updates this concept."
+    },
+    "notebooklm": {
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
+      "status": "keep",
+      "reason": "The Google blog post is about Gemini API mid-conversation instructions, not NotebookLM specifically. No material update warranted."
+    },
+    "offense-defense-balance": {
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
+      "status": "keep",
+      "reason": "No source material addresses this concept."
+    },
+    "on-policy-distillation": {
+      "lastReviewedAt": "2026-12-06T23:55:47.899Z",
+      "status": "keep",
+      "reason": "No source material addresses on-policy distillation or Thinking Machines Lab."
     }
   }
 }

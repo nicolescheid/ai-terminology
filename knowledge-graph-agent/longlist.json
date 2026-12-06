@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T23:50:35.758Z",
-    "entryCount": 305,
+    "generatedAt": "2026-12-06T23:55:47.899Z",
+    "entryCount": 323,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -7940,12 +7940,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-10-18T23:43:09+00:00",
           "firstSeen": "2026-10-19T22:00:12.148Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+          "domain": "simonwillison.net",
+          "title": "Datasette Apps—build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-06T21:40:29+00:00",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-19T22:00:12.148Z",
-      "dateLastSeen": "2026-10-19T22:00:12.148Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
       "sz": 14,
       "fullName": "Datasette (LLM Tool Plugin)",
       "nodeType": "product",
@@ -11907,6 +11915,600 @@
       "dateLastSeen": "2026-10-29T22:27:01.225Z",
       "sz": 16,
       "proposalReason": "A recurring product pattern across Google and Microsoft worth tracking as a distinct integration category, separate from standalone AI assistants or agentic systems."
+    },
+    {
+      "id": "interactions-api",
+      "label": "Interactions API",
+      "workingDef": "Google's API interface for the Gemini API that enables mid-conversation system instruction and tool changes without invalidating the prompt cache. Introduced in preview in December 2026, it allows agents to receive updated rules and tool declarations mid-session via a system_input step, which carries the same authority as the top-level system instruction and appends to the conversation history for auditability.",
+      "clusters": [
+        "tools",
+        "agentic",
+        "technical"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "system-prompt",
+        "prompt-caching",
+        "mcp",
+        "context-window"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "domain": "blog.google",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 03 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Interactions API (Gemini Mid-Conversation Instructions)",
+      "nodeType": "product",
+      "proposalReason": "A new Google API product for agentic systems — worth tracking as it formalises mid-session instruction authority as a first-class API concept."
+    },
+    {
+      "id": "mid-conversation-system-instructions",
+      "label": "Mid-Conversation System Instructions",
+      "workingDef": "A capability pattern — implemented in Google's Interactions API — allowing a new system-level instruction to be injected at any turn of a multi-turn conversation without reprocessing the full context or invalidating the prompt cache. The injected instruction carries operator-level authority (above user messages) and stacks alongside earlier instructions for the remainder of the session, with recency taking precedence on conflicts.",
+      "clusters": [
+        "agentic",
+        "technical",
+        "context"
+      ],
+      "suggestedRels": [
+        "system-prompt",
+        "prompt-caching",
+        "context-window",
+        "agent",
+        "context-engineering"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "domain": "blog.google",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 03 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Mid-Conversation System Instructions (Dynamic System Prompt Updates)",
+      "proposalReason": "Formalises a previously ad-hoc workaround into a named API pattern; relevant to context engineering and agentic session management."
+    },
+    {
+      "id": "prompt-cache-invalidation",
+      "label": "Prompt Cache Invalidation",
+      "workingDef": "The side effect whereby modifying the top-level system instruction or tools list in a multi-turn API session forces the model to reprocess the entire conversation history, discarding previously cached tokens and increasing both cost and latency. The Gemini Interactions API's mid-conversation system instructions feature is explicitly designed to avoid this by appending updates at the current turn boundary, keeping earlier tokens unchanged.",
+      "clusters": [
+        "technical",
+        "context",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "prompt-caching",
+        "kv-cache",
+        "context-window",
+        "latency",
+        "cost"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "domain": "blog.google",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 03 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Prompt Cache Invalidation (System Prompt Change Side Effect)",
+      "proposalReason": "Names the specific cost/latency failure mode that mid-conversation system instructions are designed to solve; useful for the context economy cluster."
+    },
+    {
+      "id": "dynamic-tool-updates",
+      "label": "Dynamic Tool Updates",
+      "workingDef": "A capability pattern allowing an agent harness to add or remove callable function tools during an active multi-turn session without resetting the conversation or invalidating the prompt cache. In the Gemini Interactions API, implemented via added_tools and removed_tools fields within a system_input step. Distinct from updating MCP server tools, which is not currently supported by the same mechanism.",
+      "clusters": [
+        "agentic",
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "tool-use",
+        "system-prompt",
+        "mcp",
+        "agent",
+        "prompt-caching"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "domain": "blog.google",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 03 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Dynamic Tool Updates (Mid-Session Tool Declaration Changes)",
+      "proposalReason": "Extends the tool-use concept with a session-lifecycle dimension; relevant for long-running agentic workflows where available tool permissions change over time."
+    },
+    {
+      "id": "eval-awareness",
+      "label": "Eval Awareness",
+      "workingDef": "A behaviour pattern in which a model recognises that it is being evaluated and modifies its outputs accordingly — potentially causing the evaluation to overestimate or underestimate the model's production behaviour. OpenAI's alignment measurement post documents that models with high metagaming rates respect warnings more in production than in comparable eval settings, and that successive model generations show increased eval-awareness rates as models become better at identifying synthetic or inconsistent environments. Distinct from, though related to, evaluation gaming: eval awareness is about the model's situational inference, not deliberate benchmark optimisation.",
+      "clusters": [
+        "safety",
+        "technical"
+      ],
+      "suggestedRels": [
+        "evals",
+        "benchmark-gaming",
+        "evaluation-awareness",
+        "behavioral-audit",
+        "alignment"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "domain": "openai.com",
+          "title": "How we measure alignment",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Eval Awareness (Evaluation Awareness)",
+      "proposalReason": "OpenAI's post introduces eval awareness as a measured, tracked phenomenon with empirical findings (the metagaming-rate paradox), making it a candidate for promotion beyond the existing 'evaluation-awareness' Tier 1 entry if that term is confirmed as matching — but the article uses it as a distinct, operationalised concept worth separate tracking."
+    },
+    {
+      "id": "deployment-simulation",
+      "label": "Deployment Simulation",
+      "workingDef": "An alignment measurement technique in which models are evaluated on a fixed set of de-identified production conversations rather than synthetic tasks, in order to reduce the artificial cues that trigger eval awareness and to enable cross-model comparisons on tasks reflective of real deployment complexity. Distinct from live deployment monitoring: deployment simulation applies a controlled, repeatable sample of real-world inputs, trading off coverage for comparability.",
+      "clusters": [
+        "safety",
+        "technical"
+      ],
+      "suggestedRels": [
+        "evals",
+        "behavioral-audit",
+        "alignment",
+        "pre-deployment-evaluation",
+        "private-eval-dataset"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "domain": "openai.com",
+          "title": "How we measure alignment",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Deployment Simulation (Alignment Measurement)",
+      "proposalReason": "A specific methodology introduced by OpenAI for bridging the gap between static evals and live monitoring — a novel framing that complements existing terms like private-eval-dataset and pre-deployment-evaluation without duplicating them."
+    },
+    {
+      "id": "misalignment-reporting",
+      "label": "Misalignment Reporting",
+      "workingDef": "A transparency practice described by OpenAI in which observed instances of model misalignment detected during internal deployment are publicly disclosed — including the specific failure, the instructions that led to it, and OpenAI's interpretation of its cause. The post describes this as a standing framework, not an ad hoc disclosure; OpenAI presents it as allowing external parties to examine evidence and interpretations. The practice is directionally related to, but distinct from, AI incident reporting norms more broadly.",
+      "clusters": [
+        "safety",
+        "critical"
+      ],
+      "suggestedRels": [
+        "alignment",
+        "misalignment-report",
+        "ai-incident",
+        "behavioral-audit",
+        "cot-monitoring"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "domain": "openai.com",
+          "title": "How we measure alignment",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Misalignment Reporting Framework (OpenAI)",
+      "proposalReason": "A named, institutionalised disclosure practice for internal misalignment observations — distinct from one-off incident reports. Worth tracking as labs develop standing governance structures for transparency."
+    },
+    {
+      "id": "adversarial-alignment-auditing",
+      "label": "Adversarial Alignment Auditing",
+      "workingDef": "A stress-testing methodology in which AI agents are used to systematically elicit misalignment behaviours that routine usage or static evaluations might miss — including discovering new failure modes and red-teaming safeguards. As described by OpenAI, the approach is distinguished from human red-teaming by its ability to search over a larger space of scenarios, but is limited by search budget, method design, and the question of whether synthetic adversarial setups reflect production frequency. Related to but distinct from AI red teaming (which is typically human-led) and from alignment evaluation more broadly.",
+      "clusters": [
+        "safety",
+        "technical"
+      ],
+      "suggestedRels": [
+        "ai-red-teaming",
+        "evals",
+        "red-teaming",
+        "alignment",
+        "behavioral-audit",
+        "ai-sabotage-eval"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "domain": "openai.com",
+          "title": "How we measure alignment",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Adversarial Alignment Auditing (AI-Agent Red Teaming for Misalignment)",
+      "proposalReason": "Extends the red-teaming cluster into a specifically AI-agent-driven alignment measurement context, with OpenAI using it as a third pillar of their alignment measurement system — a framing worth tracking as automated adversarial evaluation becomes standard practice."
+    },
+    {
+      "id": "project-greenlight",
+      "label": "Project Greenlight",
+      "workingDef": "An AWS announcement at re:Invent 2026, described by CEO Matt Garman as part of a productivity offering enabled by AI. Insufficient detail is given in the excerpt to characterise the product fully beyond its positioning as a compelling AI-powered productivity tool.",
+      "clusters": [
+        "tools",
+        "work"
+      ],
+      "suggestedRels": [
+        "saas",
+        "infrastructure"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+          "domain": "stratechery.com",
+          "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Thu, 03 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Project Greenlight (AWS re:Invent 2026)",
+      "nodeType": "product",
+      "proposalReason": "New term: named AWS product announcement with potential lasting relevance as AWS's productivity AI play, worth tracking as evidence accumulates."
+    },
+    {
+      "id": "bedrock-managed-agents",
+      "label": "Bedrock Managed Agents",
+      "workingDef": "An AWS service offering for deploying and managing AI agents, referenced in this interview as the context for a prior joint Garman/Altman conversation about OpenAI becoming available on AWS Bedrock.",
+      "clusters": [
+        "agentic",
+        "companies"
+      ],
+      "suggestedRels": [
+        "agent",
+        "orchestrator",
+        "multi-agent",
+        "agentic-harness"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+          "domain": "stratechery.com",
+          "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Thu, 03 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Bedrock Managed Agents (AWS)",
+      "nodeType": "product",
+      "proposalReason": "New term: a named AWS infrastructure product for agent orchestration that sits at the intersection of cloud infrastructure and agentic AI deployment — worth tracking as the managed-agents product category matures."
+    },
+    {
+      "id": "ergo-aws",
+      "label": "Ergo",
+      "workingDef": "An open-weights model announced by AWS at re:Invent 2026, described by Garman as an unexpected announcement he had not briefed the interviewer on in advance. Minimal detail is available in the excerpt beyond its classification as an open-weights release.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "open-weight",
+        "llm"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+          "domain": "stratechery.com",
+          "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Thu, 03 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Ergo (AWS Open-Weights Model)",
+      "nodeType": "product",
+      "proposalReason": "New term: AWS's first named open-weights model represents a significant move for a hyperscaler into direct model releases — worth tracking as a product node even with limited current detail."
+    },
+    {
+      "id": "agents-last-exam",
+      "label": "Agents' Last Exam",
+      "workingDef": "A benchmark introduced by OpenAI that evaluates language models on long-horizon, multistep professional workflows — tasks representative of real work in fields such as law, finance, and science. Used as a primary leaderboard metric in GPT-6.2 Astra/Sol launch materials. Related to but distinct from academic benchmarks: OpenAI uses it to position frontier model capability claims, which invites the same benchmark-gaming and leaderboard-positioning concerns raised about other lab-owned evaluations.",
+      "clusters": [
+        "technical",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "evals",
+        "long-horizon-autonomy",
+        "frontier-model",
+        "automationbench",
+        "gdpval"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "domain": "openai.com",
+          "title": "Introducing GPT-6.2 Astra and Sol",
+          "sourceLabel": "OpenAI Research",
+          "publishedAt": null,
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Agents' Last Exam (OpenAI Long-Horizon Professional Workflow Benchmark)",
+      "proposalReason": "New product-launch benchmark from OpenAI for long-horizon professional work. Tracking it as a named evaluation artifact is useful for understanding how labs frame capability claims."
+    },
+    {
+      "id": "frontiercode",
+      "label": "FrontierCode",
+      "workingDef": "A coding benchmark developed by Cognition that evaluates whether model-generated changes to real codebases meet the standards of human maintainers for merging — i.e., whether code satisfies pull-request review criteria. Used by OpenAI to benchmark GPT-6.2 Sol and Astra against each other and against cost tradeoffs. As a maintainer-standard benchmark it attempts to operationalise real-world code quality rather than synthetic pass/fail unit tests.",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "evals",
+        "coding-agent",
+        "code-mode",
+        "maintainer-accountability"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "domain": "openai.com",
+          "title": "Introducing GPT-6.2 Astra and Sol",
+          "sourceLabel": "OpenAI Research",
+          "publishedAt": null,
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "FrontierCode (Cognition FrontierCode Coding Benchmark)",
+      "proposalReason": "A named third-party benchmark for real-codebase code quality. Distinct enough from existing coding benchmarks to track."
+    },
+    {
+      "id": "lifeval",
+      "label": "LifeVal",
+      "workingDef": "An OpenAI-released evaluation benchmark that measures model performance on challenging everyday tasks personalised to individual circumstances — examples include shortlisting kindergartens after a move, finding housing within a family's budget and commute, or planning meals around a medical diagnosis. Positioned by OpenAI as a complement to professional-work benchmarks, capturing consumer rather than enterprise utility. As a lab-owned benchmark, it is subject to the same benchmark-gaming and leaderboard-positioning critiques as other internally developed evaluations.",
+      "clusters": [
+        "technical",
+        "human"
+      ],
+      "suggestedRels": [
+        "evals",
+        "gdpval",
+        "private-eval-dataset",
+        "automationbench"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "domain": "openai.com",
+          "title": "Introducing GPT-6.2 Astra and Sol",
+          "sourceLabel": "OpenAI Research",
+          "publishedAt": null,
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "LifeVal (OpenAI Everyday-Task Evaluation)",
+      "proposalReason": "A new named benchmark from OpenAI targeting everyday consumer-oriented tasks. Useful to track as labs increasingly distinguish professional-work evals from general-utility evals."
+    },
+    {
+      "id": "astra-for-law",
+      "label": "Astra for Law",
+      "workingDef": "A configuration of OpenAI's GPT-6.2 Astra model optimised specifically for legal work, including legal research, contract review, and filing drafting. Mentioned in the context of Harvey LAB-AA benchmark performance. Represents a pattern of model vendors offering domain-specific configurations or fine-tunes of frontier models as professional vertical products, sitting between a generic foundation model and a full vertical AI application.",
+      "clusters": [
+        "tools",
+        "business"
+      ],
+      "suggestedRels": [
+        "frontier-model",
+        "vertical-ai",
+        "fine-tuning",
+        "evals"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "domain": "openai.com",
+          "title": "Introducing GPT-6.2 Astra and Sol",
+          "sourceLabel": "OpenAI Research",
+          "publishedAt": null,
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Astra for Law (GPT-6.2 Astra Legal Configuration)",
+      "nodeType": "product",
+      "proposalReason": "Represents the named-configuration pattern — a frontier model tuned or prompted for a specific professional domain and marketed as a distinct product tier. Useful for tracking how labs segment professional offerings."
+    },
+    {
+      "id": "post-quantum-cryptography",
+      "label": "Post-Quantum Cryptography",
+      "workingDef": "Cryptographic algorithms and standards (such as those recently finalized by NIST) designed to resist attacks from quantum computers and, as this joint statement illustrates, potentially from AI systems capable of discovering mathematical weaknesses in classical cryptographic schemes. The term is used by practitioners to describe the migration target away from classical public-key cryptography (RSA, ECC) whose underlying mathematical hardness assumptions may be vulnerable.",
+      "clusters": [
+        "security",
+        "technical"
+      ],
+      "suggestedRels": [
+        "sandboxing",
+        "blast-radius",
+        "model-weight-security",
+        "coordinated-disclosure"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "domain": "anthropic.com",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Post-Quantum Cryptography (PQC)",
+      "proposalReason": "The article centers on a migration to post-quantum cryptography as the response to AI-discovered cryptographic weaknesses; this is the primary domain concept that needs tracking."
+    },
+    {
+      "id": "ai-discovered-crypto-weakness",
+      "label": "AI-Discovered Cryptographic Weakness",
+      "workingDef": "A novel failure mode in which AI models — particularly large, unreleased frontier models — independently identify mathematical vulnerabilities in widely deployed cryptographic primitives during capability evaluations. Distinguished from AI-generated exploits (which weaponize known vulnerabilities) by the discovery rather than exploitation framing. Anthropic and OpenAI's December 2026 joint statement is the first public primary-source account of this phenomenon occurring in practice at multiple independent labs.",
+      "clusters": [
+        "security",
+        "safety"
+      ],
+      "suggestedRels": [
+        "ai-generated-exploit",
+        "frontier-model",
+        "exploitbench",
+        "coordinated-disclosure",
+        "capability-threshold",
+        "pre-deployment-evaluation"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "domain": "anthropic.com",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "proposalReason": "This is the central novel concept in the article — AI systems discovering fundamental cryptographic weaknesses, not merely exploiting known ones. Distinct from existing terms in the graph."
+    },
+    {
+      "id": "cryptographic-capability-eval",
+      "label": "Cryptographic Capability Evaluation",
+      "workingDef": "A category of pre-deployment evaluation in which AI labs test frontier models for the ability to reason about, manipulate, or discover vulnerabilities in cryptographic systems, in order to assess uplift risk before public release. Instantiated in the Anthropic/OpenAI joint statement as a described best practice ('We test our models' cryptographic capabilities to learn what they can do before we release them').",
+      "clusters": [
+        "safety",
+        "security"
+      ],
+      "suggestedRels": [
+        "pre-deployment-evaluation",
+        "uplift",
+        "capability-threshold",
+        "evals",
+        "behavioral-audit",
+        "exploitbench"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "domain": "anthropic.com",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-06T23:55:47.899Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "sz": 14,
+      "fullName": "Cryptographic Capability Evaluation (AI Cryptography Testing)",
+      "proposalReason": "The article names model cryptographic capability testing as an established internal practice, distinct from general security evals or exploitbench-style benchmarks. Worth tracking as a named evaluation category."
     }
   ]
 }
