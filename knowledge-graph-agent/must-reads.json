@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T23:50:35.758Z",
-    "unreadCount": 36,
-    "totalCount": 36,
+    "generatedAt": "2026-12-06T13:05:32.270Z",
+    "unreadCount": 59,
+    "totalCount": 59,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -615,6 +615,420 @@
       ],
       "novelTermsInArticle": 1,
       "flaggedAt": "2026-10-29T22:27:01.225Z",
+      "status": "unread"
+    },
+    {
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "source": "Anthropic Newsroom",
+      "publishedAt": null,
+      "summary": "Anthropic's filing of an S-1 with the SEC as a Public Benefit Corporation, with a statutory duty to balance shareholder interests against the mission of AI safety and long-term benefit to humanity.",
+      "priority": 1,
+      "reason": "A primary source on one of the defining governance experiments in AI — a PBC frontier lab testing in public markets whether mission duty can withstand fiduciary pressure. Essential reading for anyone tracking AI corporate governance vocabulary.",
+      "clusters": [
+        "business",
+        "critical"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-27T21:49:48.879Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "AI Is Thriving at Capital One | Thomas H. Davenport and Randy Bean",
+      "url": "https://sloanreview.mit.edu/article/ai-is-thriving-at-capital-one/",
+      "source": "MIT Sloan Management Review",
+      "publishedAt": "Wed, 28 Oct 2026 11:00:15 +0000",
+      "summary": "Thomas Davenport and Randy Bean's close study of Capital One's enterprise AI practice, surfacing the organizational scaffolding (information-based strategy, dedicated agent roles) behind productive deployment rather than the usual capability demos.",
+      "priority": 1,
+      "reason": "A rare rigorous case study of AI at scale in a regulated industry. Introduces concrete organizational vocabulary — call summarization agents, intelligent compliance assistants — that other large enterprises will adopt. Davenport's analysis is editorial, not promotional.",
+      "clusters": [
+        "work",
+        "business"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-28T22:11:47.310Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Investing in the public benefit",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "source": "Anthropic Newsroom",
+      "publishedAt": null,
+      "summary": "Anthropic's launch of a Public Benefit Fund financed by equity donation and valuation-milestone giving, designed to redirect a portion of financial upside toward public-benefit causes as the company's valuation grows.",
+      "priority": 2,
+      "reason": "Introduces several new terms (Public Benefit Fund, Equity Donation Match, Valuation-Milestone Giving) that formalise a growing pattern of lab-aligned philanthropy. Worth reading alongside the S-1 filing as companion governance moves.",
+      "clusters": [
+        "business",
+        "landscape"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-18T20:07:14.716Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Preparing for the 2026 US midterms",
+      "url": "https://www.anthropic.com/news/2026-us-midterms",
+      "source": "Anthropic Newsroom",
+      "publishedAt": null,
+      "summary": "Anthropic's pre-election policy post describing how Claude is tuned for political evenhandedness around the 2026 US midterms, with specific evaluations and the Anthropic Insights newsletter as public accountability surface.",
+      "priority": 2,
+      "reason": "Primary-source documentation of a frontier lab's election-integrity playbook. The 'political evenhandedness evaluation' framing will become a reference point for other labs' approaches.",
+      "clusters": [
+        "safety",
+        "critical"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-17T20:08:54.682Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Expanding the Cyber Verification Program",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "source": "Anthropic Newsroom",
+      "publishedAt": null,
+      "summary": "An expansion of Anthropic's Cyber Verification Program with a dedicated benchmark (CyScenarioBench) and an Enterprise Frontier Safeguards package, aimed at letting enterprise customers verify security claims about agent behaviour.",
+      "priority": 2,
+      "reason": "A substantive addition to the enterprise-safety vocabulary — verification programs are the mechanism by which abstract safety claims become contract-grade. The benchmark name itself is worth tracking.",
+      "clusters": [
+        "security",
+        "safety"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-16T07:47:38.193Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Introducing Claude Opus 4.7",
+      "url": "https://www.anthropic.com/news/claude-opus-4-7",
+      "source": "Anthropic Newsroom",
+      "publishedAt": null,
+      "summary": "The launch post for Claude Opus 4.7, foregrounding Self-Verification and Differential Capability Reduction as the two main capability-and-safety framings for the release.",
+      "priority": 2,
+      "reason": "Primary source on two terms — Self-Verification and Differential Capability Reduction — that are likely to anchor subsequent discussions of agentic safety. The framing matters; this is where the vocabulary enters the discourse.",
+      "clusters": [
+        "models",
+        "safety"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-04-26T22:40:25.832Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Anthropic S-1, The Cost of Compute, Who Is Paying?",
+      "url": "https://stratechery.com/2026/anthropic-s-1-the-cost-of-compute-who-is-paying/",
+      "source": "Stratechery",
+      "publishedAt": "Tue, 27 Oct 2026 10:32:57 +0000",
+      "summary": "Ben Thompson's analysis of the Anthropic S-1, foregrounding Investor Dilution Risk as the quietly central number in frontier-lab economics once compute costs are honestly accounted for.",
+      "priority": 2,
+      "reason": "Thompson reads the S-1 with his usual attention to who-pays flows. 'Investor Dilution Risk' as a term lands precisely because the S-1 itself forces the conversation into the open — a framing that will outlast this particular filing.",
+      "clusters": [
+        "business",
+        "landscape"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-27T21:49:48.879Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "2026.43: A New Era",
+      "url": "https://stratechery.com/2026/a-new-era/",
+      "source": "Stratechery",
+      "publishedAt": "Fri, 23 Oct 2026 17:00:00 +0000",
+      "summary": "Thompson's weekly essay reframing late-October 2026 as the beginning of a new AI era, tracing Aggregator Theory into agentic distribution and setting Muse Spark Open against the broader platform economics.",
+      "priority": 2,
+      "reason": "A landscape-level synthesis from one of tech's most durable framings (Aggregator Theory). When Thompson declares a 'new era', it tends to travel; this is the place to read the argument first-hand rather than in secondary summaries.",
+      "clusters": [
+        "business",
+        "landscape"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-23T21:00:16.038Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Muse Spark Open, Meta + Apple, Thin and Thick",
+      "url": "https://stratechery.com/2026/muse-spark-open-meta-apple-thin-and-thick/",
+      "source": "Stratechery",
+      "publishedAt": "Tue, 20 Oct 2026 10:00:00 +0000",
+      "summary": "An analysis of Muse Spark Open's open-weights release alongside the Meta/Apple strategic positioning, developing a 'thin vs. thick' distinction for how AI capabilities get bundled into platforms.",
+      "priority": 2,
+      "reason": "The thin/thick framing is the kind of vocabulary Stratechery readers export into product and strategy discussions. Short, portable, and testable against real releases.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-20T21:15:51.629Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "GPT-6.1 Terra",
+      "url": "https://simonwillison.net/2026/Oct/26/gpt-61-terra/",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-10-26T23:53:07+00:00",
+      "summary": "Simon Willison's hands-on notes on GPT-6.1 Terra, placing it in the Sol/Luna/Terra lineage and testing claims against his own benchmarks rather than the launch material.",
+      "priority": 2,
+      "reason": "Willison is the best public shortcut to understanding what a new frontier model actually does, as distinct from what the launch post says it does. This piece anchors the Terra terminology in observed behaviour.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-27T23:23:32.187Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Introducing Kimi K3.1 Pro",
+      "url": "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-10-23T19:40:54+00:00",
+      "summary": "An introduction to Kimi K3.1 Pro from Moonshot AI, with Willison's usual field-tested walkthrough of what the model can and cannot do, and how it compares to Claude Fable 5.1.",
+      "priority": 2,
+      "reason": "A useful entry point into the non-Western frontier model landscape — Moonshot is worth tracking and K3.1 Pro's benchmarks warrant attention. Willison's framing is the clearest short read in English.",
+      "clusters": [
+        "models",
+        "landscape"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-23T21:00:16.038Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Battle Drones—a vibe coded RTS with audio-based multiplayer",
+      "url": "https://simonwillison.net/2026/Oct/20/battledrones/",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-10-20T19:34:19+00:00",
+      "summary": "Willison's write-up of BattleDrones, a 'vibe coded' real-time strategy game whose multiplayer sync uses audio rather than network state, demonstrating Ultracode Mode and an AI-vs-AI mode as applied patterns.",
+      "priority": 2,
+      "reason": "A small, concrete demonstration of several new terms (Ultracode Mode, Audio-Based State Synchronization, AI vs. AI Mode) in actual working software. Shows what vibe-coded agentic development produces in the wild.",
+      "clusters": [
+        "agentic",
+        "tools"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-20T21:15:51.629Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "A quote from Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
+      "url": "https://simonwillison.net/2026/Oct/16/code-review/",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-10-16T22:06:37+00:00",
+      "summary": "Willison's collation of quotes from Addy Osmani, Morgan Westlee Lunt, and Qing Wang on the dissolution of the code-review gate in AI-assisted workflows — Continuous Code Review as the emerging replacement.",
+      "priority": 2,
+      "reason": "A short but important piece of work-practice vocabulary. 'Review-Gate Dissolution' and 'Continuous Code Review' name the shift happening in engineering teams right now; this is the canonical citation.",
+      "clusters": [
+        "agentic",
+        "work"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-17T20:08:54.682Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "A quote from Andreas Kling",
+      "url": "https://simonwillison.net/2026/Jun/5/andreas-kling/#atom-everything",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-06-05T11:10:05+00:00",
+      "summary": "A quote from Andreas Kling introducing Effort-as-Proxy Collapse — the idea that evaluating work by visible effort stops functioning once AI makes the effort invisible.",
+      "priority": 2,
+      "reason": "One of the sharpest short framings of the year. 'Effort-as-Proxy Collapse' names something a lot of managers and writers have been feeling but couldn't articulate. Worth internalising as vocabulary.",
+      "clusters": [
+        "critical",
+        "work"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-06-05T19:53:16.670Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "  Why Data Modeling Is Not Enough",
+      "url": "https://sloanreview.mit.edu/article/why-data-modeling-is-not-enough/",
+      "source": "MIT Sloan Management Review",
+      "publishedAt": "Mon, 19 Oct 2026 11:00:59 +0000",
+      "summary": "A Sloan essay arguing that data modeling alone cannot close the gap between analytical outputs and operational decisions, and proposing Decision Modeling and Decision Science as the next-layer practice.",
+      "priority": 2,
+      "reason": "A clean articulation of the Data Science Disconnect problem. The Decision Modeling vocabulary is useful anywhere analytics teams keep delivering models that don't change decisions.",
+      "clusters": [
+        "work",
+        "business"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-22T00:10:59.785Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "  The Hidden Upside of Tech Challenges",
+      "url": "https://sloanreview.mit.edu/article/the-hidden-upside-of-tech-challenges/",
+      "source": "MIT Sloan Management Review",
+      "publishedAt": "Wed, 21 Oct 2026 11:00:48 +0000",
+      "summary": "A Sloan piece drawing on stress research to distinguish Technology Hindrance from Technology Challenge, arguing that only the latter produces growth and that most AI rollouts default to hindrance.",
+      "priority": 3,
+      "reason": "A useful distinction for anyone rolling out AI tooling in a workplace. The Technostress / Hindrance-vs-Challenge framing is operationalisable.",
+      "clusters": [
+        "work",
+        "human"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-21T22:03:58.255Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "  Is HR Tech Undermining Your Strategy?",
+      "url": "https://sloanreview.mit.edu/article/is-hr-tech-undermining-your-strategy/",
+      "source": "MIT Sloan Management Review",
+      "publishedAt": "Mon, 26 Oct 2026 11:00:29 +0000",
+      "summary": "A critical read of the HR Tech Stack, naming the Accumulation Trap and the Vendor Default Problem as structural failure modes that quietly re-shape strategy around what tools can do.",
+      "priority": 3,
+      "reason": "Generalises beyond HR: the Vendor Default Problem is a useful lens on any domain where tools are chosen before the underlying work is understood.",
+      "clusters": [
+        "tools",
+        "business"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-26T22:18:30.604Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "  What Interruptions Say About Your Organizational Culture",
+      "url": "https://sloanreview.mit.edu/article/what-interruptions-say-about-your-organizational-culture/",
+      "source": "MIT Sloan Management Review",
+      "publishedAt": "Tue, 27 Oct 2026 11:00:35 +0000",
+      "summary": "A Sloan analysis reframing workplace interruptions as a cultural diagnostic rather than individual rudeness, touching on Microaggression (Workplace) and Psychological Ownership as adjacent concepts.",
+      "priority": 3,
+      "reason": "Not AI-specific, but the diagnostic framing is portable to AI-assistant workflows, where interruption patterns are being reshaped by always-available agents.",
+      "clusters": [
+        "human",
+        "work"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-27T23:23:32.187Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "GitHub Octoverse 2026",
+      "url": "https://simonwillison.net/2026/Oct/28/github-octoverse-2026/",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-10-28T16:45:23+00:00",
+      "summary": "Willison's read of the GitHub Octoverse 2026 report, surfacing Multilingual Embedding Model and LLM-Based Geographic Classification as two of the more interesting underlying technical patterns in the data.",
+      "priority": 3,
+      "reason": "Octoverse is one of the best datasets we get on how software development is actually changing. Willison's extraction is the efficient way to read it.",
+      "clusters": [
+        "technical",
+        "landscape"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-28T22:11:47.310Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "A quote from Boris Mann",
+      "url": "https://simonwillison.net/2026/May/13/boris-mann/#atom-everything",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-05-13T16:15:50+00:00",
+      "summary": "A short quote from Boris Mann naming the Agent Count Fallacy — the tendency to measure agentic systems by how many agents they deploy rather than what the agents accomplish.",
+      "priority": 3,
+      "reason": "Compact framing against a very common evaluation mistake. Useful vocabulary when reading agent-count-heavy launch material.",
+      "clusters": [
+        "critical",
+        "agentic"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-05-13T19:53:32.068Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "A quote from New York Times Editors’ Note",
+      "url": "https://simonwillison.net/2026/May/10/new-york-times-editors-note/#atom-everything",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-05-10T23:58:49+00:00",
+      "summary": "Willison's reproduction of a NYT editors' note acknowledging an AI-generated quotation error in a published piece, with his commentary on the AI-Generated Quotation Error pattern.",
+      "priority": 3,
+      "reason": "A small artefact that captures a specific failure mode newsrooms will keep tripping on. Worth having the canonical reference when the pattern recurs.",
+      "clusters": [
+        "critical",
+        "human"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-05-11T07:07:01.775Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation",
+      "url": "https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts",
+      "source": "Last Week in AI",
+      "publishedAt": "Fri, 09 Oct 2026 05:06:58 GMT",
+      "summary": "LWiAI issue 346, covering SynthID deployment developments, Preparedness Framework updates, and what the hosts term Trial-and-Error Release Culture across the major labs.",
+      "priority": 3,
+      "reason": "LWiAI remains the best weekly synthesis of what actually happened across labs, with enough editorial sharpness to be worth reading over the primary announcements.",
+      "clusters": [
+        "safety",
+        "landscape"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-10-20T21:15:51.629Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
+      "status": "unread"
+    },
+    {
+      "title": "Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-3-5-content-safety",
+      "source": "Hugging Face Blog",
+      "publishedAt": "Thu, 04 Jun 2026 18:57:45 GMT",
+      "summary": "NVIDIA's release post for Nemotron 3.5 Content Safety, foregrounding Custom Policy Enforcement and the exposure of Safety Reasoning Traces as the design departure from previous content classifiers.",
+      "priority": 3,
+      "reason": "Content-safety classifiers tend to be black boxes; exposing a reasoning trace is a nontrivial shift and worth tracking as a design pattern other vendors may follow.",
+      "clusters": [
+        "safety",
+        "business"
+      ],
+      "novelTermsInArticle": 0,
+      "flaggedAt": "2026-06-04T20:04:46.217Z",
+      "backfilled": true,
+      "backfilledAt": "2026-12-06T13:05:32.270Z",
       "status": "unread"
     }
   ]
