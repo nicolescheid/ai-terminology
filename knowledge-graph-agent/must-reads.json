@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T23:55:47.899Z",
-    "unreadCount": 61,
-    "totalCount": 61,
+    "generatedAt": "2026-12-08T05:58:14.013Z",
+    "unreadCount": 63,
+    "totalCount": 63,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -1063,6 +1063,40 @@
       ],
       "novelTermsInArticle": 3,
       "flaggedAt": "2026-12-06T23:55:47.899Z",
+      "status": "unread"
+    },
+    {
+      "id": "72a4eecaea05f3d5",
+      "title": "The missing quadrant in responses to AI",
+      "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+      "source": "AI Snake Oil",
+      "publishedAt": "Tue, 10 Nov 2026 18:37:42 GMT",
+      "summary": "Kapoor, Bommasani, and Narayanan announce STABL, a non-profit research lab occupying what they call the missing quadrant in AI discourse — taking both AI's transformative potential and downstream societal bottlenecks seriously. The piece introduces a 2×2 framing that maps technological determinism against status-quo preservation, argues for resilience over alignment-only risk portfolios, and sets out four research directions including empirical RSI measurement, open-ended agent evaluation (CRUX), and institutional reform.",
+      "priority": 1,
+      "reason": "A rare piece that maps the entire intellectual landscape of AI discourse with a crisp 2×2 framework, then argues credibly for a neglected quadrant — one that takes AI seriously without falling into either determinism or conservatism. From the authors of AI Snake Oil, this reads as a genuine research manifesto, not advocacy, and the CRUX evaluation findings on agent RSI capability are primary-source data worth knowing.",
+      "clusters": [
+        "critical",
+        "landscape"
+      ],
+      "novelTermsInArticle": 2,
+      "flaggedAt": "2026-12-08T05:58:14.013Z",
+      "status": "unread"
+    },
+    {
+      "id": "819f28e69b8a52d5",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "summary": "OpenAI and Anthropic issued a joint statement disclosing that their researchers independently discovered mathematical weaknesses in widely-used cryptographic systems while testing unreleased models. The findings were reported to the US government, do not affect NIST post-quantum standards, and both companies are accelerating their migration to post-quantum cryptography ahead of schedule. The article touches on AI-discovered cryptographic weaknesses, post-quantum cryptography migration, and coordinated disclosure practices.",
+      "priority": 1,
+      "reason": "A joint statement from OpenAI and Anthropic disclosing that their models independently discovered weaknesses in real-world cryptographic mathematics — and that this triggered accelerated PQC migration and government coordination — is a genuinely significant primary source document. It is the clearest public evidence so far that frontier AI capability evaluation is reaching into classical cryptanalysis, with direct implications for how labs think about pre-deployment testing, offense-defense balance, and coordinated disclosure. Short, dense, and consequential.",
+      "clusters": [
+        "security",
+        "safety"
+      ],
+      "novelTermsInArticle": 1,
+      "flaggedAt": "2026-12-08T05:58:14.013Z",
       "status": "unread"
     }
   ]

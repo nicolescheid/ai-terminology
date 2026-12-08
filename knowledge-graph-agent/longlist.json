@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T23:55:47.899Z",
-    "entryCount": 323,
+    "generatedAt": "2026-12-08T05:58:14.013Z",
+    "entryCount": 329,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -4047,12 +4047,20 @@
           "sourceLabel": "AI Snake Oil",
           "publishedAt": "Thu, 01 Oct 2026 16:34:51 GMT",
           "firstSeen": "2026-10-18T20:07:14.716Z"
+        },
+        {
+          "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+          "domain": "normaltech.ai",
+          "title": "The missing quadrant in responses to AI",
+          "sourceLabel": "AI Snake Oil",
+          "publishedAt": "Tue, 10 Nov 2026 18:37:42 GMT",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-05-29T20:24:10.894Z",
-      "dateLastSeen": "2026-10-18T20:07:14.716Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
       "sz": 14,
       "fullName": "Societal Resilience (AI Risk Governance)",
       "proposalReason": "New candidate term naming a policy framing that appears repeatedly in AI governance debates and is distinct from existing safety/governance nodes."
@@ -7948,12 +7956,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-06T21:40:29+00:00",
           "firstSeen": "2026-12-06T23:55:47.899Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/7/llm/",
+          "domain": "simonwillison.net",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-07T23:57:32+00:00",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-19T22:00:12.148Z",
-      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
       "sz": 14,
       "fullName": "Datasette (LLM Tool Plugin)",
       "nodeType": "product",
@@ -9712,12 +9728,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-10-23T19:40:54+00:00",
           "firstSeen": "2026-10-23T21:00:16.038Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/7/llm/",
+          "domain": "simonwillison.net",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-07T23:57:32+00:00",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-23T21:00:16.038Z",
-      "dateLastSeen": "2026-10-23T21:00:16.038Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
       "sz": 14,
       "fullName": "LLM OpenAI-Compatible Endpoint (Simon Willison's LLM tool)",
       "proposalReason": "Illustrates the growing practice of OpenAI API compatibility as a de-facto interoperability standard across frontier model providers."
@@ -11422,12 +11446,20 @@
           "sourceLabel": "The Verge — AI",
           "publishedAt": "2026-10-28T16:03:00-04:00",
           "firstSeen": "2026-10-28T22:11:47.310Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "domain": "blog.google",
+          "title": "The latest AI news we announced in November 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-28T22:11:47.310Z",
-      "dateLastSeen": "2026-10-28T22:11:47.310Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
       "sz": 14,
       "fullName": "Gemini 4 Carbon (Google DeepMind)",
       "nodeType": "product",
@@ -11744,12 +11776,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Thu, 29 Oct 2026 10:00:00 +0000",
           "firstSeen": "2026-10-29T22:27:01.225Z"
+        },
+        {
+          "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+          "domain": "normaltech.ai",
+          "title": "The missing quadrant in responses to AI",
+          "sourceLabel": "AI Snake Oil",
+          "publishedAt": "Tue, 10 Nov 2026 18:37:42 GMT",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-29T22:27:01.225Z",
-      "dateLastSeen": "2026-10-29T22:27:01.225Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
       "sz": 14,
       "fullName": "AI Diffusion (Deployment-Side AI Adoption)",
       "proposalReason": "A new framing term from a prominent practitioner voice, positioning AI diffusion as undervalued relative to capability development — useful for tracking how the field conceptualises deployment vs. research priority."
@@ -12433,12 +12473,28 @@
           "sourceLabel": "Anthropic Newsroom",
           "publishedAt": null,
           "firstSeen": "2026-12-06T23:55:47.899Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+          "domain": "stratechery.com",
+          "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Mon, 07 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
+        },
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "domain": "anthropic.com",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-08T05:58:14.013Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 3,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-06T23:55:47.899Z",
-      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
       "sz": 14,
       "fullName": "Post-Quantum Cryptography (PQC)",
       "proposalReason": "The article centers on a migration to post-quantum cryptography as the response to AI-discovered cryptographic weaknesses; this is the primary domain concept that needs tracking."
@@ -12467,12 +12523,28 @@
           "sourceLabel": "Anthropic Newsroom",
           "publishedAt": null,
           "firstSeen": "2026-12-06T23:55:47.899Z"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "domain": "openai.com",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+          "domain": "stratechery.com",
+          "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Mon, 07 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 3,
+      "independentSourceCount": 3,
       "dateFirstSeen": "2026-12-06T23:55:47.899Z",
-      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
       "sz": 14,
       "proposalReason": "This is the central novel concept in the article — AI systems discovering fundamental cryptographic weaknesses, not merely exploiting known ones. Distinct from existing terms in the graph."
     },
@@ -12500,15 +12572,228 @@
           "sourceLabel": "Anthropic Newsroom",
           "publishedAt": null,
           "firstSeen": "2026-12-06T23:55:47.899Z"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "domain": "openai.com",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
+        }
+      ],
+      "sourceCount": 2,
+      "independentSourceCount": 2,
+      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "sz": 14,
+      "fullName": "Cryptographic Capability Evaluation (AI Cryptography Testing)",
+      "proposalReason": "The article names model cryptographic capability testing as an established internal practice, distinct from general security evals or exploitbench-style benchmarks. Worth tracking as a named evaluation category."
+    },
+    {
+      "id": "stabl",
+      "label": "STABL",
+      "workingDef": "A non-profit research organization co-founded by Sayash Kapoor, Rishi Bommasani, and Arvind Narayanan (November 2026), positioned explicitly in the 'top-right quadrant' of AI discourse: taking frontier AI's transformative potential seriously while also taking seriously the institutional, organizational, and regulatory bottlenecks that determine how capabilities translate into societal outcomes. STABL frames itself as distinct from both technological determinism and status-quo preservation, with research directed at recursive self-improvement measurement, open-ended agent evaluation, labor-market impacts, and societal resilience.",
+      "clusters": [
+        "critical",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "recursive-self-improvement",
+        "societal-resilience",
+        "agi",
+        "alignment",
+        "ai-exposure"
+      ],
+      "sources": [
+        {
+          "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+          "domain": "normaltech.ai",
+          "title": "The missing quadrant in responses to AI",
+          "sourceLabel": "AI Snake Oil",
+          "publishedAt": "Tue, 10 Nov 2026 18:37:42 GMT",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
         }
       ],
       "sourceCount": 1,
       "independentSourceCount": 1,
-      "dateFirstSeen": "2026-12-06T23:55:47.899Z",
-      "dateLastSeen": "2026-12-06T23:55:47.899Z",
+      "dateFirstSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
       "sz": 14,
-      "fullName": "Cryptographic Capability Evaluation (AI Cryptography Testing)",
-      "proposalReason": "The article names model cryptographic capability testing as an established internal practice, distinct from general security evals or exploitbench-style benchmarks. Worth tracking as a named evaluation category."
+      "fullName": "STABL (Societal Transformation and AI Bottlenecks Lab)",
+      "nodeType": "initiative",
+      "proposalReason": "New initiative from prominent AI-critical researchers with a clearly articulated research agenda and institutional framing worth tracking."
+    },
+    {
+      "id": "crux-eval",
+      "label": "CRUX",
+      "workingDef": "An open-ended evaluation program run by STABL designed to probe the upper bounds of AI agent capabilities on long, messy, real-world tasks — contrasting with standard benchmarks that only measure performance on verifiable, closed-form tasks. CRUX frames itself as a tool for early detection of progress toward recursive self-improvement; initial results (November 2026) showed frontier agents could not produce papers that passed expert review for open-ended AI research.",
+      "clusters": [
+        "models",
+        "critical"
+      ],
+      "suggestedRels": [
+        "recursive-self-improvement",
+        "evals",
+        "open-world-evaluation",
+        "benchmark-gaming",
+        "capability-reliability-gap"
+      ],
+      "sources": [
+        {
+          "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+          "domain": "normaltech.ai",
+          "title": "The missing quadrant in responses to AI",
+          "sourceLabel": "AI Snake Oil",
+          "publishedAt": "Tue, 10 Nov 2026 18:37:42 GMT",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "sz": 14,
+      "fullName": "CRUX (Open-Ended AI Research Evaluation)",
+      "nodeType": "initiative",
+      "proposalReason": "New named evaluation initiative introduced in this article, relevant to tracking open-ended agent assessment as distinct from benchmark-gaming patterns."
+    },
+    {
+      "id": "gemini-4-neon",
+      "label": "Gemini 4 Neon",
+      "workingDef": "A model in Google's Gemini 4 series, positioned as balancing frontier-level intelligence with fast end-to-end task completion. Targeted at coding, deep research, and scientific workflows, with a 1 million-token context window. Available via the Gemini API, Google AI Studio, and Google Workspace.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "google-co",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "context-window",
+        "google-antigravity"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "domain": "blog.google",
+          "title": "The latest AI news we announced in November 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "sz": 14,
+      "fullName": "Gemini 4 Neon (Google DeepMind)",
+      "nodeType": "product",
+      "proposalReason": "New entry in the Gemini 4 model family; Google is expanding this product line rapidly and each model variant is worth tracking as the naming scheme and capability tiers solidify."
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "label": "Gemini 4 Hydrogen",
+      "workingDef": "A speed- and efficiency-focused model in Google's Gemini 4 series, designed for everyday coding, debugging, and agentic workflows. Offers four configurable thinking levels and is intended to run alongside frontier models like Carbon. Deployed in Google Search globally as of November 2026.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "google-co",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "agentic-era",
+        "effort-control"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "domain": "blog.google",
+          "title": "The latest AI news we announced in November 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "sz": 14,
+      "fullName": "Gemini 4 Hydrogen (Google DeepMind)",
+      "nodeType": "product",
+      "proposalReason": "New Gemini 4 tier with notable capability characteristics (four thinking levels) and Search integration; worth tracking as evidence of inference-tier differentiation within a single model family."
+    },
+    {
+      "id": "genie-4",
+      "label": "Genie 4",
+      "workingDef": "Google DeepMind's fourth-generation real-time world generation model, capable of producing continuous 720p interactive environments at 24 fps from text prompts or reference images. Supports natural-language steering, an agentic mode, and adaptive audio. Distinct from video generation in that it produces steerable, interactive environments rather than fixed clips.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "suggestedRels": [
+        "google-co",
+        "gemini",
+        "text-to-game",
+        "multimodal",
+        "world-models",
+        "agentic-era"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "domain": "blog.google",
+          "title": "The latest AI news we announced in November 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "sz": 14,
+      "fullName": "Genie 4 (Google DeepMind Real-Time World Generation Model)",
+      "nodeType": "product",
+      "proposalReason": "Genie 4 represents a meaningful step in interactive world-model products distinct from video generation — the steerable, real-time nature of the output is a category worth tracking separately."
+    },
+    {
+      "id": "pqc-migration",
+      "label": "Post-Quantum Cryptography Migration",
+      "workingDef": "The process by which organisations replace cryptographic systems based on classical mathematical problems — vulnerable to advances in AI or quantum computing — with NIST-standardised post-quantum alternatives built on different mathematical foundations. Distinct from the broader post-quantum cryptography standards themselves, PQC migration refers specifically to the operational and timeline pressures of the transition: in this case, OpenAI and Anthropic announced acceleration of their own migrations from 'several years out' to the first half of 2027 following AI-assisted discovery of weaknesses in classical cryptography.",
+      "clusters": [
+        "security",
+        "technical"
+      ],
+      "suggestedRels": [
+        "post-quantum-cryptography",
+        "ai-discovered-crypto-weakness",
+        "coordinated-disclosure",
+        "ai-speed-cyber-defense"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "domain": "openai.com",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+          "firstSeen": "2026-12-08T05:58:14.013Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "sz": 14,
+      "fullName": "Post-Quantum Cryptography Migration (Accelerated PQC Transition)",
+      "proposalReason": "A timely operational concept that is likely to recur as AI labs and enterprises face pressure to migrate — the timeline-acceleration angle distinguishes it from the base PQC standards concept."
     }
   ]
 }

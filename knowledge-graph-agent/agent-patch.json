@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T23:55:47.899Z",
+    "generatedAt": "2026-12-08T05:58:14.013Z",
     "sourceCount": 6,
     "note": "Agent-managed overlay. Graph-affecting changes are routed through the permissions matrix (actions.mjs) — see proposals.json for pending items."
   },

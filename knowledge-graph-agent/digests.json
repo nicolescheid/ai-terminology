@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-10-30T21:56:42.189Z",
-    "count": 11,
+    "generatedAt": "2026-12-08T06:00:30.953Z",
+    "count": 12,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -844,6 +844,90 @@
       "waitingEarlier": 7,
       "thread": [],
       "subject": "1 item to review [Lexi D-20261030-3c73]"
+    },
+    {
+      "id": "D-20261208-7675",
+      "createdAt": "2026-12-08T06:00:30.953Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2026-12-11T06:00:30.953Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "672a40276a59d2bc",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Gemini 4 Carbon",
+          "termId": "gemini-4-carbon",
+          "definition": "Google DeepMind's frontier model released October 2026, positioned as a significant advance over Gemini 4 Argon particularly in cybersecurity, coding, and agentic tasks. Leads the Artificial Analysis Intelligence Index (v5.0) benchmark and holds top position on SEC-bench Pro and ExploitGym. Initially restricted to a select group of cybersecurity defence companies via the Fairwind Program, priced at $2 per million input tokens and $10 per million output tokens.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "The Verge — AI: Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
+              "url": "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier"
+            },
+            {
+              "label": "Google AI Blog: The latest AI news we announced in November 2026",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+            }
+          ],
+          "nearest": {
+            "id": "gemini-4-argon",
+            "label": "Gemini 4 Argon",
+            "relation": "successor model in same family"
+          },
+          "rationale": "2 sources, 2 independent (theverge.com + blog.google), 40d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Release, Intelligence Index lead, Argon comparison and Fairwind restriction are supported, but the SEC-bench Pro, ExploitGym and $2/$10 pricing claims appear in neither excerpt. The definition is also already stale: Google's Dec 3 post says Carbon is now available to developers, enterprises and consumers, and 'leads' the index is a dated present-tense claim.",
+            "flags": [
+              "sources_do_not_support",
+              "stale_or_dated"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, stale or dated"
+        },
+        {
+          "n": 2,
+          "proposalId": "e3e4a7b8498bd228",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "AI Diffusion",
+          "termId": "ai-diffusion",
+          "definition": "The spread and adoption of AI capabilities across organizations and society — as distinct from AI development. Palantir CTO Shyam Sankar uses the term to argue that the AI industry is insufficiently focused on diffusion relative to model-building: the bottleneck to AI value is not capability but organizational uptake, workflow integration, and cultural change. The framing positions diffusion as a first-class engineering and strategy problem, not a downstream sales or marketing question.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Stratechery: An Interview with Palantir CTO Shyam Sankar About the AI Religious War",
+              "url": "https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/"
+            },
+            {
+              "label": "AI Snake Oil: The missing quadrant in responses to AI",
+              "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses"
+            }
+          ],
+          "nearest": {
+            "id": "aint",
+            "label": "AI as Normal Technology",
+            "relation": "related; the AI as Normal Technology framework is built on AI diffusion"
+          },
+          "rationale": "2 sources, 2 independent (stratechery.com + normaltech.ai), 39d on longlist. Trusted: stratechery.com, normaltech.ai.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Both sources use 'AI diffusion' in the adoption sense, but the definition centers Sankar's view. Its specifics (organizational uptake, workflow integration and cultural change as the bottleneck; diffusion as a 'first-class engineering and strategy problem') are not in the Stratechery excerpt, and the bottleneck idea there actually comes from Kapoor, Bommasani and Narayanan. Recommend re-centering on the general term, including its tech-diffusion lineage and the Normal Technology usage, and linking to aint.",
+            "flags": [
+              "sources_do_not_support",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, other"
+        }
+      ],
+      "waitingEarlier": 7,
+      "thread": []
     }
   ]
 }

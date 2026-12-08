@@ -1,23 +1,42 @@
 {
-  "generatedAt": "2026-12-06T23:58:02.808Z",
+  "generatedAt": "2026-12-08T06:00:31.010Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
-    "articlesRead": 286,
-    "daysRunning": 224,
-    "longlistSize": 232,
+    "articlesRead": 292,
+    "daysRunning": 226,
+    "longlistSize": 238,
     "graphSize": 447
   },
   "thisWeek": {
-    "articlesFetched": 6,
-    "longlistAdded": 18,
-    "sourcesAdded": 1,
+    "articlesFetched": 12,
+    "longlistAdded": 24,
+    "sourcesAdded": 5,
     "promotionsToGraph": 0,
-    "proposalsQueued": 0,
+    "proposalsQueued": 2,
     "auditFlags": 0,
     "notesAdded": 9
   },
   "almostThere": [
+    {
+      "id": "ai-discovered-crypto-weakness",
+      "label": "AI-Discovered Cryptographic Weakness",
+      "fullName": null,
+      "clusters": [
+        "security",
+        "safety"
+      ],
+      "sourceCount": 3,
+      "independentSources": 3,
+      "daysOnLonglist": 1,
+      "domains": [
+        "anthropic.com",
+        "openai.com",
+        "stratechery.com"
+      ],
+      "gapCount": 1,
+      "gap": "2 more days on longlist"
+    },
     {
       "id": "real-time-audio-pipeline",
       "label": "Real-Time Audio Pipeline",
@@ -27,13 +46,49 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 216,
+      "daysOnLonglist": 217,
       "domains": [
         "openai.com",
         "simonwillison.net"
       ],
       "gapCount": 1,
       "gap": "no source seen in past 90d"
+    },
+    {
+      "id": "post-quantum-cryptography",
+      "label": "Post-Quantum Cryptography",
+      "fullName": "Post-Quantum Cryptography (PQC)",
+      "clusters": [
+        "security",
+        "technical"
+      ],
+      "sourceCount": 3,
+      "independentSources": 2,
+      "daysOnLonglist": 1,
+      "domains": [
+        "anthropic.com",
+        "stratechery.com"
+      ],
+      "gapCount": 1,
+      "gap": "2 more days on longlist"
+    },
+    {
+      "id": "cryptographic-capability-eval",
+      "label": "Cryptographic Capability Evaluation",
+      "fullName": "Cryptographic Capability Evaluation (AI Cryptography Testing)",
+      "clusters": [
+        "safety",
+        "security"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 1,
+      "domains": [
+        "anthropic.com",
+        "openai.com"
+      ],
+      "gapCount": 1,
+      "gap": "2 more days on longlist"
     },
     {
       "id": "aggregator-theory",
@@ -45,7 +100,7 @@
       ],
       "sourceCount": 10,
       "independentSources": 1,
-      "daysOnLonglist": 187,
+      "daysOnLonglist": 188,
       "domains": [
         "stratechery.com"
       ],
@@ -62,7 +117,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 47,
+      "daysOnLonglist": 48,
       "domains": [
         "simonwillison.net"
       ],
@@ -79,9 +134,26 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 44,
+      "daysOnLonglist": 45,
       "domains": [
         "simonwillison.net"
+      ],
+      "gapCount": 1,
+      "gap": "needs 1 more independent source"
+    },
+    {
+      "id": "societal-resilience",
+      "label": "Societal Resilience",
+      "fullName": "Societal Resilience (AI Risk Governance)",
+      "clusters": [
+        "safety",
+        "critical"
+      ],
+      "sourceCount": 3,
+      "independentSources": 1,
+      "daysOnLonglist": 192,
+      "domains": [
+        "normaltech.ai"
       ],
       "gapCount": 1,
       "gap": "needs 1 more independent source"
@@ -96,7 +168,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 51,
+      "daysOnLonglist": 52,
       "domains": [
         "stratechery.com"
       ],
@@ -113,76 +185,9 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 48,
+      "daysOnLonglist": 49,
       "domains": [
         "huggingface.co"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "static-shape-compilation",
-      "label": "Static Shape Compilation",
-      "fullName": "Static Shape Compilation (AI Accelerator Constraint)",
-      "clusters": [
-        "technical"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 48,
-      "domains": [
-        "huggingface.co"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "societal-resilience",
-      "label": "Societal Resilience",
-      "fullName": "Societal Resilience (AI Risk Governance)",
-      "clusters": [
-        "safety",
-        "critical"
-      ],
-      "sourceCount": 2,
-      "independentSources": 1,
-      "daysOnLonglist": 191,
-      "domains": [
-        "normaltech.ai"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "open-world-evaluation",
-      "label": "Open-World Evaluation",
-      "fullName": "Open-World Evaluation (Long-Horizon Real-World Agent Task Assessment)",
-      "clusters": [
-        "critical",
-        "agentic"
-      ],
-      "sourceCount": 2,
-      "independentSources": 1,
-      "daysOnLonglist": 191,
-      "domains": [
-        "normaltech.ai"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "ai-support-bot-takeover",
-      "label": "Account Takeover via AI Support Bot",
-      "fullName": null,
-      "clusters": [
-        "security",
-        "agentic"
-      ],
-      "sourceCount": 2,
-      "independentSources": 1,
-      "daysOnLonglist": 188,
-      "domains": [
-        "simonwillison.net"
       ],
       "gapCount": 1,
       "gap": "needs 1 more independent source"
@@ -192,31 +197,31 @@
     "byDomain": [
       {
         "domain": "openai.com",
-        "count": 67
+        "count": 68
       },
       {
         "domain": "simonwillison.net",
-        "count": 46
+        "count": 47
       },
       {
         "domain": "stratechery.com",
-        "count": 36
+        "count": 37
       },
       {
         "domain": "huggingface.co",
         "count": 29
       },
       {
-        "domain": "theverge.com",
+        "domain": "blog.google",
         "count": 26
       },
       {
-        "domain": "blog.google",
-        "count": 25
+        "domain": "anthropic.com",
+        "count": 26
       },
       {
-        "domain": "anthropic.com",
-        "count": 25
+        "domain": "theverge.com",
+        "count": 26
       },
       {
         "domain": "lastweekin.ai",
@@ -224,7 +229,7 @@
       },
       {
         "domain": "normaltech.ai",
-        "count": 8
+        "count": 9
       },
       {
         "domain": "sloanreview.mit.edu",
@@ -335,7 +340,13 @@
         "id": "technical",
         "label": "Technical",
         "hex": "#D0D040",
-        "count": 92
+        "count": 94
+      },
+      {
+        "id": "models",
+        "label": "Models",
+        "hex": "#FFB060",
+        "count": 49
       },
       {
         "id": "agentic",
@@ -350,12 +361,6 @@
         "count": 47
       },
       {
-        "id": "models",
-        "label": "Models",
-        "hex": "#FFB060",
-        "count": 45
-      },
-      {
         "id": "tools",
         "label": "Tools & Platforms",
         "hex": "#70C8F8",
@@ -365,7 +370,7 @@
         "id": "critical",
         "label": "Critical / Hype",
         "hex": "#FF5555",
-        "count": 37
+        "count": 39
       },
       {
         "id": "business",
@@ -380,28 +385,28 @@
         "count": 26
       },
       {
+        "id": "landscape",
+        "label": "Model Landscape",
+        "hex": "#D0A050",
+        "count": 25
+      },
+      {
         "id": "human",
         "label": "Human Skills",
         "hex": "#40D080",
         "count": 25
       },
       {
-        "id": "landscape",
-        "label": "Model Landscape",
-        "hex": "#D0A050",
-        "count": 24
-      },
-      {
         "id": "companies",
         "label": "Companies",
         "hex": "#9090A8",
-        "count": 20
+        "count": 22
       },
       {
         "id": "security",
         "label": "AI Security",
         "hex": "#E05050",
-        "count": 15
+        "count": 16
       },
       {
         "id": "autonomy",
@@ -435,7 +440,7 @@
     "note": "All graph promotions and substantive edits are currently human-gated. Lexi proposes; Nicole approves."
   },
   "proposalsByStatus": {
-    "pending": 7,
+    "pending": 9,
     "approved": 0,
     "applied": 50,
     "rejected": 1
