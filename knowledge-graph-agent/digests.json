@@ -850,8 +850,8 @@
       "createdAt": "2026-12-08T06:00:30.953Z",
       "autoApplyHours": 72,
       "autoApplyAt": "2026-12-11T06:00:30.953Z",
-      "sentAt": null,
-      "messageId": null,
+      "sentAt": "2026-12-08T06:00:34.440Z",
+      "messageId": "<SBlQ7llBfFj3RPc6kc0wPvOArvWvlnNXWeMj@ai-terminology.com>",
       "items": [
         {
           "n": 1,
@@ -927,7 +927,8 @@
         }
       ],
       "waitingEarlier": 7,
-      "thread": []
+      "thread": [],
+      "subject": "2 items to review [Lexi D-20261208-7675]"
     }
   ]
 }
