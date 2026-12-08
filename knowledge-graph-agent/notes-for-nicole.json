@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T06:22:27.977Z",
-    "unreadCount": 10,
+    "generatedAt": "2026-12-08T08:13:53.666Z",
+    "unreadCount": 4,
     "totalCount": 418,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
@@ -10672,7 +10672,7 @@
       "writtenAt": "2026-12-08T06:22:27.977Z",
       "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'blog.google' appears in 7 recent longlist entries",
       "details": "In the past 30 days, 7 longlist entries have at least one source from blog.google. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -10691,7 +10691,8 @@
         "recentEntryCount": 24
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-08T08:13:53.666Z"
     },
     {
       "id": "1d7f27a83cd84405",
@@ -10699,7 +10700,7 @@
       "writtenAt": "2026-12-08T06:22:27.977Z",
       "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'anthropic.com' appears in 3 recent longlist entries",
       "details": "In the past 30 days, 3 longlist entries have at least one source from anthropic.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -10714,7 +10715,8 @@
         "recentEntryCount": 24
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-08T08:13:53.666Z"
     },
     {
       "id": "6852fc62da2c7c57",
@@ -10722,7 +10724,7 @@
       "writtenAt": "2026-12-08T06:22:27.977Z",
       "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'normaltech.ai' appears in 2 recent longlist entries",
       "details": "In the past 30 days, 2 longlist entries have at least one source from normaltech.ai. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -10736,7 +10738,8 @@
         "recentEntryCount": 24
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-08T08:13:53.666Z"
     },
     {
       "id": "c5bb1b5461ca0264",
@@ -10744,7 +10747,7 @@
       "writtenAt": "2026-12-08T06:22:27.977Z",
       "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Post-Quantum Cryptography' hit 3 sources in 1d",
       "details": "This entry accumulated 3 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Anthropic Newsroom, Stratechery.",
       "evidence": {
@@ -10761,7 +10764,8 @@
         "lastSourceTs": "2026-12-08T05:58:14.013Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-08T08:13:53.666Z"
     },
     {
       "id": "1f286db4ddc60672",
@@ -10769,7 +10773,7 @@
       "writtenAt": "2026-12-08T06:22:27.977Z",
       "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'AI-Discovered Cryptographic Weakness' hit 3 sources in 1d",
       "details": "This entry accumulated 3 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Anthropic Newsroom, OpenAI News, Stratechery.",
       "evidence": {
@@ -10787,7 +10791,8 @@
         "lastSourceTs": "2026-12-08T05:58:14.013Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-08T08:13:53.666Z"
     },
     {
       "id": "432eb114e4b0b7fb",
@@ -10795,7 +10800,7 @@
       "writtenAt": "2026-12-08T06:22:27.977Z",
       "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Cryptographic Capability Evaluation' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Anthropic Newsroom, OpenAI News.",
       "evidence": {
@@ -10812,14 +10817,15 @@
         "lastSourceTs": "2026-12-08T05:58:14.013Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-08T08:13:53.666Z"
     }
   ],
   "usedLinks": {
-    "67JIdL4MgFgSYfsp": "2026-11-07T02:19:21.812Z",
     "C8P02oVU-Ne_J9L9": "2026-11-08T23:09:15.536Z",
     "IjQwYX9GQ2JHSlFE": "2026-11-11T00:27:54.149Z",
     "TUe7Yyde6Md0PhYe": "2026-12-03T22:54:57.992Z",
-    "Vc0HjBU5KJ5RW_Wr": "2026-12-06T00:37:39.344Z"
+    "Vc0HjBU5KJ5RW_Wr": "2026-12-06T00:37:39.344Z",
+    "J9BJMCqa-uHpOttY": "2026-12-08T08:13:53.666Z"
   }
 }
