@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T05:58:14.013Z",
-    "unreadCount": 4,
-    "totalCount": 412,
+    "generatedAt": "2026-12-08T06:22:27.977Z",
+    "unreadCount": 10,
+    "totalCount": 418,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -10665,6 +10665,154 @@
         "sourceLabel": "Stratechery"
       },
       "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "69462f9287aa5d47",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-08T06:22:27.977Z",
+      "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'blog.google' appears in 7 recent longlist entries",
+      "details": "In the past 30 days, 7 longlist entries have at least one source from blog.google. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "blog.google",
+        "entryIds": [
+          "interactions-api",
+          "mid-conversation-system-instructions",
+          "prompt-cache-invalidation",
+          "dynamic-tool-updates",
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "genie-4"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 24
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "1d7f27a83cd84405",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-08T06:22:27.977Z",
+      "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'anthropic.com' appears in 3 recent longlist entries",
+      "details": "In the past 30 days, 3 longlist entries have at least one source from anthropic.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "anthropic.com",
+        "entryIds": [
+          "post-quantum-cryptography",
+          "ai-discovered-crypto-weakness",
+          "cryptographic-capability-eval"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 24
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "6852fc62da2c7c57",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-08T06:22:27.977Z",
+      "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'normaltech.ai' appears in 2 recent longlist entries",
+      "details": "In the past 30 days, 2 longlist entries have at least one source from normaltech.ai. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "normaltech.ai",
+        "entryIds": [
+          "stabl",
+          "crux-eval"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 24
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "c5bb1b5461ca0264",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-08T06:22:27.977Z",
+      "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Post-Quantum Cryptography' hit 3 sources in 1d",
+      "details": "This entry accumulated 3 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Anthropic Newsroom, Stratechery.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "post-quantum-cryptography",
+        "label": "Post-Quantum Cryptography",
+        "sourceCount": 3,
+        "spanDays": 1,
+        "sourceLabels": [
+          "Anthropic Newsroom",
+          "Stratechery"
+        ],
+        "firstSourceTs": "2026-12-06T23:55:47.899Z",
+        "lastSourceTs": "2026-12-08T05:58:14.013Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "1f286db4ddc60672",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-08T06:22:27.977Z",
+      "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'AI-Discovered Cryptographic Weakness' hit 3 sources in 1d",
+      "details": "This entry accumulated 3 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Anthropic Newsroom, OpenAI News, Stratechery.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "ai-discovered-crypto-weakness",
+        "label": "AI-Discovered Cryptographic Weakness",
+        "sourceCount": 3,
+        "spanDays": 1,
+        "sourceLabels": [
+          "Anthropic Newsroom",
+          "OpenAI News",
+          "Stratechery"
+        ],
+        "firstSourceTs": "2026-12-06T23:55:47.899Z",
+        "lastSourceTs": "2026-12-08T05:58:14.013Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "432eb114e4b0b7fb",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-08T06:22:27.977Z",
+      "runId": "e9672883-52fb-4c28-a9c2-b87248b49032",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Cryptographic Capability Evaluation' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Anthropic Newsroom, OpenAI News.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "cryptographic-capability-eval",
+        "label": "Cryptographic Capability Evaluation",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "Anthropic Newsroom",
+          "OpenAI News"
+        ],
+        "firstSourceTs": "2026-12-06T23:55:47.899Z",
+        "lastSourceTs": "2026-12-08T05:58:14.013Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
     }
   ],
   "usedLinks": {
