@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-08T06:22:28.852Z",
+  "generatedAt": "2026-12-09T03:16:41.295Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
-    "articlesRead": 292,
-    "daysRunning": 226,
-    "longlistSize": 238,
+    "articlesRead": 298,
+    "daysRunning": 227,
+    "longlistSize": 242,
     "graphSize": 447
   },
   "thisWeek": {
-    "articlesFetched": 12,
-    "longlistAdded": 24,
-    "sourcesAdded": 5,
+    "articlesFetched": 18,
+    "longlistAdded": 28,
+    "sourcesAdded": 6,
     "promotionsToGraph": 0,
     "proposalsQueued": 2,
     "auditFlags": 6,
-    "notesAdded": 15
+    "notesAdded": 14
   },
   "almostThere": [
     {
@@ -28,14 +28,14 @@
       ],
       "sourceCount": 3,
       "independentSources": 3,
-      "daysOnLonglist": 1,
+      "daysOnLonglist": 2,
       "domains": [
         "anthropic.com",
         "openai.com",
         "stratechery.com"
       ],
       "gapCount": 1,
-      "gap": "2 more days on longlist"
+      "gap": "1 more day on longlist"
     },
     {
       "id": "real-time-audio-pipeline",
@@ -46,7 +46,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 217,
+      "daysOnLonglist": 218,
       "domains": [
         "openai.com",
         "simonwillison.net"
@@ -64,13 +64,13 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 1,
+      "daysOnLonglist": 2,
       "domains": [
         "anthropic.com",
         "stratechery.com"
       ],
       "gapCount": 1,
-      "gap": "2 more days on longlist"
+      "gap": "1 more day on longlist"
     },
     {
       "id": "cryptographic-capability-eval",
@@ -82,13 +82,13 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 1,
+      "daysOnLonglist": 2,
       "domains": [
         "anthropic.com",
         "openai.com"
       ],
       "gapCount": 1,
-      "gap": "2 more days on longlist"
+      "gap": "1 more day on longlist"
     },
     {
       "id": "aggregator-theory",
@@ -98,11 +98,28 @@
         "business",
         "landscape"
       ],
-      "sourceCount": 10,
+      "sourceCount": 11,
       "independentSources": 1,
-      "daysOnLonglist": 188,
+      "daysOnLonglist": 189,
       "domains": [
         "stratechery.com"
+      ],
+      "gapCount": 1,
+      "gap": "needs 1 more independent source"
+    },
+    {
+      "id": "datasette",
+      "label": "Datasette",
+      "fullName": "Datasette (LLM Tool Plugin)",
+      "clusters": [
+        "tools",
+        "technical"
+      ],
+      "sourceCount": 4,
+      "independentSources": 1,
+      "daysOnLonglist": 50,
+      "domains": [
+        "simonwillison.net"
       ],
       "gapCount": 1,
       "gap": "needs 1 more independent source"
@@ -117,7 +134,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 48,
+      "daysOnLonglist": 49,
       "domains": [
         "simonwillison.net"
       ],
@@ -134,7 +151,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 45,
+      "daysOnLonglist": 46,
       "domains": [
         "simonwillison.net"
       ],
@@ -151,7 +168,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 192,
+      "daysOnLonglist": 193,
       "domains": [
         "normaltech.ai"
       ],
@@ -168,26 +185,9 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 52,
+      "daysOnLonglist": 53,
       "domains": [
         "stratechery.com"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "torchneuron",
-      "label": "TorchNeuron",
-      "fullName": "TorchNeuron (AWS/PyTorch Neuron Backend)",
-      "clusters": [
-        "technical",
-        "tools"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 49,
-      "domains": [
-        "huggingface.co"
       ],
       "gapCount": 1,
       "gap": "needs 1 more independent source"
@@ -197,15 +197,15 @@
     "byDomain": [
       {
         "domain": "openai.com",
-        "count": 68
+        "count": 69
       },
       {
         "domain": "simonwillison.net",
-        "count": 47
+        "count": 48
       },
       {
         "domain": "stratechery.com",
-        "count": 37
+        "count": 38
       },
       {
         "domain": "huggingface.co",
@@ -213,7 +213,7 @@
       },
       {
         "domain": "blog.google",
-        "count": 26
+        "count": 27
       },
       {
         "domain": "anthropic.com",
@@ -225,11 +225,11 @@
       },
       {
         "domain": "lastweekin.ai",
-        "count": 11
+        "count": 12
       },
       {
         "domain": "normaltech.ai",
-        "count": 9
+        "count": 10
       },
       {
         "domain": "sloanreview.mit.edu",
@@ -370,19 +370,19 @@
         "id": "critical",
         "label": "Critical / Hype",
         "hex": "#FF5555",
-        "count": 39
+        "count": 40
       },
       {
         "id": "business",
         "label": "Business Reality",
         "hex": "#48C888",
-        "count": 31
+        "count": 34
       },
       {
         "id": "work",
         "label": "Work & Output",
         "hex": "#E8A838",
-        "count": 26
+        "count": 30
       },
       {
         "id": "landscape",

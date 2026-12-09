@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-08T05:58:14.013Z",
-  "reviewCursor": 314,
+  "lastRunAt": "2026-12-09T03:14:55.513Z",
+  "reviewCursor": 324,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -1753,6 +1753,42 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "publishedAt": null,
       "seenAt": "2026-12-08T05:58:14.013Z"
+    },
+    "9a109a2f46a7df50": {
+      "url": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
+      "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
+      "publishedAt": "Wed, 11 Nov 2026 14:21:42 GMT",
+      "seenAt": "2026-12-09T03:14:55.513Z"
+    },
+    "32a73805d6620782": {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "publishedAt": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "seenAt": "2026-12-09T03:14:55.513Z"
+    },
+    "6beea8712156a3d5": {
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "seenAt": "2026-12-09T03:14:55.513Z"
+    },
+    "a461798baf540a15": {
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "seenAt": "2026-12-09T03:14:55.513Z"
+    },
+    "1f03186d2e3d68e6": {
+      "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+      "title": "Management consulting is not a thin wrapper on intelligence",
+      "publishedAt": "Mon, 23 Nov 2026 20:12:32 GMT",
+      "seenAt": "2026-12-09T03:14:55.513Z"
+    },
+    "bbf2210fd873f436": {
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "publishedAt": "2026-12-08T23:58:28+00:00",
+      "seenAt": "2026-12-09T03:14:55.513Z"
     }
   },
   "nodeReviews": {
@@ -2447,34 +2483,34 @@
       "reason": "While the cryptography sources touch on AI finding security weaknesses, they do not specifically address penetration testing as a defined practice or update the relationship between AI and pen testing described in the existing definition in a materially different way."
     },
     "permission-creep": {
-      "lastReviewedAt": "2026-05-11T19:45:39.014Z",
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
       "status": "keep",
-      "reason": "No source material addresses agentic permission behavior. Definition stands."
+      "reason": "No source material addresses permission creep in agentic systems. Definition stands."
     },
     "perplexity": {
-      "lastReviewedAt": "2026-05-11T19:45:39.014Z",
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
       "status": "keep",
-      "reason": "No source material references Perplexity the company or its products. Definition stands."
+      "reason": "No source material references Perplexity or its Computer product. Definition stands."
     },
     "persistent-memory": {
-      "lastReviewedAt": "2026-05-11T19:45:39.014Z",
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
       "status": "keep",
       "reason": "No source material addresses persistent memory in AI agents. Definition stands."
     },
     "pilot-purgatory": {
-      "lastReviewedAt": "2026-05-11T19:45:39.014Z",
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
       "status": "keep",
       "reason": "No source material addresses enterprise AI deployment challenges. Definition stands."
     },
     "planner-worker": {
-      "lastReviewedAt": "2026-05-11T19:45:39.014Z",
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
       "status": "keep",
-      "reason": "No source material addresses planner-worker architectures. Definition stands."
+      "reason": "No source material addresses planner-worker architecture. Definition stands."
     },
     "planning": {
-      "lastReviewedAt": "2026-05-11T19:45:39.014Z",
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
       "status": "keep",
-      "reason": "No source material addresses agent planning capabilities. Definition stands."
+      "reason": "No source material addresses agentic planning. Definition stands."
     },
     "proactive-agent": {
       "lastReviewedAt": "2026-05-11T19:45:39.014Z",
@@ -3300,6 +3336,26 @@
       "lastReviewedAt": "2026-12-08T05:58:14.013Z",
       "status": "insufficient_evidence",
       "reason": "No source material addresses reasoning model overthinking or adjustable reasoning-effort controls. Cannot update."
+    },
+    "performative-misalignment": {
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
+      "status": "keep",
+      "reason": "No source material addresses this concept. Definition stands as written."
+    },
+    "permanent-underclass": {
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
+      "status": "keep",
+      "reason": "The consulting essay touches tangentially on AI economic impact but does not specifically address the permanent underclass hypothesis or update the definition's framing. No material change warranted."
+    },
+    "persona-driven-jailbreaking": {
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
+      "status": "keep",
+      "reason": "No source material addresses jailbreaking techniques. Definition stands."
+    },
+    "personal-software": {
+      "lastReviewedAt": "2026-12-09T03:14:55.513Z",
+      "status": "keep",
+      "reason": "No source material addresses personal or bespoke AI-assisted software. Definition stands."
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T05:58:14.013Z",
-    "entryCount": 329,
+    "generatedAt": "2026-12-09T03:14:55.513Z",
+    "entryCount": 333,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -5184,12 +5184,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Mon, 26 Oct 2026 10:00:00 +0000",
           "firstSeen": "2026-10-26T22:18:30.604Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+          "domain": "stratechery.com",
+          "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-09T03:14:55.513Z"
         }
       ],
-      "sourceCount": 10,
+      "sourceCount": 11,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-06-02T20:47:42.877Z",
-      "dateLastSeen": "2026-10-26T22:18:30.604Z",
+      "dateLastSeen": "2026-12-09T03:14:55.513Z",
       "sz": 14,
       "fullName": "Aggregator Theory (Stratechery)",
       "proposalReason": "A named analytic framework with significant ongoing use in AI business-model discussions; not yet in the graph and surfaces repeatedly in AI-era platform-strategy writing."
@@ -7964,12 +7972,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-07T23:57:32+00:00",
           "firstSeen": "2026-12-08T05:58:14.013Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+          "domain": "simonwillison.net",
+          "title": "The Datasette JSON API (Datasette Advent Day 8)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-08T23:58:28+00:00",
+          "firstSeen": "2026-12-09T03:14:55.513Z"
         }
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-19T22:00:12.148Z",
-      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-09T03:14:55.513Z",
       "sz": 14,
       "fullName": "Datasette (LLM Tool Plugin)",
       "nodeType": "product",
@@ -12794,6 +12810,132 @@
       "sz": 14,
       "fullName": "Post-Quantum Cryptography Migration (Accelerated PQC Transition)",
       "proposalReason": "A timely operational concept that is likely to recur as AI labs and enterprises face pressure to migrate — the timeline-acceleration angle distinguishes it from the base PQC standards concept."
+    },
+    {
+      "id": "thin-wrapper-on-intelligence",
+      "label": "Thin Wrapper on Intelligence",
+      "workingDef": "A framing — used by AI optimists and commentators predicting occupational displacement — that characterises knowledge work as primarily information processing, such that an AI capable of expert-quality responses could substitute for most of the work in a domain. Critics, including Kapoor and Moshtagi writing in the AI Snake Oil tradition, argue this framing is misleading: it mistakes the visible outputs of knowledge work (reports, models, slides) for the full value delivered, ignoring judgment, coordination, credibility, and accountability as distinct and harder-to-automate components.",
+      "clusters": [
+        "work",
+        "critical"
+      ],
+      "suggestedRels": [
+        "ai-exposure",
+        "jagged-frontier",
+        "cognitive-offloading",
+        "deskilling"
+      ],
+      "sources": [
+        {
+          "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+          "domain": "normaltech.ai",
+          "title": "Management consulting is not a thin wrapper on intelligence",
+          "sourceLabel": "AI Snake Oil",
+          "publishedAt": "Mon, 23 Nov 2026 20:12:32 GMT",
+          "firstSeen": "2026-12-09T03:14:55.513Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-09T03:14:55.513Z",
+      "dateLastSeen": "2026-12-09T03:14:55.513Z",
+      "sz": 16,
+      "proposalReason": "A pithy framing term for a contested assumption underlying most AI-labour-displacement arguments — worth tracking as it crystallises the debate."
+    },
+    {
+      "id": "general-purpose-technology-framework",
+      "label": "General-Purpose Technology Framework",
+      "workingDef": "An analytical framework — drawn from economic history and applied here by Kapoor and Moshtagi to AI — that treats transformative technologies (business computing, the web, AI) not as simple substitutes for existing work but as forces that reshape the nature of demand, create new categories of work, and require organisational transformation to realise productivity gains. Applied to consulting, the framework predicts that AI will generate new consulting demand (AI integration, change management, cyber strategy) even as it automates some existing deliverables.",
+      "clusters": [
+        "work",
+        "business"
+      ],
+      "suggestedRels": [
+        "ai-exposure",
+        "ai-productivity-paradox",
+        "services-as-software",
+        "forward-deployed-engineer",
+        "ai-first-company"
+      ],
+      "sources": [
+        {
+          "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+          "domain": "normaltech.ai",
+          "title": "Management consulting is not a thin wrapper on intelligence",
+          "sourceLabel": "AI Snake Oil",
+          "publishedAt": "Mon, 23 Nov 2026 20:12:32 GMT",
+          "firstSeen": "2026-12-09T03:14:55.513Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-09T03:14:55.513Z",
+      "dateLastSeen": "2026-12-09T03:14:55.513Z",
+      "sz": 16,
+      "proposalReason": "A durable analytical lens from economic history applied rigorously to AI's labour-market effects — useful beyond consulting as a counter-framing to simple substitution narratives."
+    },
+    {
+      "id": "consulting-value-stack",
+      "label": "Consulting Value Stack",
+      "workingDef": "A decomposition — proposed here by Moshtagi and Kapoor — of the value consulting firms deliver into five distinct layers: analysis and research, strategic judgment, coordination, credibility, and accountability. The framework is used to argue that AI automation of the most visible layer (analysis) does not threaten the others, and that conflating outputs with full value is the core error in apocalyptic AI-displacement predictions about professional services.",
+      "clusters": [
+        "work",
+        "business"
+      ],
+      "suggestedRels": [
+        "outcome-focused-work",
+        "ai-exposure",
+        "jagged-frontier",
+        "delegation"
+      ],
+      "sources": [
+        {
+          "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+          "domain": "normaltech.ai",
+          "title": "Management consulting is not a thin wrapper on intelligence",
+          "sourceLabel": "AI Snake Oil",
+          "publishedAt": "Mon, 23 Nov 2026 20:12:32 GMT",
+          "firstSeen": "2026-12-09T03:14:55.513Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-09T03:14:55.513Z",
+      "dateLastSeen": "2026-12-09T03:14:55.513Z",
+      "sz": 16,
+      "proposalReason": "A concrete analytical vocabulary for disaggregating professional knowledge work — transferable well beyond consulting to any domain where AI-displacement arguments rest on output visibility."
+    },
+    {
+      "id": "ai-adoption-as-organizational-problem",
+      "label": "AI Adoption as Organizational Problem",
+      "workingDef": "A framing — advanced by Kapoor and Moshtagi, and consistent with broader findings in the AI productivity literature — that realising AI's benefits in enterprises is fundamentally a change-management and organisational-transformation challenge, not merely a software-purchase decision. The implication is that demand for external expertise (consulting, implementation partners) increases rather than decreases as AI capabilities improve, because organisations lack the internal knowledge to implement AI at scale.",
+      "clusters": [
+        "work",
+        "business"
+      ],
+      "suggestedRels": [
+        "ai-productivity-paradox",
+        "pilot-purgatory",
+        "ai-first-company",
+        "frontier-firm",
+        "forward-deployed-engineer"
+      ],
+      "sources": [
+        {
+          "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+          "domain": "normaltech.ai",
+          "title": "Management consulting is not a thin wrapper on intelligence",
+          "sourceLabel": "AI Snake Oil",
+          "publishedAt": "Mon, 23 Nov 2026 20:12:32 GMT",
+          "firstSeen": "2026-12-09T03:14:55.513Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-09T03:14:55.513Z",
+      "dateLastSeen": "2026-12-09T03:14:55.513Z",
+      "sz": 16,
+      "proposalReason": "Reframes AI adoption away from the 'buy a tool, get productivity' narrative — a useful conceptual term for why deployment difficulty persists even as model capability improves."
     }
   ]
 }

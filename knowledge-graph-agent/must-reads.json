@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T05:58:14.013Z",
-    "unreadCount": 63,
-    "totalCount": 63,
+    "generatedAt": "2026-12-09T03:14:55.513Z",
+    "unreadCount": 64,
+    "totalCount": 64,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -1097,6 +1097,23 @@
       ],
       "novelTermsInArticle": 1,
       "flaggedAt": "2026-12-08T05:58:14.013Z",
+      "status": "unread"
+    },
+    {
+      "id": "1f03186d2e3d68e6",
+      "title": "Management consulting is not a thin wrapper on intelligence",
+      "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+      "source": "AI Snake Oil",
+      "publishedAt": "Mon, 23 Nov 2026 20:12:32 GMT",
+      "summary": "A substantive essay by Kapoor and Moshtagi arguing that management consulting's value is not reducible to information processing — and therefore AI is not an existential threat to the industry. The piece introduces a five-part value decomposition (analysis, judgment, coordination, credibility, accountability) and argues that only the first is well-served by current AI. It also applies a 'general-purpose technology' framework to predict that AI will create new consulting demand, not just destroy old work. Rich with transferable framing concepts for knowledge-work and AI-impact analysis.",
+      "priority": 1,
+      "reason": "A rigorous, evidence-grounded intervention in one of AI's most consequential debates — what knowledge work actually consists of, and why 'AI will automate it' arguments so often misfire. Kapoor and Moshtagi's five-part value decomposition and general-purpose-technology framework are transferable to any professional domain, making this essential reading for anyone thinking carefully about AI's economic effects rather than accepting displacement narratives at face value.",
+      "clusters": [
+        "work",
+        "business"
+      ],
+      "novelTermsInArticle": 4,
+      "flaggedAt": "2026-12-09T03:14:55.513Z",
       "status": "unread"
     }
   ]
