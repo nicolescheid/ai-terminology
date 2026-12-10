@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T07:23:31.802Z",
-    "count": 13,
+    "generatedAt": "2026-12-10T08:52:00.895Z",
+    "count": 14,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -1097,6 +1097,54 @@
       "waitingEarlier": 9,
       "thread": [],
       "subject": "4 items to review [Lexi D-20261210-6881]"
+    },
+    {
+      "id": "D-20261210-6e7a",
+      "createdAt": "2026-12-10T08:52:00.895Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2026-12-13T08:52:00.895Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "3d10603fe7e66130",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Geospatial Foundation Model",
+          "termId": "geospatial-foundation-model",
+          "definition": "A foundation model trained on satellite or earth observation data (radar, multispectral imagery, time-series) to produce general-purpose representations of the physical world. OlmoEarth is the primary example: a vision transformer pre-trained on Sentinel-1, Sentinel-2, and Landsat time series that generates per-pixel embeddings reusable across downstream tasks (crop mapping, land cover, change detection) without per-task retraining. Distinct from general-purpose visual foundation models in its domain specificity and the geophysical meaning of its embedding space.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Hugging Face Blog: OlmoEarth v1.3: State-of-the-art embeddings for the whole planet",
+              "url": "https://huggingface.co/blog/allenai/olmoearth-v1-3"
+            },
+            {
+              "label": "Google AI Blog: We’re co-designing an AI research assistant for policymakers.",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+            }
+          ],
+          "nearest": {
+            "id": "foundation-model",
+            "label": "Foundation Model",
+            "relation": "narrower term (domain-specific foundation model)"
+          },
+          "rationale": "2 sources, 2 independent (huggingface.co + blog.google), 48d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Only the Hugging Face OlmoEarth post is relevant, and even it never uses the phrase 'geospatial foundation model'. The Google Policy Compass excerpt is about a policy research assistant and does not mention the term. The definition also leans on a single vendor product ('OlmoEarth is the primary example'), which reads as promotional and will date.",
+            "flags": [
+              "sources_do_not_support",
+              "too_promotional"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, too promotional"
+        }
+      ],
+      "waitingEarlier": 9,
+      "thread": []
     }
   ]
 }

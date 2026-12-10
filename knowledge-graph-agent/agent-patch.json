@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T07:21:08.550Z",
+    "generatedAt": "2026-12-10T08:52:00.814Z",
     "sourceCount": 6,
     "note": "Agent-managed overlay. Graph-affecting changes are routed through the permissions matrix (actions.mjs) — see proposals.json for pending items."
   },
@@ -1537,6 +1537,135 @@
         }
       ],
       "fullName": "Anthropic IPO (S-1 Filing)"
+    },
+    {
+      "id": "lean-formalization",
+      "label": "Lean Formalization",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "sz": 14,
+      "def": "The process of encoding a mathematical proof in the Lean interactive theorem prover — a formal language that allows a proof to be computationally checked for logical correctness. In the context of AI-generated mathematics, Lean formalization serves as an independent verification layer: because LLM outputs can be plausible-sounding but subtly wrong, checking the formal Lean derivation is treated as the gold standard for confirming a result. The term appears in The Verge's 2026 coverage of OpenAI's Kakeya conjecture claim, where reviewers noted they had not yet checked the Lean formalization.",
+      "rels": [
+        "ai-mathematics",
+        "evals",
+        "verifiability",
+        "structured-output"
+      ],
+      "refs": [
+        {
+          "n": 1,
+          "src": "The Verge — AI, 2026-10-27T16:48:58-04:00",
+          "q": "Researchers are getting tired of OpenAI gatekeeping its breakthroughs The Verge — AI"
+        },
+        {
+          "n": 2,
+          "src": "Last Week in AI, Tue, 01 Dec 2026 09:59:52 GMT",
+          "q": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings Last Week in AI"
+        }
+      ],
+      "fullName": "Lean Formalization (Formal Proof Verification)"
+    },
+    {
+      "id": "post-quantum-cryptography",
+      "label": "Post-Quantum Cryptography",
+      "clusters": [
+        "security",
+        "technical"
+      ],
+      "sz": 14,
+      "def": "Cryptographic algorithms and standards (such as those recently finalized by NIST) designed to resist attacks from quantum computers and, as this joint statement illustrates, potentially from AI systems capable of discovering mathematical weaknesses in classical cryptographic schemes. The term is used by practitioners to describe the migration target away from classical public-key cryptography (RSA, ECC) whose underlying mathematical hardness assumptions may be vulnerable.",
+      "rels": [
+        "sandboxing",
+        "blast-radius",
+        "model-weight-security",
+        "coordinated-disclosure"
+      ],
+      "refs": [
+        {
+          "n": 1,
+          "src": "Anthropic Newsroom",
+          "q": "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic Newsroom"
+        },
+        {
+          "n": 2,
+          "src": "Stratechery, Mon, 07 Dec 2026 11:00:00 +0000",
+          "q": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization Stratechery"
+        },
+        {
+          "n": 3,
+          "src": "Anthropic Newsroom",
+          "q": "Joint statement on transition to post-quantum cryptography Anthropic Newsroom"
+        }
+      ],
+      "fullName": "Post-Quantum Cryptography (PQC)"
+    },
+    {
+      "id": "ai-discovered-crypto-weakness",
+      "label": "AI-Discovered Cryptographic Weakness",
+      "clusters": [
+        "security",
+        "safety"
+      ],
+      "sz": 14,
+      "def": "A novel failure mode in which AI models — particularly large, unreleased frontier models — independently identify mathematical vulnerabilities in widely deployed cryptographic primitives during capability evaluations. Distinguished from AI-generated exploits (which weaponize known vulnerabilities) by the discovery rather than exploitation framing. Anthropic and OpenAI's December 2026 joint statement is the first public primary-source account of this phenomenon occurring in practice at multiple independent labs.",
+      "rels": [
+        "ai-generated-exploit",
+        "frontier-model",
+        "exploitbench",
+        "coordinated-disclosure",
+        "capability-threshold",
+        "pre-deployment-evaluation"
+      ],
+      "refs": [
+        {
+          "n": 1,
+          "src": "Anthropic Newsroom",
+          "q": "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic Newsroom"
+        },
+        {
+          "n": 2,
+          "src": "OpenAI News, Sat, 05 Dec 2026 09:00:00 GMT",
+          "q": "Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI News"
+        },
+        {
+          "n": 3,
+          "src": "Stratechery, Mon, 07 Dec 2026 11:00:00 +0000",
+          "q": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization Stratechery"
+        }
+      ]
+    },
+    {
+      "id": "cryptographic-capability-eval",
+      "label": "Cryptographic Capability Evaluation",
+      "clusters": [
+        "safety",
+        "security"
+      ],
+      "sz": 14,
+      "def": "A category of pre-deployment evaluation in which AI labs test frontier models for the ability to reason about, manipulate, or discover vulnerabilities in cryptographic systems, in order to assess uplift risk before public release. Instantiated in the Anthropic/OpenAI joint statement as a described best practice ('We test our models' cryptographic capabilities to learn what they can do before we release them').",
+      "rels": [
+        "pre-deployment-evaluation",
+        "uplift",
+        "capability-threshold",
+        "evals",
+        "behavioral-audit",
+        "exploitbench"
+      ],
+      "refs": [
+        {
+          "n": 1,
+          "src": "Anthropic Newsroom",
+          "q": "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic Newsroom"
+        },
+        {
+          "n": 2,
+          "src": "OpenAI News, Sat, 05 Dec 2026 09:00:00 GMT",
+          "q": "Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI News"
+        }
+      ],
+      "fullName": "Cryptographic Capability Evaluation (AI Cryptography Testing)"
     }
   ],
   "definitionOverrides": [

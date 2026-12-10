@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:49:07.007Z",
-    "pendingCount": 9,
-    "approvedCount": 4,
-    "appliedCount": 50,
+    "generatedAt": "2026-12-10T08:52:00.814Z",
+    "pendingCount": 10,
+    "approvedCount": 0,
+    "appliedCount": 54,
     "rejectedCount": 1,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
   },
@@ -3525,7 +3525,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-10T07:23:05.253Z",
-      "status": "approved",
+      "status": "applied",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3593,14 +3593,15 @@
       "digestN": 1,
       "approvedAt": "2026-12-10T08:48:21.175Z",
       "approvedBy": "nicole",
-      "decidedVia": "email-link"
+      "decidedVia": "email-link",
+      "appliedAt": "2026-12-10T08:52:00.814Z"
     },
     {
       "id": "c3f597de67fd674e",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-10T07:23:05.253Z",
-      "status": "approved",
+      "status": "applied",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3676,14 +3677,15 @@
       "digestN": 2,
       "approvedAt": "2026-12-10T08:49:07.007Z",
       "approvedBy": "nicole",
-      "decidedVia": "email-link"
+      "decidedVia": "email-link",
+      "appliedAt": "2026-12-10T08:52:00.814Z"
     },
     {
       "id": "3a7be3dc9b548a43",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-10T07:23:05.253Z",
-      "status": "approved",
+      "status": "applied",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3759,14 +3761,15 @@
       "digestN": 3,
       "approvedAt": "2026-12-10T08:49:07.007Z",
       "approvedBy": "nicole",
-      "decidedVia": "email-link"
+      "decidedVia": "email-link",
+      "appliedAt": "2026-12-10T08:52:00.814Z"
     },
     {
       "id": "4410b1bf5effa60c",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-10T07:23:05.253Z",
-      "status": "approved",
+      "status": "applied",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3838,7 +3841,79 @@
       "digestN": 4,
       "approvedAt": "2026-12-10T08:49:07.007Z",
       "approvedBy": "nicole",
-      "decidedVia": "email-link"
+      "decidedVia": "email-link",
+      "appliedAt": "2026-12-10T08:52:00.814Z"
+    },
+    {
+      "id": "3d10603fe7e66130",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-10T08:51:56.861Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "geospatial-foundation-model"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "geospatial-foundation-model",
+          "label": "Geospatial Foundation Model",
+          "clusters": [
+            "models",
+            "technical"
+          ],
+          "sz": 16,
+          "def": "A foundation model trained on satellite or earth observation data (radar, multispectral imagery, time-series) to produce general-purpose representations of the physical world. OlmoEarth is the primary example: a vision transformer pre-trained on Sentinel-1, Sentinel-2, and Landsat time series that generates per-pixel embeddings reusable across downstream tasks (crop mapping, land cover, change detection) without per-task retraining. Distinct from general-purpose visual foundation models in its domain specificity and the geophysical meaning of its embedding space.",
+          "rels": [
+            "foundation-model",
+            "embeddings",
+            "fine-tuning"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "Hugging Face Blog, Thu, 22 Oct 2026 16:11:31 GMT",
+              "q": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet Hugging Face Blog"
+            },
+            {
+              "n": 2,
+              "src": "Google AI Blog, Wed, 09 Dec 2026 17:00:00 +0000",
+              "q": "We’re co-designing an AI research assistant for policymakers. Google AI Blog"
+            }
+          ]
+        }
+      },
+      "reason": "2 sources, 2 independent (huggingface.co + blog.google), 48d on longlist.",
+      "runId": "f92fab3e-2af4-48df-8b38-ce7897d5fb75",
+      "review": {
+        "verdict": "flag",
+        "summary": "Only the Hugging Face OlmoEarth post is relevant, and even it never uses the phrase 'geospatial foundation model'. The Google Policy Compass excerpt is about a policy research assistant and does not mention the term. The definition also leans on a single vendor product ('OlmoEarth is the primary example'), which reads as promotional and will date.",
+        "sources_support": "does_not_support",
+        "duplicate_of": "",
+        "nearest_node_id": "foundation-model",
+        "nearest_relation": "narrower term (domain-specific foundation model)",
+        "is_fad": false,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "sources_do_not_support",
+          "too_promotional"
+        ],
+        "nearest": {
+          "id": "foundation-model",
+          "label": "Foundation Model",
+          "relation": "narrower term (domain-specific foundation model)"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-10T08:52:00.752Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: sources do not support, too promotional",
+      "digestId": "D-20261210-6e7a",
+      "digestN": 1
     }
   ],
   "usedLinks": {

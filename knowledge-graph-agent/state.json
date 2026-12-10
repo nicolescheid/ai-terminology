@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-10T07:21:08.550Z",
-  "reviewCursor": 334,
+  "lastRunAt": "2026-12-10T08:49:30.702Z",
+  "reviewCursor": 344,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -1825,6 +1825,42 @@
       "title": "PSF Fundraiser campaign for 2026",
       "publishedAt": "2026-12-10T01:39:20+00:00",
       "seenAt": "2026-12-10T07:21:08.550Z"
+    },
+    "ea9365aaf40a5383": {
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "publishedAt": "Wed, 09 Dec 2026 17:04:49 GMT",
+      "seenAt": "2026-12-10T08:49:30.702Z"
+    },
+    "3c6f4e3927621459": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "publishedAt": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "seenAt": "2026-12-10T08:49:30.702Z"
+    },
+    "cb517d005a384349": {
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "publishedAt": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "seenAt": "2026-12-10T08:49:30.702Z"
+    },
+    "411f6e2d31f486f5": {
+      "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
+      "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
+      "publishedAt": "Sat, 21 Nov 2026 08:41:43 GMT",
+      "seenAt": "2026-12-10T08:49:30.702Z"
+    },
+    "9577030bdaf7c4d4": {
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "title": "A quote from Claude Model 4",
+      "publishedAt": "2026-12-10T07:35:15+00:00",
+      "seenAt": "2026-12-10T08:49:30.702Z"
+    },
+    "ec8b3cc9d965d33f": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "publishedAt": "2026-12-09T18:19:04-05:00",
+      "seenAt": "2026-12-10T08:49:30.702Z"
     }
   },
   "nodeReviews": {
@@ -2559,44 +2595,44 @@
       "reason": "No source material references Project Glasswing or provides updated information about it. Cannot confirm or update the existing definition from these sources."
     },
     "prompt": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
-      "reason": "No source material addresses or updates the definition of a prompt. Definition remains accurate."
+      "reason": "No source material updates or contradicts this foundational definition. It remains accurate."
     },
     "prompt-compression": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
-      "reason": "No source material addresses prompt compression techniques. Definition remains accurate."
+      "reason": "No source material updates this definition. It remains technically accurate and relevant."
     },
     "prompt-engineering": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
-      "reason": "No source material addresses prompt engineering. Definition remains accurate."
+      "reason": "No source material contradicts this definition. It remains accurate, though the past-tense framing ('For two years') is a stylistic choice already baked in."
     },
     "prompt-injection": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
-      "reason": "No source material addresses prompt injection. Definition remains accurate."
+      "reason": "No source material directly addresses prompt injection. The definition remains accurate and the threat described is well-established."
     },
     "proprietary-model": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
-      "reason": "No source material directly addresses the proprietary vs. open-weight model distinction. Definition remains accurate."
+      "reason": "No source material materially updates this definition. The Anthropic IPO mention in sources is tangential and does not change the technical definition of proprietary models."
     },
     "purple-team": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
       "reason": "No source material addresses purple teaming. Definition remains accurate."
     },
     "purpose-built-ai-infrastructure": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
-      "reason": "The AWS HuggingFace blog touches on co-optimized infrastructure for AI (accelerators, networking, storage) and is consistent with the existing definition, but does not introduce new concepts that would require a revision."
+      "reason": "No source material addresses this topic. Definition remains accurate."
     },
     "quantization": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
-      "reason": "No source material addresses quantization. Definition remains accurate."
+      "reason": "No source material addresses quantization. Definition remains technically accurate."
     },
     "rag": {
       "lastReviewedAt": "2026-05-13T19:53:32.068Z",
@@ -3432,6 +3468,16 @@
       "lastReviewedAt": "2026-12-10T07:21:08.550Z",
       "status": "keep",
       "reason": "No source material addresses process reward models. Definition stands."
+    },
+    "project-solara": {
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material references Project Solara in any form. The definition makes specific claims (Android-based OS, Microsoft/Qualcomm/MediaTek partnership, Build 2026 announcement, prototype form factors) that cannot be verified or refuted. This entry carries hallucination risk and should be flagged for independent verification before retention."
+    },
+    "prompt-caching": {
+      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
+      "status": "keep",
+      "reason": "No source material addresses prompt caching. The definition accurately reflects how providers like Anthropic and OpenAI implement caching discounts and the structural implications for prompt design."
     }
   }
 }
