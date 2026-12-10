@@ -1,75 +1,85 @@
 {
-  "generatedAt": "2026-12-09T03:14:55.513Z",
+  "generatedAt": "2026-12-10T07:21:08.550Z",
   "model": "claude-sonnet-4-6",
   "sourcesConfigured": 15,
   "articlesConsidered": [
     {
-      "id": "9a109a2f46a7df50",
-      "source": "Last Week in AI",
-      "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
-      "url": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
-      "publishedAt": "Wed, 11 Nov 2026 14:21:42 GMT"
-    },
-    {
-      "id": "32a73805d6620782",
-      "source": "OpenAI News",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "publishedAt": "Tue, 08 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "id": "6beea8712156a3d5",
+      "id": "ede7fc8631d5ca63",
       "source": "Google AI Blog",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000"
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000"
     },
     {
-      "id": "a461798baf540a15",
+      "id": "4fd2cc89ad01d2aa",
+      "source": "Hugging Face Blog",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "publishedAt": "Wed, 09 Dec 2026 19:14:53 GMT"
+    },
+    {
+      "id": "550e879ddd76b94f",
+      "source": "OpenAI News",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "id": "5f549e748d4f2a3e",
       "source": "Stratechery",
-      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-      "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000"
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
+      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000"
     },
     {
-      "id": "1f03186d2e3d68e6",
-      "source": "AI Snake Oil",
-      "title": "Management consulting is not a thin wrapper on intelligence",
-      "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
-      "publishedAt": "Mon, 23 Nov 2026 20:12:32 GMT"
+      "id": "95f481b9110502c6",
+      "source": "Last Week in AI",
+      "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+      "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+      "publishedAt": "Tue, 01 Dec 2026 09:59:52 GMT"
     },
     {
-      "id": "bbf2210fd873f436",
+      "id": "71ed6a6ef600c2e7",
       "source": "Simon Willison's Weblog",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "publishedAt": "2026-12-08T23:58:28+00:00"
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "publishedAt": "2026-12-10T01:39:20+00:00"
     }
   ],
   "harvestedTerms": [
     {
       "article": {
-        "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
-        "url": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias"
+        "title": "Try your Google AI Ultra plan in eligible coding agents",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
       },
-      "summary": "A news roundup covering five weeks of AI developments: Nvidia/Jensen Huang spy investigation, Anthropic's IPO pricing at ~$1.4T valuation, Anthropic warning it may be nearing recursive self-improvement threshold, new Mythos/Fable model releases, and broader market signals including AI spending slowdown. Key themes: corporate governance under geopolitical pressure, AI lab financial milestones, and RSI safety triggers.",
+      "summary": "Google AI Ultra plan now lets subscribers access Gemini 4 models inside eligible third-party coding agents (Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi) through a dedicated monthly allowance pilot. The post introduces several new Gemini 4 model variants (Neon, Carbon, Hydrogen) alongside already-known Gemini 3.5 Flash-Lite, and frames the integration around agentic workflows. It's primarily a product/feature announcement with limited conceptual novelty.",
       "longlistAdditions": [],
-      "longlistUpdates": [],
+      "longlistUpdates": [
+        {
+          "id": "gemini-4-neon",
+          "label": "Gemini 4 Neon",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        },
+        {
+          "id": "gemini-4-carbon",
+          "label": "Gemini 4 Carbon",
+          "sourceAdded": true,
+          "sourceCount": 3,
+          "independentSourceCount": 2
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "label": "Gemini 4 Hydrogen",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        }
+      ],
       "rejections": [
         {
-          "label": "Anthropic IPO",
-          "reason": "already in graph (label match)"
-        },
-        {
-          "label": "Recursive Self-Improvement",
-          "reason": "already in graph (label match)"
-        },
-        {
-          "label": "Run-Rate Revenue",
-          "reason": "already in graph (label match)"
-        },
-        {
-          "label": "Neocloud",
+          "label": "Google Antigravity",
           "reason": "already in graph (label match)"
         }
       ],
@@ -77,27 +87,34 @@
     },
     {
       "article": {
-        "title": "Scaling a coordinated response to critical vulnerabilities",
-        "url": "https://openai.com/index/vulnerability-response-with-ai"
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
       },
-      "summary": "OpenAI describes using Codex and frontier models (specifically Daybreak) to coordinate responses to critical software vulnerabilities, including NemesIIS (a chain of logic flaws in .NET affecting Exchange and SharePoint). The piece introduces 'Patch the Planet' as a programme for open-source security, describes an AI-accelerated defender-attacker dynamic, and positions AI-assisted coordinated disclosure as a scalable security practice. The article is primarily a product/initiative announcement with security framing.",
+      "summary": "A hackathon post-mortem describing a privacy-preserving AI gateway built on Lenovo's ThinkStation PGX (NVIDIA GB10), using small specialised models for OCR, PII anonymisation, sensitivity classification, and complexity routing. Key themes: on-premise AI for data sovereignty, vocabulary-specialised models for Portuguese, continuous learning loops, and a three-tier content policy replacing PII-only filtering.",
       "longlistAdditions": [],
-      "longlistUpdates": [],
+      "longlistUpdates": [
+        {
+          "id": "vocab-specialization",
+          "label": "Vocabulary Specialization",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        },
+        {
+          "id": "decision-model",
+          "label": "Decision Model",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        }
+      ],
       "rejections": [
         {
-          "label": "Coordinated Disclosure",
+          "label": "Small Language Model",
           "reason": "already in graph (label match)"
         },
         {
-          "label": "Patch the Planet",
-          "reason": "could not generate id"
-        },
-        {
-          "label": "Daybreak",
-          "reason": "could not generate id"
-        },
-        {
-          "label": "Offense-Defense Balance",
+          "label": "Privacy by Design",
           "reason": "already in graph (label match)"
         }
       ],
@@ -105,33 +122,54 @@
     },
     {
       "article": {
-        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
       },
-      "summary": "Google announces Nano Banana 3, its latest image generation model, rolling out in Google Search with improvements in instruction following, character consistency, real-world knowledge, and transparent background support. The article is primarily a product launch announcement with minimal conceptual depth.",
-      "longlistAdditions": [],
-      "longlistUpdates": [],
-      "rejections": [
+      "summary": "OpenAI announces a partnership with Moonshot (an online safety NGO) to introduce in-chat warnings, conversation termination, and account access pauses for users showing persistent violent ideation in ChatGPT. The piece describes a layered violence-prevention architecture combining model training, real-time behavioral monitoring, and account enforcement, developed in consultation with clinicians and threat assessment specialists.",
+      "longlistAdditions": [
         {
-          "label": "Nano Banana 3",
-          "reason": "already in graph (id match)"
+          "id": "violence-fixation-intervention",
+          "label": "Violence-Fixation Intervention"
+        },
+        {
+          "id": "behavioral-pattern-monitoring",
+          "label": "Behavioral Pattern Monitoring"
+        },
+        {
+          "id": "ai-safety-lab-ngo",
+          "label": "AI Safety Lab (NGO)"
+        },
+        {
+          "id": "moonshot-org",
+          "label": "Moonshot"
         }
       ],
+      "longlistUpdates": [],
+      "rejections": [],
       "proposalsQueued": []
     },
     {
       "article": {
-        "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-        "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/"
+        "title": "iOS and AI, The App Inversion, AI Abstraction",
+        "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/"
       },
-      "summary": "Paywalled Stratechery daily update covering the Nvidia-Mellanox acquisition story framed as a trade-offs analysis, plus the New York Times acquiring Letterboxd. The excerpt is a subscription gate — no substantive article body is accessible. Minimal terminological yield.",
-      "longlistAdditions": [],
+      "summary": "Ben Thompson argues that iOS needs to be fundamentally rethought for the AI era, suggesting Apple's software position is more precarious than recognized. The excerpt is paywalled beyond the opening, but the framing involves platform inversion and AI abstraction themes associated with Thompson's Aggregator Theory work.",
+      "longlistAdditions": [
+        {
+          "id": "app-inversion",
+          "label": "App Inversion"
+        },
+        {
+          "id": "ai-abstraction",
+          "label": "AI Abstraction"
+        }
+      ],
       "longlistUpdates": [
         {
           "id": "aggregator-theory",
           "label": "Aggregator Theory",
           "sourceAdded": true,
-          "sourceCount": 11,
+          "sourceCount": 12,
           "independentSourceCount": 1
         }
       ],
@@ -140,106 +178,99 @@
     },
     {
       "article": {
-        "title": "Management consulting is not a thin wrapper on intelligence",
-        "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin"
+        "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+        "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back"
       },
-      "summary": "A substantive essay by Kapoor and Moshtagi arguing that management consulting's value is not reducible to information processing — and therefore AI is not an existential threat to the industry. The piece introduces a five-part value decomposition (analysis, judgment, coordination, credibility, accountability) and argues that only the first is well-served by current AI. It also applies a 'general-purpose technology' framework to predict that AI will create new consulting demand, not just destroy old work. Rich with transferable framing concepts for knowledge-work and AI-impact analysis.",
+      "summary": "LWIAI #349 covers the Nvidia/Jensen Huang reinstatement drama, the claimed Claude-assisted Riemann Hypothesis proof via Lean formalization, Anthropic's volatile IPO debut, and the launch of Claude Ship. Key trackable terms: Lean formalization as a proof-verification method, Cogentic as a named multi-agent math system, Claude Ship as a new coding-agent product, and the IPO's novel dual-class capital structure.",
       "longlistAdditions": [
         {
-          "id": "thin-wrapper-on-intelligence",
-          "label": "Thin Wrapper on Intelligence"
+          "id": "cogentic",
+          "label": "Cogentic"
         },
         {
-          "id": "general-purpose-technology-framework",
-          "label": "General-Purpose Technology Framework"
-        },
-        {
-          "id": "consulting-value-stack",
-          "label": "Consulting Value Stack"
-        },
-        {
-          "id": "ai-adoption-as-organizational-problem",
-          "label": "AI Adoption as Organizational Problem"
+          "id": "claude-ship",
+          "label": "Claude Ship"
         }
       ],
-      "longlistUpdates": [],
-      "rejections": [],
-      "proposalsQueued": [],
-      "mustReadFlagged": {
-        "priority": 1,
-        "reason": "A rigorous, evidence-grounded intervention in one of AI's most consequential debates — what knowledge work actually consists of, and why 'AI will automate it' arguments so often misfire. Kapoor and Moshtagi's five-part value decomposition and general-purpose-technology framework are transferable to any professional domain, making this essential reading for anyone thinking carefully about AI's economic effects rather than accepting displacement narratives at face value."
-      }
+      "longlistUpdates": [
+        {
+          "id": "lean-formalization",
+          "label": "Lean Formalization",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 2
+        }
+      ],
+      "rejections": [
+        {
+          "label": "Anthropic IPO",
+          "reason": "already in graph (label match)"
+        }
+      ],
+      "proposalsQueued": []
     },
     {
       "article": {
-        "title": "The Datasette JSON API (Datasette Advent Day 8)",
-        "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+        "title": "PSF Fundraiser campaign for 2026",
+        "url": "https://simonwillison.net/2026/Dec/10/donate/"
       },
-      "summary": "Simon Willison's brief link post introducing the Datasette 1.0 alpha JSON API, covering data reading/modification and API key scoping. Very thin content — primarily a pointer to a video tutorial.",
+      "summary": "Simon Willison's brief link post promoting the Python Software Foundation 2026 fundraiser, featuring a fun snake-making tool. This is a community/charity announcement with no substantive AI or terminology content.",
       "longlistAdditions": [],
-      "longlistUpdates": [
-        {
-          "id": "datasette",
-          "label": "Datasette",
-          "sourceAdded": true,
-          "sourceCount": 4,
-          "independentSourceCount": 1
-        }
-      ],
+      "longlistUpdates": [],
       "rejections": [],
       "proposalsQueued": []
     }
   ],
   "definitionReviews": [
     {
-      "id": "performative-misalignment",
+      "id": "post-training",
       "status": "keep",
-      "reason": "No source material addresses this concept. Definition stands as written."
+      "reason": "No source material addresses post-training concepts. The existing definition is accurate and well-scoped."
     },
     {
-      "id": "permanent-underclass",
+      "id": "post-training-scaling",
       "status": "keep",
-      "reason": "The consulting essay touches tangentially on AI economic impact but does not specifically address the permanent underclass hypothesis or update the definition's framing. No material change warranted."
+      "reason": "No source material addresses post-training scaling. The existing definition remains accurate."
     },
     {
-      "id": "permission-creep",
+      "id": "pre-deployment-evaluation",
       "status": "keep",
-      "reason": "No source material addresses permission creep in agentic systems. Definition stands."
+      "reason": "No source material addresses pre-deployment evaluation processes or institutions. Definition stands."
     },
     {
-      "id": "perplexity",
+      "id": "prefill-decode-disaggregation",
       "status": "keep",
-      "reason": "No source material references Perplexity or its Computer product. Definition stands."
+      "reason": "No source material addresses LLM inference architecture. Definition stands."
     },
     {
-      "id": "persistent-memory",
+      "id": "pretraining",
       "status": "keep",
-      "reason": "No source material addresses persistent memory in AI agents. Definition stands."
+      "reason": "No source material addresses pretraining. Definition stands."
     },
     {
-      "id": "persona-driven-jailbreaking",
-      "status": "keep",
-      "reason": "No source material addresses jailbreaking techniques. Definition stands."
+      "id": "privacy-by-design",
+      "status": "insufficient_evidence",
+      "reason": "The Hugging Face hackathon article touches on data sovereignty and on-premise AI processing in regulated sectors, which is adjacent to this topic, but does not provide enough substantive new information to justify a definition refresh."
     },
     {
-      "id": "personal-software",
+      "id": "private-eval-dataset",
       "status": "keep",
-      "reason": "No source material addresses personal or bespoke AI-assisted software. Definition stands."
+      "reason": "No source material addresses benchmark contamination or private evaluation datasets. Definition stands."
     },
     {
-      "id": "pilot-purgatory",
+      "id": "proactive-agent",
       "status": "keep",
-      "reason": "No source material addresses enterprise AI deployment challenges. Definition stands."
+      "reason": "No source material addresses proactive agents or the KAIROS project. Definition stands."
     },
     {
-      "id": "planner-worker",
+      "id": "process-reward-model",
       "status": "keep",
-      "reason": "No source material addresses planner-worker architecture. Definition stands."
+      "reason": "No source material addresses process reward models. Definition stands."
     },
     {
-      "id": "planning",
-      "status": "keep",
-      "reason": "No source material addresses agentic planning. Definition stands."
+      "id": "project-glasswing",
+      "status": "insufficient_evidence",
+      "reason": "No source material references Project Glasswing or provides updated information about it. Cannot confirm or update the existing definition from these sources."
     }
   ],
   "notes": []

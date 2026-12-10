@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T03:14:55.513Z",
-    "entryCount": 333,
+    "generatedAt": "2026-12-10T07:21:08.550Z",
+    "entryCount": 341,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -5192,12 +5192,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Tue, 08 Dec 2026 11:00:00 +0000",
           "firstSeen": "2026-12-09T03:14:55.513Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+          "domain": "stratechery.com",
+          "title": "iOS and AI, The App Inversion, AI Abstraction",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
         }
       ],
-      "sourceCount": 11,
+      "sourceCount": 12,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-06-02T20:47:42.877Z",
-      "dateLastSeen": "2026-12-09T03:14:55.513Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
       "sz": 14,
       "fullName": "Aggregator Theory (Stratechery)",
       "proposalReason": "A named analytic framework with significant ongoing use in AI business-model discussions; not yet in the graph and surfaces repeatedly in AI-era platform-strategy writing."
@@ -8709,12 +8717,20 @@
           "sourceLabel": "Hugging Face Blog",
           "publishedAt": "Wed, 21 Oct 2026 17:35:36 GMT",
           "firstSeen": "2026-10-21T22:03:58.255Z"
+        },
+        {
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "domain": "huggingface.co",
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Wed, 09 Dec 2026 19:14:53 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-21T22:03:58.255Z",
-      "dateLastSeen": "2026-10-21T22:03:58.255Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
       "sz": 14,
       "fullName": "Vocabulary Specialization (Domain-Specific Tokenizer Adaptation)",
       "proposalReason": "A technically precise term naming a distinct optimisation layer (the tokenizer/vocabulary level) that is rarely discussed separately from fine-tuning or quantization. Worth tracking as the SLM deployment space matures and cost pressure on inference grows."
@@ -10465,12 +10481,20 @@
           "sourceLabel": "Hugging Face Blog",
           "publishedAt": "Tue, 27 Oct 2026 17:16:52 GMT",
           "firstSeen": "2026-10-27T21:49:48.879Z"
+        },
+        {
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "domain": "huggingface.co",
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Wed, 09 Dec 2026 19:14:53 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-27T21:49:48.879Z",
-      "dateLastSeen": "2026-10-27T21:49:48.879Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
       "sz": 14,
       "fullName": "Decision Model (Calibrated-Output AI Model)",
       "proposalReason": "A named model category distinct from generative/chat and from pure classifier models; the calibration-as-output framing is a useful terminological distinction for agentic deployment contexts."
@@ -10640,12 +10664,20 @@
           "sourceLabel": "The Verge — AI",
           "publishedAt": "2026-10-27T16:48:58-04:00",
           "firstSeen": "2026-10-27T21:49:48.879Z"
+        },
+        {
+          "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+          "domain": "lastweekin.ai",
+          "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+          "sourceLabel": "Last Week in AI",
+          "publishedAt": "Tue, 01 Dec 2026 09:59:52 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-27T21:49:48.879Z",
-      "dateLastSeen": "2026-10-27T21:49:48.879Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
       "sz": 14,
       "fullName": "Lean Formalization (Formal Proof Verification)",
       "proposalReason": "New term introduced in the article as a specific technical verification mechanism for AI-generated proofs; has lasting relevance as AI-in-science discourse matures."
@@ -11470,12 +11502,20 @@
           "sourceLabel": "Google AI Blog",
           "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
           "firstSeen": "2026-12-08T05:58:14.013Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "domain": "blog.google",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-28T22:11:47.310Z",
-      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
       "sz": 14,
       "fullName": "Gemini 4 Carbon (Google DeepMind)",
       "nodeType": "product",
@@ -12698,12 +12738,20 @@
           "sourceLabel": "Google AI Blog",
           "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
           "firstSeen": "2026-12-08T05:58:14.013Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "domain": "blog.google",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-08T05:58:14.013Z",
-      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
       "sz": 14,
       "fullName": "Gemini 4 Neon (Google DeepMind)",
       "nodeType": "product",
@@ -12733,12 +12781,20 @@
           "sourceLabel": "Google AI Blog",
           "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
           "firstSeen": "2026-12-08T05:58:14.013Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "domain": "blog.google",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-08T05:58:14.013Z",
-      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
       "sz": 14,
       "fullName": "Gemini 4 Hydrogen (Google DeepMind)",
       "nodeType": "product",
@@ -12936,6 +12992,265 @@
       "dateLastSeen": "2026-12-09T03:14:55.513Z",
       "sz": 16,
       "proposalReason": "Reframes AI adoption away from the 'buy a tool, get productivity' narrative — a useful conceptual term for why deployment difficulty persists even as model capability improves."
+    },
+    {
+      "id": "violence-fixation-intervention",
+      "label": "Violence-Fixation Intervention",
+      "workingDef": "A class of real-time product safeguards that interrupt AI chat sessions when a user displays persistent, escalating fixation on violence — distinct from single-turn policy violations. As described in OpenAI's December 2026 announcement, these include in-chat warnings, conversation termination, and temporary account access pauses, layered on top of model refusals and account deactivation. The design philosophy draws from clinical violence threat assessment: intervening earlier in a behavioral pathway increases the probability of changing course.",
+      "clusters": [
+        "safety",
+        "human"
+      ],
+      "suggestedRels": [
+        "guardrails",
+        "human-in-the-loop",
+        "chatgpt",
+        "behavioral-audit",
+        "agent-governance"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "domain": "openai.com",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "sz": 14,
+      "proposalReason": "A novel, specifically named intervention category with a distinct product design logic rooted in violence-prevention clinical frameworks — not merely a synonym for content moderation or guardrails."
+    },
+    {
+      "id": "behavioral-pattern-monitoring",
+      "label": "Behavioral Pattern Monitoring",
+      "workingDef": "The practice of tracking patterns of user behavior across multiple messages or conversations — rather than evaluating each turn in isolation — to detect escalating risk signals. In OpenAI's violence-intervention system, this manifests as cross-conversation account review: a single message may not trigger action, but a persistent pattern of concerning engagement does. Distinct from per-turn model refusals or static policy enforcement.",
+      "clusters": [
+        "safety",
+        "context"
+      ],
+      "suggestedRels": [
+        "guardrails",
+        "human-in-the-loop",
+        "context-entropy",
+        "evals",
+        "behavioral-audit"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "domain": "openai.com",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "sz": 14,
+      "proposalReason": "Captures an architectural distinction — session-level and cross-session pattern detection vs. turn-level content moderation — that has implications beyond this specific use case and is likely to recur as AI safety discourse matures."
+    },
+    {
+      "id": "ai-safety-lab-ngo",
+      "label": "AI Safety Lab (NGO)",
+      "workingDef": "A specialist unit within a civil-society or non-governmental organization that embeds external domain expertise (clinicians, threat assessment professionals, policy practitioners) into AI product development processes. As exemplified by Moonshot's AI Safety Lab partnering with OpenAI, these bodies are distinct from internal lab safety teams: they supply real-world practitioner knowledge and independent validation, testing model responses against real-world cases rather than synthetic benchmarks. Part of an emerging ecosystem of third-party safety infrastructure around frontier AI products.",
+      "clusters": [
+        "safety",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "agent-governance",
+        "guardrails",
+        "red-teaming",
+        "independent-model-evaluation",
+        "frontier-red-team"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "domain": "openai.com",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "sz": 14,
+      "proposalReason": "Names an emerging institutional form — the NGO-embedded AI safety unit that co-designs product safeguards — which differs from both internal red teams and academic evaluators and is likely to become a recurring actor category in AI governance discourse."
+    },
+    {
+      "id": "moonshot-org",
+      "label": "Moonshot",
+      "workingDef": "A global non-governmental organization specializing in online safety and violence prevention, founded over a decade before its 2026 AI partnership with OpenAI. Through its AI Safety Lab, Moonshot embeds clinicians and threat assessment specialists into AI product development to shape how AI systems recognize and respond to signs of potential harm. It is distinct from AI labs' internal safety functions; its role is as an independent expert partner providing real-world violence-prevention practitioner knowledge.",
+      "clusters": [
+        "safety",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "guardrails",
+        "agent-governance",
+        "frontier-red-team",
+        "independent-model-evaluation",
+        "chatgpt"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "domain": "openai.com",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "sz": 14,
+      "nodeType": "product",
+      "proposalReason": "A named, recurring institutional actor in AI safety partnerships — worth tracking as an example of the emerging civil-society layer in frontier AI governance."
+    },
+    {
+      "id": "app-inversion",
+      "label": "App Inversion",
+      "workingDef": "A framing coined or invoked by Ben Thompson (Stratechery) to describe the structural reversal of the app ecosystem under AI conditions — the idea that AI abstractions may displace app-layer products as the primary interface between users and functionality, inverting the platform hierarchy that iOS and the App Store established. The specific argument is paywalled, but the concept fits Thompson's broader Aggregator Theory framework applied to the transition from app-centric to AI-centric software architectures.",
+      "clusters": [
+        "landscape",
+        "business"
+      ],
+      "suggestedRels": [
+        "aggregator-theory",
+        "saaspocalypse",
+        "vertical-ai",
+        "agentic-web"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+          "domain": "stratechery.com",
+          "title": "iOS and AI, The App Inversion, AI Abstraction",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "sz": 16,
+      "proposalReason": "Proposed as a new longlist candidate based on the article title framing; likely describes the thesis of AI disrupting the app-platform model."
+    },
+    {
+      "id": "ai-abstraction",
+      "label": "AI Abstraction",
+      "workingDef": "A framing for the layer of AI capability that sits between users and underlying software or apps — the idea that large language models and agentic systems create a new abstraction layer that can subsume or bypass traditional application interfaces. Used in Thompson's Stratechery analysis to explore how AI restructures software architecture and platform dynamics.",
+      "clusters": [
+        "landscape",
+        "technical"
+      ],
+      "suggestedRels": [
+        "agentic-web",
+        "vertical-ai",
+        "wrapper",
+        "software-3",
+        "orchestrator"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+          "domain": "stratechery.com",
+          "title": "iOS and AI, The App Inversion, AI Abstraction",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "sz": 16,
+      "proposalReason": "New candidate; appears as a core concept in this article's framing of how AI changes software layering."
+    },
+    {
+      "id": "cogentic",
+      "label": "Cogentic",
+      "workingDef": "Google Research's named multi-agent orchestration system for automated mathematical proof discovery, described in six papers published November 25, 2026. Cogentic produced claimed proofs of the log-rank conjecture (open since 1988) and Harary's edge reconstruction conjecture (1964), among others. Unlike Alpöge's Riemann proof, Google did not release Lean 4 formalizations at time of publication, promising them in a companion submission. Notable as an industrialised system for large-scale autonomous mathematical reasoning, distinct from individual human-AI collaboration.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "suggestedRels": [
+        "ai-mathematics",
+        "lean-formalization",
+        "multi-agent",
+        "planning"
+      ],
+      "sources": [
+        {
+          "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+          "domain": "lastweekin.ai",
+          "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+          "sourceLabel": "Last Week in AI",
+          "publishedAt": "Tue, 01 Dec 2026 09:59:52 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "sz": 14,
+      "fullName": "Cogentic (Google Research Multi-Agent Proof System)",
+      "nodeType": "product",
+      "proposalReason": "New named system not yet in graph; notable as a named multi-agent math research platform producing multiple conjecture proofs simultaneously."
+    },
+    {
+      "id": "claude-ship",
+      "label": "Claude Ship",
+      "workingDef": "Anthropic's product suite allowing AI agents to autonomously review code changes, fix issues such as failing tests, and approve or merge pull requests. Launched 2026, it extends Claude Code into the CI/CD pipeline as an autonomous code review and gating agent, moving beyond interactive coding assistance toward unsupervised code lifecycle management.",
+      "clusters": [
+        "tools",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "claude-code",
+        "coding-agent",
+        "continuous-ai",
+        "agentic-engineering",
+        "guardrails"
+      ],
+      "sources": [
+        {
+          "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+          "domain": "lastweekin.ai",
+          "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+          "sourceLabel": "Last Week in AI",
+          "publishedAt": "Tue, 01 Dec 2026 09:59:52 GMT",
+          "firstSeen": "2026-12-10T07:21:08.550Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "sz": 14,
+      "fullName": "Claude Ship (Anthropic Autonomous Code Review Suite)",
+      "nodeType": "product",
+      "proposalReason": "New named product not in graph; represents a meaningful expansion of coding-agent scope into autonomous code-review gating — trackable as the category of 'autonomous CI agent' takes shape."
     }
   ]
 }

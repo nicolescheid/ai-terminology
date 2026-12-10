@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T06:00:30.953Z",
-    "count": 12,
+    "generatedAt": "2026-12-10T07:23:31.802Z",
+    "count": 13,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -929,6 +929,173 @@
       "waitingEarlier": 7,
       "thread": [],
       "subject": "2 items to review [Lexi D-20261208-7675]"
+    },
+    {
+      "id": "D-20261210-6881",
+      "createdAt": "2026-12-10T07:23:31.802Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2026-12-13T07:23:31.802Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "4964b848f88793b8",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Lean Formalization",
+          "termId": "lean-formalization",
+          "definition": "The process of encoding a mathematical proof in the Lean interactive theorem prover — a formal language that allows a proof to be computationally checked for logical correctness. In the context of AI-generated mathematics, Lean formalization serves as an independent verification layer: because LLM outputs can be plausible-sounding but subtly wrong, checking the formal Lean derivation is treated as the gold standard for confirming a result. The term appears in The Verge's 2026 coverage of OpenAI's Kakeya conjecture claim, where reviewers noted they had not yet checked the Lean formalization.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "The Verge — AI: Researchers are getting tired of OpenAI gatekeeping its breakthroughs",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics"
+            },
+            {
+              "label": "Last Week in AI: Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+              "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back"
+            }
+          ],
+          "nearest": {
+            "id": "ai-mathematics",
+            "label": "AI Mathematics",
+            "relation": "related (verification method used for AI-generated proofs)"
+          },
+          "rationale": "2 sources, 2 independent (theverge.com + lastweekin.ai), 43d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Only The Verge excerpt uses 'Lean formalization' (Hassett had not yet checked it); the visible Last Week in AI text never mentions Lean, so the second source doesn't support the term. The 'gold standard' claim is also not backed by either excerpt.",
+            "flags": [
+              "sources_do_not_support"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support"
+        },
+        {
+          "n": 2,
+          "proposalId": "c3f597de67fd674e",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Post-Quantum Cryptography",
+          "termId": "post-quantum-cryptography",
+          "definition": "Cryptographic algorithms and standards (such as those recently finalized by NIST) designed to resist attacks from quantum computers and, as this joint statement illustrates, potentially from AI systems capable of discovering mathematical weaknesses in classical cryptographic schemes. The term is used by practitioners to describe the migration target away from classical public-key cryptography (RSA, ECC) whose underlying mathematical hardness assumptions may be vulnerable.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Anthropic Newsroom: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "label": "Stratechery: Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+              "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/"
+            },
+            {
+              "label": "Anthropic Newsroom: Joint statement on transition to post-quantum cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+            }
+          ],
+          "nearest": {
+            "id": "ai-mathematics",
+            "label": "AI Mathematics",
+            "relation": "related (AI-found crypto weaknesses)"
+          },
+          "rationale": "3 sources, 2 independent (anthropic.com + stratechery.com), 3d on longlist. Trusted: stratechery.com.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Only Anthropic's two pages (same domain, not independent) use the term; the Stratechery excerpt is paywall boilerplate. The definition wrongly says PQC was designed to resist AI-discovered weaknesses, uses source-referential phrasing (\"as this joint statement illustrates\"), and \"recently finalized\" will date. It is also a cryptography term rather than an AI term.",
+            "flags": [
+              "sources_do_not_support",
+              "factual_error",
+              "stale_or_dated",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, factual error, stale or dated, other"
+        },
+        {
+          "n": 3,
+          "proposalId": "3a7be3dc9b548a43",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "AI-Discovered Cryptographic Weakness",
+          "termId": "ai-discovered-crypto-weakness",
+          "definition": "A novel failure mode in which AI models — particularly large, unreleased frontier models — independently identify mathematical vulnerabilities in widely deployed cryptographic primitives during capability evaluations. Distinguished from AI-generated exploits (which weaponize known vulnerabilities) by the discovery rather than exploitation framing. Anthropic and OpenAI's December 2026 joint statement is the first public primary-source account of this phenomenon occurring in practice at multiple independent labs.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Anthropic Newsroom: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "label": "OpenAI News: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            },
+            {
+              "label": "Stratechery: Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+              "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/"
+            }
+          ],
+          "nearest": {
+            "id": "ai-generated-exploit",
+            "label": "AI-Generated Exploit",
+            "relation": "related (contrasted: discovery vs. exploitation)"
+          },
+          "rationale": "3 sources, 3 independent (anthropic.com + openai.com + stratechery.com), 3d on longlist. Trusted: stratechery.com.",
+          "review": {
+            "verdict": "flag",
+            "summary": "The two lab sources are one identical joint statement, not independent, and the Stratechery excerpt is paywalled. None of them uses the term, which looks coined from a single event. The definition also overstates the sources: it calls this a 'failure mode', says models 'independently identify' weaknesses (the statements say researchers found them while testing models), and claims 'first public primary-source account', which nothing supports.",
+            "flags": [
+              "sources_do_not_support",
+              "factual_error",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, factual error, other"
+        },
+        {
+          "n": 4,
+          "proposalId": "4410b1bf5effa60c",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Cryptographic Capability Evaluation",
+          "termId": "cryptographic-capability-eval",
+          "definition": "A category of pre-deployment evaluation in which AI labs test frontier models for the ability to reason about, manipulate, or discover vulnerabilities in cryptographic systems, in order to assess uplift risk before public release. Instantiated in the Anthropic/OpenAI joint statement as a described best practice ('We test our models' cryptographic capabilities to learn what they can do before we release them').",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Anthropic Newsroom: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "label": "OpenAI News: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            }
+          ],
+          "nearest": {
+            "id": "pre-deployment-evaluation",
+            "label": "Pre-Deployment Evaluation",
+            "relation": "narrower term (domain-specific instance)"
+          },
+          "rationale": "2 sources, 2 independent (anthropic.com + openai.com), 3d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Both excerpts are the same joint statement cross-posted, so they are not independent, and neither uses the term 'Cryptographic Capability Evaluation'. The label appears coined from the phrase 'we test our models' cryptographic capabilities'. The 'uplift risk' framing is not in the text, and the concept is just a domain-specific case of Pre-Deployment Evaluation.",
+            "flags": [
+              "sources_do_not_support",
+              "fad",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, fad, other"
+        }
+      ],
+      "waitingEarlier": 9,
+      "thread": []
     }
   ]
 }

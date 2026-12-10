@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-09T03:14:55.513Z",
-  "reviewCursor": 324,
+  "lastRunAt": "2026-12-10T07:21:08.550Z",
+  "reviewCursor": 334,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -1789,6 +1789,42 @@
       "title": "The Datasette JSON API (Datasette Advent Day 8)",
       "publishedAt": "2026-12-08T23:58:28+00:00",
       "seenAt": "2026-12-09T03:14:55.513Z"
+    },
+    "ede7fc8631d5ca63": {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
+      "seenAt": "2026-12-10T07:21:08.550Z"
+    },
+    "4fd2cc89ad01d2aa": {
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "publishedAt": "Wed, 09 Dec 2026 19:14:53 GMT",
+      "seenAt": "2026-12-10T07:21:08.550Z"
+    },
+    "550e879ddd76b94f": {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "seenAt": "2026-12-10T07:21:08.550Z"
+    },
+    "5f549e748d4f2a3e": {
+      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
+      "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000",
+      "seenAt": "2026-12-10T07:21:08.550Z"
+    },
+    "95f481b9110502c6": {
+      "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+      "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+      "publishedAt": "Tue, 01 Dec 2026 09:59:52 GMT",
+      "seenAt": "2026-12-10T07:21:08.550Z"
+    },
+    "71ed6a6ef600c2e7": {
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "title": "PSF Fundraiser campaign for 2026",
+      "publishedAt": "2026-12-10T01:39:20+00:00",
+      "seenAt": "2026-12-10T07:21:08.550Z"
     }
   },
   "nodeReviews": {
@@ -2513,14 +2549,14 @@
       "reason": "No source material addresses agentic planning. Definition stands."
     },
     "proactive-agent": {
-      "lastReviewedAt": "2026-05-11T19:45:39.014Z",
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
       "status": "keep",
-      "reason": "No source material addresses proactive agents or KAIROS. Definition stands."
+      "reason": "No source material addresses proactive agents or the KAIROS project. Definition stands."
     },
     "project-glasswing": {
-      "lastReviewedAt": "2026-05-11T19:45:39.014Z",
-      "status": "keep",
-      "reason": "No source material references Project Glasswing. Definition stands."
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material references Project Glasswing or provides updated information about it. Cannot confirm or update the existing definition from these sources."
     },
     "prompt": {
       "lastReviewedAt": "2026-05-13T19:53:32.068Z",
@@ -3356,6 +3392,46 @@
       "lastReviewedAt": "2026-12-09T03:14:55.513Z",
       "status": "keep",
       "reason": "No source material addresses personal or bespoke AI-assisted software. Definition stands."
+    },
+    "post-training": {
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "keep",
+      "reason": "No source material addresses post-training concepts. The existing definition is accurate and well-scoped."
+    },
+    "post-training-scaling": {
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "keep",
+      "reason": "No source material addresses post-training scaling. The existing definition remains accurate."
+    },
+    "pre-deployment-evaluation": {
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "keep",
+      "reason": "No source material addresses pre-deployment evaluation processes or institutions. Definition stands."
+    },
+    "prefill-decode-disaggregation": {
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "keep",
+      "reason": "No source material addresses LLM inference architecture. Definition stands."
+    },
+    "pretraining": {
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "keep",
+      "reason": "No source material addresses pretraining. Definition stands."
+    },
+    "privacy-by-design": {
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "insufficient_evidence",
+      "reason": "The Hugging Face hackathon article touches on data sovereignty and on-premise AI processing in regulated sectors, which is adjacent to this topic, but does not provide enough substantive new information to justify a definition refresh."
+    },
+    "private-eval-dataset": {
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "keep",
+      "reason": "No source material addresses benchmark contamination or private evaluation datasets. Definition stands."
+    },
+    "process-reward-model": {
+      "lastReviewedAt": "2026-12-10T07:21:08.550Z",
+      "status": "keep",
+      "reason": "No source material addresses process reward models. Definition stands."
     }
   }
 }
