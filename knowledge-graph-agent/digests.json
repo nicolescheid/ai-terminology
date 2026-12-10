@@ -1103,8 +1103,8 @@
       "createdAt": "2026-12-10T08:52:00.895Z",
       "autoApplyHours": 72,
       "autoApplyAt": "2026-12-13T08:52:00.895Z",
-      "sentAt": null,
-      "messageId": null,
+      "sentAt": "2026-12-10T08:52:03.672Z",
+      "messageId": "<RIkYdN2fdjFkUpSRMI0P1zqsKDHPsXQEK1IZ@ai-terminology.com>",
       "items": [
         {
           "n": 1,
@@ -1144,7 +1144,8 @@
         }
       ],
       "waitingEarlier": 9,
-      "thread": []
+      "thread": [],
+      "subject": "1 item to review [Lexi D-20261210-6e7a]"
     }
   ]
 }
