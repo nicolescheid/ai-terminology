@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:48:21.175Z",
-    "pendingCount": 12,
-    "approvedCount": 1,
+    "generatedAt": "2026-12-10T08:49:07.007Z",
+    "pendingCount": 9,
+    "approvedCount": 4,
     "appliedCount": 50,
     "rejectedCount": 1,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
@@ -3600,7 +3600,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-10T07:23:05.253Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3673,14 +3673,17 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, factual error, stale or dated, other",
       "digestId": "D-20261210-6881",
-      "digestN": 2
+      "digestN": 2,
+      "approvedAt": "2026-12-10T08:49:07.007Z",
+      "approvedBy": "nicole",
+      "decidedVia": "email-link"
     },
     {
       "id": "3a7be3dc9b548a43",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-10T07:23:05.253Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3753,14 +3756,17 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, factual error, other",
       "digestId": "D-20261210-6881",
-      "digestN": 3
+      "digestN": 3,
+      "approvedAt": "2026-12-10T08:49:07.007Z",
+      "approvedBy": "nicole",
+      "decidedVia": "email-link"
     },
     {
       "id": "4410b1bf5effa60c",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-10T07:23:05.253Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3829,10 +3835,14 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, fad, other",
       "digestId": "D-20261210-6881",
-      "digestN": 4
+      "digestN": 4,
+      "approvedAt": "2026-12-10T08:49:07.007Z",
+      "approvedBy": "nicole",
+      "decidedVia": "email-link"
     }
   ],
   "usedLinks": {
-    "qsExDxcpPhbQWIVx": "2026-12-10T08:48:21.175Z"
+    "qsExDxcpPhbQWIVx": "2026-12-10T08:48:21.175Z",
+    "8kn3pOHNluSujvRJ": "2026-12-10T08:49:07.007Z"
   }
 }
