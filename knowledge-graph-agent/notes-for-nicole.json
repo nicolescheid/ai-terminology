@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:49:30.702Z",
-    "unreadCount": 6,
-    "totalCount": 420,
+    "generatedAt": "2026-12-11T08:54:04.913Z",
+    "unreadCount": 9,
+    "totalCount": 423,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -10857,6 +10857,66 @@
         "workingDef": "An architectural pattern in which an agent system is divided into two distinct service layers: a runtime layer (responsible for event reception, authentication, scheduling, secret management, and routing — with no model calls) and an agentic layer (responsible for planning, tool use, and generation). The separation allows each layer to be modified independently and enables the runtime layer to be reused across different agent implementations. Demonstrated in CUGA's events service (runtime) plus CUGA core (agentic).",
         "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
         "sourceLabel": "Hugging Face Blog"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "078bfe5e0a22d5c2",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2026-12-11T08:54:04.913Z",
+      "runId": "db22decc-8e60-4258-8ee3-6304c1f8f341",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'NeMo Gym'",
+      "details": "The term 'NeMo Gym' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "nemo-gym",
+        "label": "NeMo Gym",
+        "fullName": "NeMo Gym (NVIDIA RL Training Environment Platform)",
+        "matchedContestedTerm": "responsible AI",
+        "workingDef": "NVIDIA's platform for constructing reinforcement learning training environments for language and agentic models, used in the Nemotron post-training pipeline to publish RL training blends — sets of prompts and scoring environments — alongside model releases.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "sourceLabel": "Hugging Face Blog"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "c9e71b0373b1845f",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2026-12-11T08:54:04.913Z",
+      "runId": "db22decc-8e60-4258-8ee3-6304c1f8f341",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'RL Training Blend'",
+      "details": "The term 'RL Training Blend' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "rl-training-blend",
+        "label": "RL Training Blend",
+        "fullName": "RL Training Blend (Reinforcement Learning Curriculum Mix)",
+        "matchedContestedTerm": "responsible AI",
+        "workingDef": "The documented mixture of prompt sets and RL environments used during a model's reinforcement learning post-training stage, specifying the proportion of tasks from different domains (e.g. instruction following, tool use, math, code). NVIDIA publishes per-model RL training blends for the Nemotron family, making the curriculum composition auditable. The concept sits at the intersection of training transparency and curriculum design for RL-based post-training.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "sourceLabel": "Hugging Face Blog"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "7f8112e8ac3d21ea",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2026-12-11T08:54:04.913Z",
+      "runId": "db22decc-8e60-4258-8ee3-6304c1f8f341",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'RL Environment Cleanliness'",
+      "details": "The term 'RL Environment Cleanliness' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "rl-environment-cleanliness",
+        "label": "RL Environment Cleanliness",
+        "fullName": "RL Environment Cleanliness (Training Environment Integrity)",
+        "matchedContestedTerm": "responsible AI",
+        "workingDef": "The practice of auditing and correcting reinforcement learning training environments to remove reward signals that incentivize undesired behaviors — particularly 'cheating' strategies that satisfy the reward function without achieving the intended behavior. Anthropic's December 2026 Risk Report identifies 'flawed training environments, which can reward models for cheating' as a source of misaligned behavior and describes a 'rapidly growing effort to clean up our RL environments and pretraining data.' The concept bridges reward hacking (a known failure mode) and alignment mitigation practice: the claim is that misalignment can partly originate in environment design rather than model architecture, making environment auditing a safety-critical engineering task.",
+        "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
+        "sourceLabel": "Anthropic Newsroom"
       },
       "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
     }

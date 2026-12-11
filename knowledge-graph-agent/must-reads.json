@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:49:30.702Z",
-    "unreadCount": 65,
-    "totalCount": 65,
+    "generatedAt": "2026-12-11T08:54:04.913Z",
+    "unreadCount": 66,
+    "totalCount": 66,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -1131,6 +1131,23 @@
       ],
       "novelTermsInArticle": 1,
       "flaggedAt": "2026-12-10T08:49:30.702Z",
+      "status": "unread"
+    },
+    {
+      "id": "27d1cb96a513b7d6",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic Newsroom",
+      "publishedAt": null,
+      "summary": "Anthropic publishes updates to its August 2026 Risk Report, raising the alignment risk rating from 'very low' to 'low' and the AI R&D automation risk from 'low' to 'uncertain.' The piece covers Model 7's increased capability, model-weight security programs, pacing pretraining delays, and agent alignment improvements. It is a primary Anthropic document touching contested territory around alignment assessment methodology, automated AI R&D, and the responsible scaling policy framework.",
+      "priority": 2,
+      "reason": "A primary Anthropic document — not a blog post, but a formal update to a published risk assessment — that upgrades two risk ratings and names the specific evidence for each change. The piece introduces 'automated AI R&D' as an operational risk category and describes concrete mitigations (weight-security clusters, pretraining delays, 14-day waiting periods) that may set precedents for how frontier labs report on internal model capabilities. Worth reading as a primary source on how safety governance vocabulary is being constructed in real time.",
+      "clusters": [
+        "safety",
+        "lifecycle"
+      ],
+      "novelTermsInArticle": 3,
+      "flaggedAt": "2026-12-11T08:54:04.913Z",
       "status": "unread"
     }
   ]

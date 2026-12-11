@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:52:00.895Z",
-    "count": 14,
+    "generatedAt": "2026-12-11T08:56:29.035Z",
+    "count": 15,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -1146,6 +1146,128 @@
       "waitingEarlier": 9,
       "thread": [],
       "subject": "1 item to review [Lexi D-20261210-6e7a]"
+    },
+    {
+      "id": "D-20261211-dc30",
+      "createdAt": "2026-12-11T08:56:29.035Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2026-12-14T08:56:29.035Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "702d4b32b055b5cf",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "SynthID",
+          "termId": "synthid",
+          "definition": "Google's watermarking system, introduced in 2023, that embeds invisible signals in AI-generated content — including text, images, audio, and video — to enable downstream verification of AI provenance. Used in outputs from Gemini, Nano Banana, Veo, Lyria, and others. SynthID has been adopted by OpenAI, Nvidia, and Kakao, and Google has opened a public SynthID Detector tool for anyone to check whether a file was AI-generated. Distinct from, though overlapping with, the broader watermarking and content credentials space (C2PA), and from competing standards maintained separately by Microsoft and Meta.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Last Week in AI: Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation",
+              "url": "https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts"
+            },
+            {
+              "label": "Google AI Blog: New updates to SynthID Detector",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+            }
+          ],
+          "nearest": {
+            "id": "watermarking",
+            "label": "Watermarking & Content Credentials",
+            "relation": "narrower term (specific product cited as example)"
+          },
+          "rationale": "2 sources, 2 independent (lastweekin.ai + blog.google), 51d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Only the Google blog excerpt mentions SynthID; the Last Week in AI excerpt is a paywalled math-proofs item with no reference to it, so there is just one supporting source. Several claims also lack support: the Microsoft/Meta 'competing standards' line, 'opened to anyone', and the product list. The partner list omits Apple and HeyGen, which the blog names.",
+            "flags": [
+              "sources_do_not_support",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, other"
+        },
+        {
+          "n": 2,
+          "proposalId": "5a0656a617a0d96a",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Gemini 4 Neon",
+          "termId": "gemini-4-neon",
+          "definition": "A model in Google's Gemini 4 series, positioned as balancing frontier-level intelligence with fast end-to-end task completion. Targeted at coding, deep research, and scientific workflows, with a 1 million-token context window. Available via the Gemini API, Google AI Studio, and Google Workspace.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Google AI Blog: The latest AI news we announced in November 2026",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+            },
+            {
+              "label": "Google AI Blog: Try your Google AI Ultra plan in eligible coding agents",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+            },
+            {
+              "label": "Last Week in AI: Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
+              "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction"
+            }
+          ],
+          "nearest": {
+            "id": "gemini-4-argon",
+            "label": "Gemini 4 Argon",
+            "relation": "sibling model in same Gemini 4 series"
+          },
+          "rationale": "3 sources, 2 independent (blog.google + lastweekin.ai), 3d on longlist.",
+          "review": {
+            "verdict": "pass",
+            "summary": "Two independent sources (Google's blog and Last Week in AI) confirm Gemini 4 Neon as a November 2026 Gemini 4 release, and the coding, research and science focus, 1M context and availability match Google's announcement. The 'frontier-level' claim is attributed to Google ('positioned as'), so it isn't promotional, and the node is distinct from Gemini 4 Argon and the other existing models.",
+            "flags": []
+          },
+          "tier": "auto",
+          "tierReason": "new term, 2 independent sources, reviewer passed"
+        },
+        {
+          "n": 3,
+          "proposalId": "ae742f8a42165c9b",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Gemini 4 Hydrogen",
+          "termId": "gemini-4-hydrogen",
+          "definition": "A speed- and efficiency-focused model in Google's Gemini 4 series, designed for everyday coding, debugging, and agentic workflows. Offers four configurable thinking levels and is intended to run alongside frontier models like Carbon. Deployed in Google Search globally as of November 2026.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Google AI Blog: The latest AI news we announced in November 2026",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+            },
+            {
+              "label": "Google AI Blog: Try your Google AI Ultra plan in eligible coding agents",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+            },
+            {
+              "label": "Last Week in AI: Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
+              "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction"
+            }
+          ],
+          "nearest": {
+            "id": "gemini-35-flash",
+            "label": "Gemini 3.5 Flash",
+            "relation": "successor in Flash-class tier (sibling model)"
+          },
+          "rationale": "3 sources, 2 independent (blog.google + lastweekin.ai), 3d on longlist.",
+          "review": {
+            "verdict": "pass",
+            "summary": "Google's November 2026 roundup supports the speed and efficiency focus, coding, debugging and agentic use, four thinking levels, running alongside Carbon, and global availability in Search. Last Week in AI independently confirms the 12 November launch as a Flash successor. Optional: add the release date and Flash-successor positioning, and note that 'Carbon' refers to Gemini 4 Carbon, which has no node.",
+            "flags": []
+          },
+          "tier": "auto",
+          "tierReason": "new term, 2 independent sources, reviewer passed"
+        }
+      ],
+      "waitingEarlier": 10,
+      "thread": []
     }
   ]
 }

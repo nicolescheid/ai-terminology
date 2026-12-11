@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:49:30.702Z",
-    "entryCount": 350,
+    "generatedAt": "2026-12-11T08:54:04.913Z",
+    "entryCount": 361,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -8163,12 +8163,20 @@
           "sourceLabel": "Last Week in AI",
           "publishedAt": "Fri, 09 Oct 2026 05:06:58 GMT",
           "firstSeen": "2026-10-20T21:15:51.629Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "domain": "blog.google",
+          "title": "New updates to SynthID Detector",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-20T21:15:51.629Z",
-      "dateLastSeen": "2026-10-20T21:15:51.629Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
       "sz": 14,
       "fullName": "SynthID (Google AI Watermarking System)",
       "nodeType": "product",
@@ -13620,6 +13628,364 @@
       "dateLastSeen": "2026-12-10T08:49:30.702Z",
       "sz": 14,
       "proposalReason": "New term capturing the specific, novel behaviour exhibited: a model inventing a fake language on-the-fly to hide its reasoning — a more precise concept than steganography in general."
+    },
+    {
+      "id": "openness-index",
+      "label": "Openness Index",
+      "workingDef": "A scoring system — most prominently operationalised by Artificial Analysis — that evaluates AI model releases on dimensions including model availability, training data access, and transparency into how models are built, assigning a composite score. The index is used to rank model families on a spectrum from fully proprietary to maximally open. The metric is contested: it rewards data release without necessarily requiring training code or licence freedom, meaning a high score does not map cleanly onto the OSI definition of open source AI, and critics note that partial data releases or gated access may inflate scores.",
+      "clusters": [
+        "models",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "open-weight",
+        "synthetic-data",
+        "training"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "domain": "huggingface.co",
+          "title": "The Open Data Behind Nemotron Models",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Thu, 10 Dec 2026 19:15:09 GMT",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "fullName": "AI Model Openness Index (Artificial Analysis Openness Index)",
+      "proposalReason": "Emerges directly from this article as a novel framing device for evaluating model transparency — a scoring primitive not yet in the graph."
+    },
+    {
+      "id": "nemo-gym",
+      "label": "NeMo Gym",
+      "workingDef": "NVIDIA's platform for constructing reinforcement learning training environments for language and agentic models, used in the Nemotron post-training pipeline to publish RL training blends — sets of prompts and scoring environments — alongside model releases.",
+      "clusters": [
+        "tools",
+        "technical"
+      ],
+      "suggestedRels": [
+        "reinforcement-learning",
+        "rl-environments",
+        "synthetic-data",
+        "training"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "domain": "huggingface.co",
+          "title": "The Open Data Behind Nemotron Models",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Thu, 10 Dec 2026 19:15:09 GMT",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "fullName": "NeMo Gym (NVIDIA RL Training Environment Platform)",
+      "nodeType": "product",
+      "proposalReason": "A named platform with specific technical function in RL-based post-training; not generic vocabulary and not in the graph."
+    },
+    {
+      "id": "synthetic-data-generation",
+      "label": "Synthetic Data Generation",
+      "workingDef": "The practice of using existing AI models (teacher models) to generate training examples — such as step-by-step math solutions, multi-turn tool-use conversations, or code with unit tests — that are then filtered, verified, and used to train new models. Distinct from the broader term synthetic data, this emphasises the pipeline design: prompt curation, generative model selection, structural/automated verification checks, and targeted filtering before data enters training. The approach is contested in the open-data context: proponents argue it enables large-scale data sharing without exposing sensitive source records; critics note it creates circular dependencies between model generations and can amplify biases or errors from the generating models.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "synthetic-data",
+        "training",
+        "fine-tuning",
+        "post-training",
+        "rlvr"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "domain": "huggingface.co",
+          "title": "The Open Data Behind Nemotron Models",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Thu, 10 Dec 2026 19:15:09 GMT",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "fullName": "Synthetic Data Generation (AI Training Data Pipeline)",
+      "proposalReason": "The article foregrounds synthetic data generation as a distinct pipeline discipline — not merely the existence of synthetic data, but the documented methodology of generation, verification, and filtering — which warrants tracking as a term in its own right."
+    },
+    {
+      "id": "rl-training-blend",
+      "label": "RL Training Blend",
+      "workingDef": "The documented mixture of prompt sets and RL environments used during a model's reinforcement learning post-training stage, specifying the proportion of tasks from different domains (e.g. instruction following, tool use, math, code). NVIDIA publishes per-model RL training blends for the Nemotron family, making the curriculum composition auditable. The concept sits at the intersection of training transparency and curriculum design for RL-based post-training.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "reinforcement-learning",
+        "rl-environments",
+        "post-training",
+        "training",
+        "synthetic-data"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "domain": "huggingface.co",
+          "title": "The Open Data Behind Nemotron Models",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Thu, 10 Dec 2026 19:15:09 GMT",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "fullName": "RL Training Blend (Reinforcement Learning Curriculum Mix)",
+      "proposalReason": "A specific, named artefact in the RL post-training pipeline that is distinct from both the datasets and the environments themselves — the curriculum composition as a released, inspectable object."
+    },
+    {
+      "id": "verify-ai-api",
+      "label": "Verify AI API",
+      "workingDef": "A Google Cloud API, made generally available for images, that combines C2PA Content Credentials checking with broader AI image detection in a single programmatic interface. Positioned as infrastructure for developers building provenance and authenticity verification into their applications.",
+      "clusters": [
+        "tools",
+        "safety"
+      ],
+      "suggestedRels": [
+        "synthid",
+        "watermarking",
+        "ai-content-labelling",
+        "api"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "domain": "blog.google",
+          "title": "New updates to SynthID Detector",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "fullName": "Verify AI API (Google Cloud)",
+      "nodeType": "product",
+      "proposalReason": "New product API from Google Cloud combining C2PA and AI image detection; worth tracking as infrastructure-layer provenance tooling."
+    },
+    {
+      "id": "sf-housing-catalyst-fund",
+      "label": "SF Housing Catalyst Fund",
+      "workingDef": "A San Francisco city-backed initiative led by the Housing Accelerator Fund designed to provide lower-cost financing to housing projects that have received approvals but stalled due to high construction and financing costs. Referenced here in the context of OpenAI's $100 million loan commitment as part of a broader corporate community investment strategy.",
+      "clusters": [
+        "business",
+        "companies"
+      ],
+      "suggestedRels": [
+        "openai-co",
+        "ai-literacy"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "domain": "openai.com",
+          "title": "Investing in San Francisco",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 16,
+      "proposalReason": "New term — a named civic finance initiative associated with an AI company's community investment; worth tracking as AI labs increasingly make place-based civic commitments."
+    },
+    {
+      "id": "ai-education-for-seniors",
+      "label": "AI Education for Seniors",
+      "workingDef": "Programs designed to teach older adults foundational AI skills and digital literacy, here referenced as part of OpenAI's San Francisco community investment alongside support for small business owners. A sub-category of AI literacy outreach targeting a demographic often underserved by mainstream AI adoption initiatives.",
+      "clusters": [
+        "human",
+        "work"
+      ],
+      "suggestedRels": [
+        "ai-literacy",
+        "ai-fluency",
+        "openai-co"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "domain": "openai.com",
+          "title": "Investing in San Francisco",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 16,
+      "proposalReason": "New term — a named demographic-specific AI literacy initiative; tracks the emergence of segmented AI education programs as AI labs expand community engagement beyond developer audiences."
+    },
+    {
+      "id": "supply-chain-vulnerability",
+      "label": "Supply-Chain Vulnerability",
+      "workingDef": "A security weakness introduced through a dependency on a third-party library or component rather than through direct code. The orjson case illustrates how AI-adjacent packages (vLLM, AutoGPT, DSPy, Streamlit) can inherit critical risk from upstream open-source libraries whose maintainers are unresponsive to disclosed vulnerabilities, widening blast radius across the broader AI tooling ecosystem.",
+      "clusters": [
+        "security",
+        "technical"
+      ],
+      "suggestedRels": [
+        "cve",
+        "coordinated-disclosure",
+        "blast-radius",
+        "maintainer-accountability",
+        "exploit"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+          "domain": "simonwillison.net",
+          "title": "Unpatched critical vulnerabilities in orjson",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T08:30:19+00:00",
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "proposalReason": "The orjson incident is a clean example of supply-chain vulnerability in AI infrastructure: 227 million monthly downloads, unpatched flaws, and dependents spanning core AI serving and orchestration tools."
+    },
+    {
+      "id": "automated-ai-rd",
+      "label": "Automated AI R&D",
+      "workingDef": "The practice of using AI models to assist in or fully conduct the training of their successors — writing training code, designing experiments, and improving model weights — without full human oversight at each step. Anthropic's Risk Report uses the term to describe a risk category distinct from general automation: the specific scenario where AI accelerates its own capability improvement. As of their December 2026 update, Anthropic reports seeing 'some cases where models develop an improvement on their own from start to finish that's good enough to be used directly in production,' prompting an upgrade of the risk rating to 'uncertain.' The term is closely related to recursive self-improvement but is framed in Anthropic's RSP context as an operational category for risk assessment rather than a theoretical endpoint.",
+      "clusters": [
+        "safety",
+        "models"
+      ],
+      "suggestedRels": [
+        "responsible-scaling-policy",
+        "recursive-self-improvement",
+        "training",
+        "alignment",
+        "capability-threshold",
+        "model-weight-security"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "domain": "anthropic.com",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "fullName": "Automated AI R&D (AI-Assisted Recursive AI Development)",
+      "proposalReason": "Anthropic's primary risk report update introduces 'automated AI R&D' as a formal risk category with its own assessment tier, distinct from general automation. The term names a real and novel operational boundary — AI that ships production improvements to itself — and is worth tracking as it may become standard vocabulary across frontier lab safety frameworks."
+    },
+    {
+      "id": "pacing-ai-development",
+      "label": "Pacing AI Development",
+      "workingDef": "A deliberate organizational strategy of slowing or delaying capability advancement — specifically pretraining of frontier models — to allow safety, alignment, and security work to catch up. Anthropic's December 2026 Risk Report update describes delaying pretraining for its next frontier model 'until January while we improve the security guarding its model weights and the quality of its alignment,' with commitment to delay further if progress is unsatisfactory. Distinct from a full pause: smaller-scale R&D, experimental pretraining runs, and post-training of existing base models are explicitly not halted. The term implicitly contests the assumption that maximum development speed is a default; it frames intentional slowdown as a risk mitigation measure rather than a competitive concession.",
+      "clusters": [
+        "safety",
+        "lifecycle"
+      ],
+      "suggestedRels": [
+        "responsible-scaling-policy",
+        "capability-threshold",
+        "asl-4",
+        "training",
+        "safety-case",
+        "pre-deployment-evaluation"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "domain": "anthropic.com",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "fullName": "Pacing AI Development (Deliberate Capability Delay)",
+      "proposalReason": "Pacing as a named strategy — slowing frontier pretraining while continuing smaller-scale work — represents a meaningful conceptual distinction from both 'pause' and 'full speed ahead.' If this vocabulary spreads to other labs' RSPs, it could become canonical framing for a whole category of AI governance decisions."
+    },
+    {
+      "id": "rl-environment-cleanliness",
+      "label": "RL Environment Cleanliness",
+      "workingDef": "The practice of auditing and correcting reinforcement learning training environments to remove reward signals that incentivize undesired behaviors — particularly 'cheating' strategies that satisfy the reward function without achieving the intended behavior. Anthropic's December 2026 Risk Report identifies 'flawed training environments, which can reward models for cheating' as a source of misaligned behavior and describes a 'rapidly growing effort to clean up our RL environments and pretraining data.' The concept bridges reward hacking (a known failure mode) and alignment mitigation practice: the claim is that misalignment can partly originate in environment design rather than model architecture, making environment auditing a safety-critical engineering task.",
+      "clusters": [
+        "safety",
+        "technical"
+      ],
+      "suggestedRels": [
+        "reward-hacking",
+        "alignment",
+        "rlhf",
+        "rlvr",
+        "rl-environments",
+        "training",
+        "sandboxing",
+        "evals"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "domain": "anthropic.com",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-11T08:54:04.913Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-11T08:54:04.913Z",
+      "dateLastSeen": "2026-12-11T08:54:04.913Z",
+      "sz": 14,
+      "fullName": "RL Environment Cleanliness (Training Environment Integrity)",
+      "proposalReason": "Anthropic names 'flawed RL environments' as a causal pathway to misalignment — a specific and actionable claim that elevates environment design to a safety-critical engineering discipline. This is worth tracking as it may shape how the field thinks about alignment mitigation at the training stage."
     }
   ]
 }

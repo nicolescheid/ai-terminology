@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-10T08:49:30.702Z",
-  "reviewCursor": 344,
+  "lastRunAt": "2026-12-11T08:54:04.913Z",
+  "reviewCursor": 354,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -1861,6 +1861,42 @@
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "publishedAt": "2026-12-09T18:19:04-05:00",
       "seenAt": "2026-12-10T08:49:30.702Z"
+    },
+    "d144f5d457deb607": {
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "The Open Data Behind Nemotron Models",
+      "publishedAt": "Thu, 10 Dec 2026 19:15:09 GMT",
+      "seenAt": "2026-12-11T08:54:04.913Z"
+    },
+    "d6611e3edd57f223": {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "title": "New updates to SynthID Detector",
+      "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "seenAt": "2026-12-11T08:54:04.913Z"
+    },
+    "6038bf24f14a4bd6": {
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Investing in San Francisco",
+      "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "seenAt": "2026-12-11T08:54:04.913Z"
+    },
+    "2c979307319732b7": {
+      "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "seenAt": "2026-12-11T08:54:04.913Z"
+    },
+    "6e30fdad958ff321": {
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "publishedAt": "2026-12-11T08:30:19+00:00",
+      "seenAt": "2026-12-11T08:54:04.913Z"
+    },
+    "27d1cb96a513b7d6": {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "publishedAt": null,
+      "seenAt": "2026-12-11T08:54:04.913Z"
     }
   },
   "nodeReviews": {
@@ -2615,39 +2651,39 @@
       "reason": "No source material directly addresses prompt injection. The definition remains accurate and the threat described is well-established."
     },
     "proprietary-model": {
-      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
       "status": "keep",
-      "reason": "No source material materially updates this definition. The Anthropic IPO mention in sources is tangential and does not change the technical definition of proprietary models."
+      "reason": "The Nemotron source discusses open model families and openness indices, which is consistent with the existing definition's framing of the proprietary/open-weight distinction as central to AI procurement. No contradictions or material updates warranted."
     },
     "purple-team": {
-      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
-      "status": "keep",
-      "reason": "No source material addresses purple teaming. Definition remains accurate."
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses purple teaming or related security collaboration models."
     },
     "purpose-built-ai-infrastructure": {
-      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
-      "status": "keep",
-      "reason": "No source material addresses this topic. Definition remains accurate."
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses purpose-built AI infrastructure design philosophy or related topics."
     },
     "quantization": {
-      "lastReviewedAt": "2026-12-10T08:49:30.702Z",
-      "status": "keep",
-      "reason": "No source material addresses quantization. Definition remains technically accurate."
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses model quantization techniques."
     },
     "rag": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
-      "status": "keep",
-      "reason": "No source material addresses RAG. Definition remains accurate."
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses retrieval-augmented generation."
     },
     "reactive-agent": {
-      "lastReviewedAt": "2026-05-13T19:53:32.068Z",
-      "status": "keep",
-      "reason": "The Boris Mann quote comments on agent terminology being overused but does not materially change the technical definition of a reactive agent. Definition remains accurate."
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses reactive agents or related agent architecture topics."
     },
     "reasoning-models": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
-      "status": "keep",
-      "reason": "No source material addresses reasoning models. Definition stands as written."
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses reasoning models or chain-of-thought inference approaches."
     },
     "red-teaming": {
       "lastReviewedAt": "2026-05-14T19:44:37.204Z",
@@ -3478,6 +3514,21 @@
       "lastReviewedAt": "2026-12-10T08:49:30.702Z",
       "status": "keep",
       "reason": "No source material addresses prompt caching. The definition accurately reflects how providers like Anthropic and OpenAI implement caching discounts and the structural implications for prompt design."
+    },
+    "ralph-loop": {
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses the Ralph Loop coding agent pattern."
+    },
+    "ratepayer-protection-pledge": {
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses the Ratepayer Protection Pledge or related energy/data center policy topics."
+    },
+    "react-pattern": {
+      "lastReviewedAt": "2026-12-11T08:54:04.913Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses the ReAct agent pattern."
     }
   }
 }
