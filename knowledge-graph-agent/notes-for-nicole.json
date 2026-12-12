@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T09:10:06.151Z",
-    "unreadCount": 10,
+    "generatedAt": "2026-12-12T12:20:34.714Z",
+    "unreadCount": 9,
     "totalCount": 424,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
@@ -10926,7 +10926,7 @@
       "writtenAt": "2026-12-12T09:10:06.151Z",
       "runId": "026a97d3-2fb9-4646-a54e-c505776d0010",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Swarm Training'",
       "details": "The term 'Swarm Training' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10938,14 +10938,14 @@
         "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
         "sourceLabel": "Hugging Face Blog"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-12T12:20:34.714Z"
     }
   ],
   "usedLinks": {
-    "C8P02oVU-Ne_J9L9": "2026-11-08T23:09:15.536Z",
-    "IjQwYX9GQ2JHSlFE": "2026-11-11T00:27:54.149Z",
     "TUe7Yyde6Md0PhYe": "2026-12-03T22:54:57.992Z",
     "Vc0HjBU5KJ5RW_Wr": "2026-12-06T00:37:39.344Z",
-    "J9BJMCqa-uHpOttY": "2026-12-08T08:13:53.666Z"
+    "J9BJMCqa-uHpOttY": "2026-12-08T08:13:53.666Z",
+    "ISD6K3o-BJUpNImu": "2026-12-12T12:20:34.714Z"
   }
 }
