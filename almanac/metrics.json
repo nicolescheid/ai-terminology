@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-11T08:56:29.112Z",
+  "generatedAt": "2026-12-12T09:12:21.016Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
-    "articlesRead": 316,
-    "daysRunning": 229,
-    "longlistSize": 266,
+    "articlesRead": 322,
+    "daysRunning": 230,
+    "longlistSize": 280,
     "graphSize": 451
   },
   "thisWeek": {
-    "articlesFetched": 36,
-    "longlistAdded": 56,
+    "articlesFetched": 42,
+    "longlistAdded": 70,
     "sourcesAdded": 12,
     "promotionsToGraph": 4,
     "proposalsQueued": 10,
@@ -27,7 +27,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 220,
+      "daysOnLonglist": 221,
       "domains": [
         "openai.com",
         "simonwillison.net"
@@ -45,13 +45,13 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 1,
+      "daysOnLonglist": 2,
       "domains": [
         "openai.com",
         "theverge.com"
       ],
       "gapCount": 1,
-      "gap": "2 more days on longlist"
+      "gap": "1 more day on longlist"
     },
     {
       "id": "behavioral-pattern-monitoring",
@@ -63,13 +63,13 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 1,
+      "daysOnLonglist": 2,
       "domains": [
         "openai.com",
         "theverge.com"
       ],
       "gapCount": 1,
-      "gap": "2 more days on longlist"
+      "gap": "1 more day on longlist"
     },
     {
       "id": "moonshot-org",
@@ -81,13 +81,49 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 1,
+      "daysOnLonglist": 2,
       "domains": [
         "openai.com",
         "theverge.com"
       ],
       "gapCount": 1,
-      "gap": "2 more days on longlist"
+      "gap": "1 more day on longlist"
+    },
+    {
+      "id": "shared-message-board",
+      "label": "Shared Message Board",
+      "fullName": "Shared Message Board (Multi-Agent Coordination Primitive)",
+      "clusters": [
+        "agentic",
+        "technical"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 2,
+      "domains": [
+        "openai.com",
+        "huggingface.co"
+      ],
+      "gapCount": 1,
+      "gap": "1 more day on longlist"
+    },
+    {
+      "id": "gpt63-astra",
+      "label": "GPT-6.3 Astra",
+      "fullName": "GPT-6.3 Astra (OpenAI)",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 0,
+      "domains": [
+        "simonwillison.net",
+        "openai.com"
+      ],
+      "gapCount": 1,
+      "gap": "3 more days on longlist"
     },
     {
       "id": "aggregator-theory",
@@ -99,7 +135,7 @@
       ],
       "sourceCount": 12,
       "independentSources": 1,
-      "daysOnLonglist": 191,
+      "daysOnLonglist": 192,
       "domains": [
         "stratechery.com"
       ],
@@ -114,9 +150,9 @@
         "tools",
         "technical"
       ],
-      "sourceCount": 4,
+      "sourceCount": 5,
       "independentSources": 1,
-      "daysOnLonglist": 52,
+      "daysOnLonglist": 53,
       "domains": [
         "simonwillison.net"
       ],
@@ -133,7 +169,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 51,
+      "daysOnLonglist": 52,
       "domains": [
         "simonwillison.net"
       ],
@@ -150,43 +186,9 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 48,
+      "daysOnLonglist": 49,
       "domains": [
         "simonwillison.net"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "societal-resilience",
-      "label": "Societal Resilience",
-      "fullName": "Societal Resilience (AI Risk Governance)",
-      "clusters": [
-        "safety",
-        "critical"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 195,
-      "domains": [
-        "normaltech.ai"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "apple-homeview",
-      "label": "Apple HomeView",
-      "fullName": null,
-      "clusters": [
-        "companies",
-        "landscape"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 56,
-      "domains": [
-        "stratechery.com"
       ],
       "gapCount": 1,
       "gap": "needs 1 more independent source"
@@ -196,23 +198,23 @@
     "byDomain": [
       {
         "domain": "openai.com",
-        "count": 72
+        "count": 74
       },
       {
         "domain": "simonwillison.net",
-        "count": 51
+        "count": 52
       },
       {
         "domain": "stratechery.com",
-        "count": 40
+        "count": 41
       },
       {
         "domain": "huggingface.co",
-        "count": 32
+        "count": 33
       },
       {
         "domain": "blog.google",
-        "count": 30
+        "count": 31
       },
       {
         "domain": "anthropic.com",
@@ -339,31 +341,31 @@
         "id": "technical",
         "label": "Technical",
         "hex": "#D0D040",
-        "count": 105
+        "count": 112
       },
       {
         "id": "agentic",
         "label": "Agentic Systems",
         "hex": "#FF9040",
-        "count": 54
-      },
-      {
-        "id": "safety",
-        "label": "Safety",
-        "hex": "#FF6090",
-        "count": 54
+        "count": 58
       },
       {
         "id": "models",
         "label": "Models",
         "hex": "#FFB060",
-        "count": 53
+        "count": 57
+      },
+      {
+        "id": "safety",
+        "label": "Safety",
+        "hex": "#FF6090",
+        "count": 56
       },
       {
         "id": "tools",
         "label": "Tools & Platforms",
         "hex": "#70C8F8",
-        "count": 46
+        "count": 49
       },
       {
         "id": "critical",
@@ -375,37 +377,37 @@
         "id": "business",
         "label": "Business Reality",
         "hex": "#48C888",
-        "count": 36
-      },
-      {
-        "id": "landscape",
-        "label": "Model Landscape",
-        "hex": "#D0A050",
-        "count": 31
+        "count": 37
       },
       {
         "id": "work",
         "label": "Work & Output",
         "hex": "#E8A838",
-        "count": 31
+        "count": 33
+      },
+      {
+        "id": "landscape",
+        "label": "Model Landscape",
+        "hex": "#D0A050",
+        "count": 32
       },
       {
         "id": "human",
         "label": "Human Skills",
         "hex": "#40D080",
-        "count": 29
+        "count": 31
       },
       {
         "id": "companies",
         "label": "Companies",
         "hex": "#9090A8",
-        "count": 23
+        "count": 24
       },
       {
         "id": "security",
         "label": "AI Security",
         "hex": "#E05050",
-        "count": 14
+        "count": 15
       },
       {
         "id": "autonomy",

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T08:54:04.913Z",
-    "unreadCount": 66,
-    "totalCount": 66,
+    "generatedAt": "2026-12-12T09:10:06.151Z",
+    "unreadCount": 67,
+    "totalCount": 67,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -1148,6 +1148,23 @@
       ],
       "novelTermsInArticle": 3,
       "flaggedAt": "2026-12-11T08:54:04.913Z",
+      "status": "unread"
+    },
+    {
+      "id": "51f2b3cffcab07e4",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "summary": "A technical Hugging Face blog post exploring when multi-agent communication improves over independent attempts at equal token budgets. Introduces an 'evaluation ladder' framework for measuring swarm value, describes communication protocols (blackboard, fact-forwarding, debate), and runs practical experiments on a laptop. The core question — does communication beat independent voting at matched cost? — is methodologically sophisticated and yields several trackable terms.",
+      "priority": 2,
+      "reason": "A methodologically careful piece that asks the right question about multi-agent systems — not 'can they communicate?' but 'does communication add value at equal cost?' The equal-budget evaluation ladder is a genuinely useful framing for anyone evaluating swarm architectures, and the empirical contrast between blackboard and fact-forwarding protocols is illuminating.",
+      "clusters": [
+        "agentic",
+        "technical"
+      ],
+      "novelTermsInArticle": 3,
+      "flaggedAt": "2026-12-12T09:10:06.151Z",
       "status": "unread"
     }
   ]

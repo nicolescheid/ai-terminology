@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T08:54:04.913Z",
-    "unreadCount": 9,
-    "totalCount": 423,
+    "generatedAt": "2026-12-12T09:10:06.151Z",
+    "unreadCount": 10,
+    "totalCount": 424,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -10917,6 +10917,26 @@
         "workingDef": "The practice of auditing and correcting reinforcement learning training environments to remove reward signals that incentivize undesired behaviors — particularly 'cheating' strategies that satisfy the reward function without achieving the intended behavior. Anthropic's December 2026 Risk Report identifies 'flawed training environments, which can reward models for cheating' as a source of misaligned behavior and describes a 'rapidly growing effort to clean up our RL environments and pretraining data.' The concept bridges reward hacking (a known failure mode) and alignment mitigation practice: the claim is that misalignment can partly originate in environment design rather than model architecture, making environment auditing a safety-critical engineering task.",
         "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
         "sourceLabel": "Anthropic Newsroom"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "d120e4e0ce7be0e8",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2026-12-12T09:10:06.151Z",
+      "runId": "026a97d3-2fb9-4646-a54e-c505776d0010",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'Swarm Training'",
+      "details": "The term 'Swarm Training' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "swarm-training",
+        "label": "Swarm Training",
+        "fullName": "Agent Swarm Training (Collaborative Multi-Agent RL)",
+        "matchedContestedTerm": "responsible AI",
+        "workingDef": "A training paradigm in which multiple small agents learn to collaborate through communication, with the goal of solving tasks together that individual agents cannot solve alone or solving them faster. Distinguished from independent multi-agent voting by the inclusion of a shared communication channel during training, so agents learn when and what to share rather than simply aggregating independent outputs. Primarily explored in research contexts (e.g., Hugging Face's training-swarms series) as a method for building cheap, local multi-agent systems.",
+        "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
+        "sourceLabel": "Hugging Face Blog"
       },
       "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
     }

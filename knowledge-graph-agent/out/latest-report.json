@@ -1,74 +1,62 @@
 {
-  "generatedAt": "2026-12-11T08:54:04.913Z",
+  "generatedAt": "2026-12-12T09:10:06.151Z",
   "model": "claude-sonnet-4-6",
   "sourcesConfigured": 15,
   "articlesConsidered": [
     {
-      "id": "d144f5d457deb607",
-      "source": "Hugging Face Blog",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "publishedAt": "Thu, 10 Dec 2026 19:15:09 GMT"
-    },
-    {
-      "id": "d6611e3edd57f223",
+      "id": "6f49eb95de113634",
       "source": "Google AI Blog",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "6038bf24f14a4bd6",
+      "id": "26704865ba4f1c54",
       "source": "OpenAI News",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT"
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT"
     },
     {
-      "id": "2c979307319732b7",
+      "id": "bf28c9c56dc43c4b",
       "source": "Stratechery",
-      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
-      "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
-      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000"
+      "title": "2026.50: Apple, Apps, and AI",
+      "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+      "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000"
     },
     {
-      "id": "6e30fdad958ff321",
+      "id": "51f2b3cffcab07e4",
+      "source": "Hugging Face Blog",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "9d66665f419c7889",
       "source": "Simon Willison's Weblog",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "publishedAt": "2026-12-11T08:30:19+00:00"
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "publishedAt": "2026-12-11T23:52:35+00:00"
     },
     {
-      "id": "27d1cb96a513b7d6",
-      "source": "Anthropic Newsroom",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "id": "622c21d527f954ad",
+      "source": "OpenAI Research",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "publishedAt": null
     }
   ],
   "harvestedTerms": [
     {
       "article": {
-        "title": "The Open Data Behind Nemotron Models",
-        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        "title": "Playground is expanding to more countries and languages around the world.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
       },
-      "summary": "NVIDIA blog post on the Nemotron 3/3.5 model families' open data release strategy, covering pretraining corpora (Nemotron-CC, 25T token scale), post-training SFT and RL datasets, synthetic data generation pipelines, and Mozilla's assessment that Nemotron is the only open model family releasing training data. The post details structural checks, automated verification, targeted filters, and the use of open teacher models for synthetic data generation.",
+      "summary": "Google's Playground game-creation platform expands from the US to 30+ countries and 40+ languages. The product allows users to generate browser-based games from text descriptions without coding. The article is primarily a product expansion announcement with minimal new terminology.",
       "longlistAdditions": [
         {
-          "id": "openness-index",
-          "label": "Openness Index"
-        },
-        {
-          "id": "nemo-gym",
-          "label": "NeMo Gym"
-        },
-        {
-          "id": "synthetic-data-generation",
-          "label": "Synthetic Data Generation"
-        },
-        {
-          "id": "rl-training-blend",
-          "label": "RL Training Blend"
+          "id": "google-playground",
+          "label": "Playground"
         }
       ],
       "longlistUpdates": [],
@@ -77,20 +65,161 @@
     },
     {
       "article": {
-        "title": "New updates to SynthID Detector",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        "title": "Honoring human rights defenders",
+        "url": "https://openai.com/index/honoring-human-rights-defenders"
       },
-      "summary": "Google announces updates to SynthID Detector, adding C2PA Content Credentials support for images, video, and audio alongside its existing imperceptible watermark detection, and makes the Verify AI API generally available for images. Brief product announcement with minimal conceptual substance.",
+      "summary": "OpenAI's Human Rights Day post announcing resources and partnerships for human rights defenders, including a defensive cybertools access program called 'Daybreak,' roundtables with civil society critics, and guidance on account security and data controls for high-risk users.",
       "longlistAdditions": [
         {
-          "id": "verify-ai-api",
-          "label": "Verify AI API"
+          "id": "daybreak",
+          "label": "Daybreak"
+        },
+        {
+          "id": "reclamo-ai",
+          "label": "Reclamo AI"
+        },
+        {
+          "id": "hr-defender-roundtable",
+          "label": "Human Rights Defender Roundtable"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [
+        {
+          "label": "AGI",
+          "reason": "already in graph (label match)"
+        }
+      ],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "2026.50: Apple, Apps, and AI",
+        "url": "https://stratechery.com/2026/apple-apps-and-ai/"
+      },
+      "summary": "A Stratechery weekly roundup covering Apple's strategic challenges in the agentic era, chip export controls targeting China, cryptography concerns, and agentic commerce. The excerpt surfaces several recurring Stratechery frameworks — App Inversion, AI Abstraction — alongside the ongoing agentic-era framing, and touches on the solopreneur economy enabled by AI agents.",
+      "longlistAdditions": [
+        {
+          "id": "solopreneur",
+          "label": "Solopreneur"
         }
       ],
       "longlistUpdates": [
         {
-          "id": "synthid",
-          "label": "SynthID",
+          "id": "app-inversion",
+          "label": "App Inversion",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        },
+        {
+          "id": "ai-abstraction",
+          "label": "AI Abstraction",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        }
+      ],
+      "rejections": [
+        {
+          "label": "Agentic Commerce",
+          "reason": "already in graph (label match)"
+        }
+      ],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "url": "https://huggingface.co/blog/training-swarms-part-2"
+      },
+      "summary": "A technical Hugging Face blog post exploring when multi-agent communication improves over independent attempts at equal token budgets. Introduces an 'evaluation ladder' framework for measuring swarm value, describes communication protocols (blackboard, fact-forwarding, debate), and runs practical experiments on a laptop. The core question — does communication beat independent voting at matched cost? — is methodologically sophisticated and yields several trackable terms.",
+      "longlistAdditions": [
+        {
+          "id": "swarm-training",
+          "label": "Swarm Training"
+        },
+        {
+          "id": "equal-budget-eval-ladder",
+          "label": "Equal-Budget Evaluation Ladder"
+        },
+        {
+          "id": "fact-forwarding",
+          "label": "Fact Forwarding"
+        }
+      ],
+      "longlistUpdates": [
+        {
+          "id": "shared-message-board",
+          "label": "Shared Message Board",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 2
+        }
+      ],
+      "rejections": [],
+      "proposalsQueued": [],
+      "mustReadFlagged": {
+        "priority": 2,
+        "reason": "A methodologically careful piece that asks the right question about multi-agent systems — not 'can they communicate?' but 'does communication add value at equal cost?' The equal-budget evaluation ladder is a genuinely useful framing for anyone evaluating swarm architectures, and the empirical contrast between blackboard and fact-forwarding protocols is illuminating."
+      }
+    },
+    {
+      "article": {
+        "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+      },
+      "summary": "Simon Willison's Advent Day 11 post describes adding GraphQL support to Datasette via the datasette-graphql plugin, with Datasette Agent providing AI assistance for constructing GraphQL queries. The post also mentions GPT-6.3 Astra finding a creative workaround for a data normalization issue.",
+      "longlistAdditions": [
+        {
+          "id": "datasette-agent",
+          "label": "Datasette Agent"
+        },
+        {
+          "id": "gpt63-astra",
+          "label": "GPT-6.3 Astra"
+        },
+        {
+          "id": "graphql",
+          "label": "GraphQL"
+        }
+      ],
+      "longlistUpdates": [
+        {
+          "id": "datasette",
+          "label": "Datasette",
+          "sourceAdded": true,
+          "sourceCount": 5,
+          "independentSourceCount": 1
+        }
+      ],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      "summary": "OpenAI announces GPT-6.3 Astra, a flagship multimodal model with native audio-token processing, video-frame encoding, and strong benchmarks across coding, professional work, and scientific research. The article introduces several benchmark names and technical capabilities including native sound-token processing and video-frame co-encoding.",
+      "longlistAdditions": [
+        {
+          "id": "audio-tokenization",
+          "label": "Audio Tokenization"
+        },
+        {
+          "id": "video-frame-co-encoding",
+          "label": "Video-Frame Co-Encoding"
+        },
+        {
+          "id": "harvey-legal-agent-benchmark",
+          "label": "Harvey Legal Agent Benchmark"
+        }
+      ],
+      "longlistUpdates": [
+        {
+          "id": "gpt63-astra",
+          "label": "GPT-6.3 Astra",
           "sourceAdded": true,
           "sourceCount": 2,
           "independentSourceCount": 2
@@ -98,156 +227,58 @@
       ],
       "rejections": [],
       "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Investing in San Francisco",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing"
-      },
-      "summary": "OpenAI announces a commitment of up to $100 million in loans to support San Francisco housing construction through the SF Housing Catalyst Fund initiative. The article covers community investment, affordable housing financing, and AI education programs for residents — primarily a corporate social responsibility announcement with minimal AI terminology content.",
-      "longlistAdditions": [
-        {
-          "id": "sf-housing-catalyst-fund",
-          "label": "SF Housing Catalyst Fund"
-        },
-        {
-          "id": "ai-education-for-seniors",
-          "label": "AI Education for Seniors"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
-        "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/"
-      },
-      "summary": "A paywalled Stratechery interview with Bloomberg's Mark Gurman about Apple's risk aversion and strategic positioning relative to the agentic AI shift. The excerpt is primarily a subscription paywall page with minimal substantive content visible — the article's core thesis (Apple's app-focused strategy may cause it to miss the 'agentic future') is only surfaced in the teaser. Very limited terminology yield from the visible text.",
-      "longlistAdditions": [],
-      "longlistUpdates": [],
-      "rejections": [
-        {
-          "label": "Agentic Era",
-          "reason": "already in graph (label match)"
-        }
-      ],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Unpatched critical vulnerabilities in orjson",
-        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
-      },
-      "summary": "Simon Willison flags critical unpatched vulnerabilities in orjson, a widely-used Python/C JSON parsing library with 227 million monthly downloads. Trail of Bits discovered the flaws but could not get the maintainer to release a patch. The post notes that major AI-adjacent packages including vLLM, AutoGPT, and DSPy depend on orjson, making this a supply-chain security concern for AI infrastructure.",
-      "longlistAdditions": [
-        {
-          "id": "supply-chain-vulnerability",
-          "label": "Supply-Chain Vulnerability"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [
-        {
-          "label": "Maintainer Accountability",
-          "reason": "already in graph (label match)"
-        },
-        {
-          "label": "vLLM",
-          "reason": "already in graph (label match)"
-        },
-        {
-          "label": "Coordinated Disclosure",
-          "reason": "already in graph (label match)"
-        }
-      ],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "url": "https://www.anthropic.com/news/risk-report-updates"
-      },
-      "summary": "Anthropic publishes updates to its August 2026 Risk Report, raising the alignment risk rating from 'very low' to 'low' and the AI R&D automation risk from 'low' to 'uncertain.' The piece covers Model 7's increased capability, model-weight security programs, pacing pretraining delays, and agent alignment improvements. It is a primary Anthropic document touching contested territory around alignment assessment methodology, automated AI R&D, and the responsible scaling policy framework.",
-      "longlistAdditions": [
-        {
-          "id": "automated-ai-rd",
-          "label": "Automated AI R&D"
-        },
-        {
-          "id": "pacing-ai-development",
-          "label": "Pacing AI Development"
-        },
-        {
-          "id": "rl-environment-cleanliness",
-          "label": "RL Environment Cleanliness"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [
-        {
-          "label": "Model-Weight Security",
-          "reason": "already in graph (id match)"
-        }
-      ],
-      "proposalsQueued": [],
-      "mustReadFlagged": {
-        "priority": 2,
-        "reason": "A primary Anthropic document — not a blog post, but a formal update to a published risk assessment — that upgrades two risk ratings and names the specific evidence for each change. The piece introduces 'automated AI R&D' as an operational risk category and describes concrete mitigations (weight-security clusters, pretraining delays, 14-day waiting periods) that may set precedents for how frontier labs report on internal model capabilities. Worth reading as a primary source on how safety governance vocabulary is being constructed in real time."
-      }
     }
   ],
   "definitionReviews": [
     {
-      "id": "proprietary-model",
+      "id": "recursive-language-models",
       "status": "keep",
-      "reason": "The Nemotron source discusses open model families and openness indices, which is consistent with the existing definition's framing of the proprietary/open-weight distinction as central to AI procurement. No contradictions or material updates warranted."
+      "reason": "No source material addresses recursive language model inference strategies. Definition is accurate and stands."
     },
     {
-      "id": "purple-team",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses purple teaming or related security collaboration models."
+      "id": "recursive-self-improvement",
+      "status": "keep",
+      "reason": "No source material directly addresses recursive self-improvement. The GPT-6.3 Astra and swarm training sources touch on AI capability advances but do not provide new information warranting a definition change."
     },
     {
-      "id": "purpose-built-ai-infrastructure",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses purpose-built AI infrastructure design philosophy or related topics."
+      "id": "red-teaming",
+      "status": "keep",
+      "reason": "No source material addresses red teaming. Definition is accurate and stands."
     },
     {
-      "id": "quantization",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses model quantization techniques."
+      "id": "reinforcement-learning",
+      "status": "keep",
+      "reason": "The Hugging Face swarm training post touches on RL-based multi-agent training but does not provide information that materially updates or contradicts the existing definition."
     },
     {
-      "id": "rag",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses retrieval-augmented generation."
+      "id": "research-preview",
+      "status": "keep",
+      "reason": "No source material addresses the research preview concept. Definition is accurate and stands."
     },
     {
-      "id": "ralph-loop",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses the Ralph Loop coding agent pattern."
+      "id": "responsible-scaling-policy",
+      "status": "keep",
+      "reason": "No source material addresses Anthropic's Responsible Scaling Policy. Definition is accurate and stands."
     },
     {
-      "id": "ratepayer-protection-pledge",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses the Ratepayer Protection Pledge or related energy/data center policy topics."
+      "id": "retry-recovery",
+      "status": "keep",
+      "reason": "No source material addresses retry/recovery mechanisms. Definition is accurate and stands."
     },
     {
-      "id": "react-pattern",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses the ReAct agent pattern."
+      "id": "reverse-centaur",
+      "status": "keep",
+      "reason": "No source material addresses the reverse centaur concept. Definition is accurate and stands."
     },
     {
-      "id": "reactive-agent",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses reactive agents or related agent architecture topics."
+      "id": "reward-hacking",
+      "status": "keep",
+      "reason": "No source material directly addresses reward hacking. Definition is accurate and stands."
     },
     {
-      "id": "reasoning-models",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses reasoning models or chain-of-thought inference approaches."
+      "id": "rl-environments",
+      "status": "keep",
+      "reason": "The Hugging Face swarm training post mentions simulated environments for agent training but does not provide new information that materially updates the existing definition."
     }
   ],
   "notes": []

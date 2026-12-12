@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T08:54:04.913Z",
-    "entryCount": 361,
+    "generatedAt": "2026-12-12T09:10:06.151Z",
+    "entryCount": 375,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -7996,12 +7996,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-08T23:58:28+00:00",
           "firstSeen": "2026-12-09T03:14:55.513Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "domain": "simonwillison.net",
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T23:52:35+00:00",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
         }
       ],
-      "sourceCount": 4,
+      "sourceCount": 5,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-19T22:00:12.148Z",
-      "dateLastSeen": "2026-12-09T03:14:55.513Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
       "sz": 14,
       "fullName": "Datasette (LLM Tool Plugin)",
       "nodeType": "product",
@@ -13220,12 +13228,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000",
           "firstSeen": "2026-12-10T07:21:08.550Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+          "domain": "stratechery.com",
+          "title": "2026.50: Apple, Apps, and AI",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-10T07:21:08.550Z",
-      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
       "sz": 16,
       "proposalReason": "Proposed as a new longlist candidate based on the article title framing; likely describes the thesis of AI disrupting the app-platform model."
     },
@@ -13252,12 +13268,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000",
           "firstSeen": "2026-12-10T07:21:08.550Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+          "domain": "stratechery.com",
+          "title": "2026.50: Apple, Apps, and AI",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-10T07:21:08.550Z",
-      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
       "sz": 16,
       "proposalReason": "New candidate; appears as a core concept in this article's framing of how AI changes software layering."
     },
@@ -13585,12 +13609,20 @@
           "sourceLabel": "OpenAI News",
           "publishedAt": "Wed, 09 Dec 2026 16:00:00 GMT",
           "firstSeen": "2026-12-10T08:49:30.702Z"
+        },
+        {
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "domain": "huggingface.co",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-10T08:49:30.702Z",
-      "dateLastSeen": "2026-12-10T08:49:30.702Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
       "sz": 14,
       "fullName": "Shared Message Board (Multi-Agent Coordination Primitive)",
       "proposalReason": "A specific coordination primitive that emerges naturally in multi-agent engineering workflows and may recur across industrial deployments — worth tracking as a pattern distinct from direct agent-to-agent handoff."
@@ -13986,6 +14018,475 @@
       "sz": 14,
       "fullName": "RL Environment Cleanliness (Training Environment Integrity)",
       "proposalReason": "Anthropic names 'flawed RL environments' as a causal pathway to misalignment — a specific and actionable claim that elevates environment design to a safety-critical engineering discipline. This is worth tracking as it may shape how the field thinks about alignment mitigation at the training stage."
+    },
+    {
+      "id": "google-playground",
+      "label": "Playground",
+      "workingDef": "A Google Labs browser-based platform that enables users to create and share games through natural-language text descriptions, without writing code. Launched in the US in October 2026 and expanding globally in December 2026, it exemplifies the text-to-game paradigm where generative AI converts user prompts into interactive playable experiences.",
+      "clusters": [
+        "tools",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "text-to-game",
+        "no-code-ai-creation",
+        "vibe-coding",
+        "generative-ai"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "domain": "blog.google",
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Playground (Google)",
+      "nodeType": "product",
+      "proposalReason": "New product entry for the Google Playground game-creation platform, warranting a longlist node as a named product instance of the text-to-game and no-code-AI-creation category."
+    },
+    {
+      "id": "daybreak",
+      "label": "Daybreak",
+      "workingDef": "A program run by OpenAI that grants qualified teams — including human rights defenders and similar civil-society actors — access to advanced AI capabilities for authorized defensive cybersecurity work, such as finding vulnerabilities and investigating threats. Access is restricted to approved users and subject to safeguards prohibiting offensive misuse. Analogous in structure to other tiered-access or verified-user programs at AI labs.",
+      "clusters": [
+        "security",
+        "safety"
+      ],
+      "suggestedRels": [
+        "ai-red-teaming",
+        "penetration-testing",
+        "ai-speed-cyber-defense",
+        "offense-defense-balance"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "domain": "openai.com",
+          "title": "Honoring human rights defenders",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Daybreak (OpenAI Defensive Cyber Access Program)",
+      "nodeType": "product",
+      "proposalReason": "A new named OpenAI product/program not previously tracked; relevant to the emerging category of tiered defensive-use access programs at AI labs."
+    },
+    {
+      "id": "reclamo-ai",
+      "label": "Reclamo AI",
+      "workingDef": "An AI-assisted tool created by Justicia Lab (part of Scale Justice) in partnership with the New York Legal Assistance Group, designed to help immigrant workers understand wage theft in their own language and navigate legal pathways to recover unpaid wages. Cited by OpenAI as an example of AI expanding access to legal resources for under-resourced communities.",
+      "clusters": [
+        "human",
+        "work"
+      ],
+      "suggestedRels": [
+        "ai-literacy",
+        "ai-fluency",
+        "ai-assistant"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "domain": "openai.com",
+          "title": "Honoring human rights defenders",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Reclamo AI (Justicia Lab / Scale Justice)",
+      "nodeType": "product",
+      "proposalReason": "A concrete named product exemplifying AI-for-legal-access in an immigrant-worker context; worth tracking as a case study in AI civic applications."
+    },
+    {
+      "id": "hr-defender-roundtable",
+      "label": "Human Rights Defender Roundtable",
+      "workingDef": "A series of focused roundtables being convened by OpenAI with human rights defenders and practitioners from different regions — explicitly including critics of AI and OpenAI itself — intended to surface feedback on how AI capabilities affect defenders' work and feed that feedback into safety practices and product decisions. Part of a broader pattern of AI labs formalizing civil-society consultation processes.",
+      "clusters": [
+        "safety",
+        "human"
+      ],
+      "suggestedRels": [
+        "agent-governance",
+        "ai-red-teaming",
+        "responsible-scaling-policy",
+        "behavioral-audit"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "domain": "openai.com",
+          "title": "Honoring human rights defenders",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Human Rights Defender Roundtable (OpenAI Civil Society Engagement)",
+      "nodeType": "initiative",
+      "proposalReason": "A named governance initiative representing a structured civil-society feedback mechanism at OpenAI; relevant to tracking how labs operationalize external accountability."
+    },
+    {
+      "id": "solopreneur",
+      "label": "Solopreneur",
+      "workingDef": "A one-person business operator who runs a commercially significant company without employees, increasingly enabled by AI agents substituting for missing skills (coding, marketing, sales, operations). The Stripe Economics data cited in this article documents more than a 2× increase in solopreneurs earning over $1M in 2025 vs. 2023, attributing the growth to AI agent adoption. Distinct from 'freelancer' in that the solopreneur builds a scalable business rather than selling time.",
+      "clusters": [
+        "work",
+        "business"
+      ],
+      "suggestedRels": [
+        "agentic-era",
+        "autonomous-agent",
+        "services-as-software",
+        "ai-first-company",
+        "digital-labor",
+        "outcome-focused-work"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+          "domain": "stratechery.com",
+          "title": "2026.50: Apple, Apps, and AI",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 16,
+      "proposalReason": "A concrete economic data point — Stripe Economics figures on the solopreneur boom — gives this term more than anecdotal grounding and positions it as a meaningful unit of analysis for the AI-labour-market literature."
+    },
+    {
+      "id": "swarm-training",
+      "label": "Swarm Training",
+      "workingDef": "A training paradigm in which multiple small agents learn to collaborate through communication, with the goal of solving tasks together that individual agents cannot solve alone or solving them faster. Distinguished from independent multi-agent voting by the inclusion of a shared communication channel during training, so agents learn when and what to share rather than simply aggregating independent outputs. Primarily explored in research contexts (e.g., Hugging Face's training-swarms series) as a method for building cheap, local multi-agent systems.",
+      "clusters": [
+        "agentic",
+        "technical"
+      ],
+      "suggestedRels": [
+        "multi-agent",
+        "multi-agent-orchestration",
+        "shared-message-board",
+        "agent-reliability"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "domain": "huggingface.co",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Agent Swarm Training (Collaborative Multi-Agent RL)",
+      "proposalReason": "Emerges directly from the article's core subject matter — training agents to communicate rather than merely querying them in parallel."
+    },
+    {
+      "id": "equal-budget-eval-ladder",
+      "label": "Equal-Budget Evaluation Ladder",
+      "workingDef": "An evaluation framework that tests whether a communicating multi-agent team outperforms independent attempts at the same token budget. Defines three levels: Level 1 — beat a single solo attempt; Level 2 — beat majority vote from as many independent attempts as the team's tokens would buy; Level 3 — beat pass@n (the ceiling where any independent attempt is correct). Originated in 'Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems' (He et al.) and operationalises the question of whether agent communication adds genuine value or merely spends more compute.",
+      "clusters": [
+        "agentic",
+        "technical"
+      ],
+      "suggestedRels": [
+        "multi-agent",
+        "evals",
+        "agent-reliability",
+        "nines-of-reliability",
+        "capability-reliability-gap"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "domain": "huggingface.co",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Equal-Budget Evaluation Ladder (Multi-Agent Swarm Benchmark)",
+      "proposalReason": "A novel evaluation concept introduced in the article with enough methodological specificity to be worth tracking as a named framework."
+    },
+    {
+      "id": "fact-forwarding",
+      "label": "Fact Forwarding",
+      "workingDef": "A structured multi-agent communication protocol in which each agent is explicitly instructed to pass along its own private evidence to other agents before voting, rather than exchanging final answers or high-level reasoning. Distinguished from debate protocols by targeting evidence distribution rather than argumentation; shown in HiddenBench experiments to dramatically outperform unstructured blackboard communication (95.9% vs 36.9% accuracy) by reducing the risk of social cascades toward shared decoy answers.",
+      "clusters": [
+        "agentic",
+        "technical"
+      ],
+      "suggestedRels": [
+        "multi-agent",
+        "shared-message-board",
+        "handoff",
+        "context-engineering"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "domain": "huggingface.co",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Fact Forwarding (Multi-Agent Communication Protocol)",
+      "proposalReason": "A specific, named communication protocol with strong empirical results in the article, distinct enough from general debate or blackboard protocols to merit tracking."
+    },
+    {
+      "id": "datasette-agent",
+      "label": "Datasette Agent",
+      "workingDef": "An AI agent integration for the Datasette data exploration tool, developed by Simon Willison. Datasette Agent enables AI-assisted construction of queries (including GraphQL and SQL) against SQLite databases exposed by Datasette, using LLMs to interpret user intent and generate or troubleshoot query syntax.",
+      "clusters": [
+        "tools",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "datasette",
+        "agent",
+        "tool-use",
+        "agentic-rag",
+        "coding-agent"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "domain": "simonwillison.net",
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T23:52:35+00:00",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Datasette Agent (Simon Willison)",
+      "nodeType": "product",
+      "proposalReason": "Datasette Agent is a named, specific agentic product with its own plugin surface and tag (datasette-agent: 37), distinct from Datasette itself. Worth tracking as the agent-layer of the Datasette ecosystem."
+    },
+    {
+      "id": "gpt63-astra",
+      "label": "GPT-6.3 Astra",
+      "workingDef": "A model variant in OpenAI's GPT-6 Astra family, mentioned here in the context of Simon Willison's Datasette Advent series as the model used to find a creative workaround for a denormalized data schema. Part of a broader GPT-6 Astra line previously observed in the graph.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "openai-co",
+        "gpt6-astra",
+        "reasoning-models"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "domain": "simonwillison.net",
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T23:52:35+00:00",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "domain": "openai.com",
+          "title": "Introducing GPT‑6.3 Astra",
+          "sourceLabel": "OpenAI Research",
+          "publishedAt": null,
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 2,
+      "independentSourceCount": 2,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "GPT-6.3 Astra (OpenAI)",
+      "nodeType": "product",
+      "proposalReason": "GPT-6.3 Astra is a named model variant mentioned in passing; worth adding as a model node to track the sub-versioning of the Astra line."
+    },
+    {
+      "id": "graphql",
+      "label": "GraphQL",
+      "workingDef": "A query language and runtime for APIs, originally developed by Facebook/Meta, that allows clients to request exactly the data they need in a structured, typed schema. In AI-adjacent tooling contexts, GraphQL endpoints are increasingly being paired with AI agents for query construction assistance, as demonstrated by the datasette-graphql plugin's Datasette Agent integration.",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "api",
+        "tool-use",
+        "structured-output",
+        "datasette"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "domain": "simonwillison.net",
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T23:52:35+00:00",
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "GraphQL (Query Language for APIs)",
+      "proposalReason": "GraphQL surfaces specifically as an interface layer being bridged by AI agents for query construction — a pattern likely to recur as agentic tooling wraps more structured data APIs."
+    },
+    {
+      "id": "audio-tokenization",
+      "label": "Audio Tokenization",
+      "workingDef": "An inference architecture in which audio input is encoded directly into the token stream consumed by a language model, as opposed to a cascaded pipeline where speech is first transcribed to text. GPT-6.3 Astra is described as the first OpenAI model to process sound as tokens, allowing it to detect tone, background noise, and timing cues that transcripts discard. Related to full-duplex voice AI and cascaded voice pipeline approaches, which it partially supersedes.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "token",
+        "multimodal",
+        "voice-ai",
+        "cascaded-voice-pipeline",
+        "full-duplex-voice-ai",
+        "inference"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "domain": "openai.com",
+          "title": "Introducing GPT‑6.3 Astra",
+          "sourceLabel": "OpenAI Research",
+          "publishedAt": null,
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Native Audio Tokenization (LLM)",
+      "proposalReason": "Distinct technical concept not yet in the graph; GPT-6.3 Astra's core architectural claim and the article explains the mechanism clearly."
+    },
+    {
+      "id": "video-frame-co-encoding",
+      "label": "Video-Frame Co-Encoding",
+      "workingDef": "A video processing technique in which multiple video frames are encoded jointly rather than independently, reducing the total token count required to represent a video clip. Described in the GPT-6.3 Astra announcement as enabling faster, cheaper video analysis and allowing the model to selectively revisit portions of long videos at higher fidelity when needed. Relates to context economy and latency optimisation in multimodal inference.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "multimodal",
+        "token",
+        "context-economy",
+        "latency",
+        "inference",
+        "kv-cache"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "domain": "openai.com",
+          "title": "Introducing GPT‑6.3 Astra",
+          "sourceLabel": "OpenAI Research",
+          "publishedAt": null,
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Video-Frame Co-Encoding (Multimodal Compression)",
+      "proposalReason": "New technical concept introduced in the article; meaningfully distinct from existing multimodal or token entries and worth tracking as video-native LLM architectures mature."
+    },
+    {
+      "id": "harvey-legal-agent-benchmark",
+      "label": "Harvey Legal Agent Benchmark",
+      "workingDef": "A benchmark developed in partnership with Harvey (legal AI company) measuring how well frontier AI models handle multi-step legal tasks. Featured in the GPT-6.3 Astra announcement as a professional-domain evaluation, with GPT-6.3 Astra scoring 17.5% versus competitors in single digits. Part of a growing category of domain-specific professional benchmarks used to differentiate frontier models beyond general capability measures.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "suggestedRels": [
+        "evals",
+        "frontier-model",
+        "benchmark-gaming",
+        "llm-as-a-judge",
+        "private-eval-dataset"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "domain": "openai.com",
+          "title": "Introducing GPT‑6.3 Astra",
+          "sourceLabel": "OpenAI Research",
+          "publishedAt": null,
+          "firstSeen": "2026-12-12T09:10:06.151Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "sz": 14,
+      "fullName": "Harvey Legal Agent Benchmark (Multi-Step Legal Tasks)",
+      "nodeType": "product",
+      "proposalReason": "New named benchmark not previously in the graph or longlist; domain-specific legal benchmarks are worth tracking as frontier labs increasingly use sector-specific evals for differentiation."
     }
   ]
 }

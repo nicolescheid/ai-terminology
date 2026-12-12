@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-11T08:54:04.913Z",
-  "reviewCursor": 354,
+  "lastRunAt": "2026-12-12T09:10:06.151Z",
+  "reviewCursor": 364,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -1897,6 +1897,42 @@
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "publishedAt": null,
       "seenAt": "2026-12-11T08:54:04.913Z"
+    },
+    "6f49eb95de113634": {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "seenAt": "2026-12-12T09:10:06.151Z"
+    },
+    "26704865ba4f1c54": {
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "Honoring human rights defenders",
+      "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "seenAt": "2026-12-12T09:10:06.151Z"
+    },
+    "bf28c9c56dc43c4b": {
+      "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+      "title": "2026.50: Apple, Apps, and AI",
+      "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000",
+      "seenAt": "2026-12-12T09:10:06.151Z"
+    },
+    "51f2b3cffcab07e4": {
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-12T09:10:06.151Z"
+    },
+    "9d66665f419c7889": {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "publishedAt": "2026-12-11T23:52:35+00:00",
+      "seenAt": "2026-12-12T09:10:06.151Z"
+    },
+    "622c21d527f954ad": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "Introducing GPT‑6.3 Astra",
+      "publishedAt": null,
+      "seenAt": "2026-12-12T09:10:06.151Z"
     }
   },
   "nodeReviews": {
@@ -2686,24 +2722,24 @@
       "reason": "No source material addresses reasoning models or chain-of-thought inference approaches."
     },
     "red-teaming": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
       "status": "keep",
-      "reason": "No source material addresses red teaming. Definition stands as written."
+      "reason": "No source material addresses red teaming. Definition is accurate and stands."
     },
     "research-preview": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
       "status": "keep",
-      "reason": "No source material addresses research previews. Definition stands as written."
+      "reason": "No source material addresses the research preview concept. Definition is accurate and stands."
     },
     "responsible-scaling-policy": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
       "status": "keep",
-      "reason": "No source material addresses Anthropic's RSP or ASL framework. Definition stands as written."
+      "reason": "No source material addresses Anthropic's Responsible Scaling Policy. Definition is accurate and stands."
     },
     "retry-recovery": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
       "status": "keep",
-      "reason": "No source material addresses retry/recovery mechanisms. Definition stands as written."
+      "reason": "No source material addresses retry/recovery mechanisms. Definition is accurate and stands."
     },
     "rlhf": {
       "lastReviewedAt": "2026-05-14T19:44:37.204Z",
@@ -3529,6 +3565,36 @@
       "lastReviewedAt": "2026-12-11T08:54:04.913Z",
       "status": "insufficient_evidence",
       "reason": "No source material addresses the ReAct agent pattern."
+    },
+    "recursive-language-models": {
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
+      "status": "keep",
+      "reason": "No source material addresses recursive language model inference strategies. Definition is accurate and stands."
+    },
+    "recursive-self-improvement": {
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
+      "status": "keep",
+      "reason": "No source material directly addresses recursive self-improvement. The GPT-6.3 Astra and swarm training sources touch on AI capability advances but do not provide new information warranting a definition change."
+    },
+    "reinforcement-learning": {
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
+      "status": "keep",
+      "reason": "The Hugging Face swarm training post touches on RL-based multi-agent training but does not provide information that materially updates or contradicts the existing definition."
+    },
+    "reverse-centaur": {
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
+      "status": "keep",
+      "reason": "No source material addresses the reverse centaur concept. Definition is accurate and stands."
+    },
+    "reward-hacking": {
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
+      "status": "keep",
+      "reason": "No source material directly addresses reward hacking. Definition is accurate and stands."
+    },
+    "rl-environments": {
+      "lastReviewedAt": "2026-12-12T09:10:06.151Z",
+      "status": "keep",
+      "reason": "The Hugging Face swarm training post mentions simulated environments for agent training but does not provide new information that materially updates the existing definition."
     }
   }
 }
