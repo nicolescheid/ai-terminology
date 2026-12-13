@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T10:06:11.744Z",
-    "pendingCount": 17,
+    "generatedAt": "2026-12-13T10:07:27.261Z",
+    "pendingCount": 16,
     "approvedCount": 0,
     "appliedCount": 55,
-    "rejectedCount": 1,
+    "rejectedCount": 2,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
   },
   "proposals": [
@@ -4380,7 +4380,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-13T08:58:59.671Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4448,7 +4448,11 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, factual error, other",
       "digestId": "D-20261213-2152",
-      "digestN": 3
+      "digestN": 3,
+      "rejectedAt": "2026-12-13T10:07:27.261Z",
+      "rejectedBy": "nicole",
+      "decidedVia": "email-link",
+      "rejectionReason": "It's not a term, it's the name of am organisation and it could be confused with the unrelated term"
     },
     {
       "id": "a1ab7898435d8c6a",
@@ -4530,6 +4534,7 @@
     "8kn3pOHNluSujvRJ": "2026-12-10T08:49:07.007Z",
     "t-NUThyupTE8VT_Z": "2026-12-13T08:56:36.407Z",
     "Mwg_jwhxyEP2c3k5": "2026-12-13T10:05:31.461Z",
-    "anpCnvOj2O0t1Vcd": "2026-12-13T10:06:11.744Z"
+    "anpCnvOj2O0t1Vcd": "2026-12-13T10:06:11.744Z",
+    "6jSU2lGyU8K1GUVL": "2026-12-13T10:07:27.261Z"
   }
 }
