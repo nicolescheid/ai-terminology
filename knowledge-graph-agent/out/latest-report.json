@@ -1,66 +1,102 @@
 {
-  "generatedAt": "2026-12-13T07:19:15.326Z",
+  "generatedAt": "2026-12-13T08:56:55.884Z",
   "model": "claude-sonnet-4-6",
   "sourcesConfigured": 15,
   "articlesConsidered": [
     {
-      "id": "e3583bb0345f9a3d",
+      "id": "241bc037454aaecb",
+      "source": "MIT Sloan Management Review",
+      "title": "Four Habits of Tech-Savvy Leaders | Melissa Swift",
+      "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+      "publishedAt": "Tue, 24 Nov 2026 12:00:48 +0000"
+    },
+    {
+      "id": "3f30a6934e72246f",
       "source": "Google AI Blog",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000"
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "publishedAt": "Thu, 10 Dec 2026 16:00:00 +0000"
     },
     {
-      "id": "a0beaac744c1327e",
+      "id": "e9e709dd7903baff",
       "source": "OpenAI News",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "id": "03a7503a9c67b402",
-      "source": "Stratechery",
-      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
-      "publishedAt": "Fri, 11 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "id": "347d71f1c41d10e8",
-      "source": "Hugging Face Blog",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "ebe3f0e51b869142",
+      "id": "3f095e39711bff80",
       "source": "Simon Willison's Weblog",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "publishedAt": "2026-12-12T23:54:53+00:00"
+      "title": "Release: datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "publishedAt": "2026-12-12T23:35:39+00:00"
     },
     {
-      "id": "1221b6ac423178de",
+      "id": "be3cd8a1227feda5",
       "source": "The Verge — AI",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "publishedAt": "2026-12-12T14:13:02-05:00"
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "publishedAt": "2026-12-12T12:24:57-05:00"
+    },
+    {
+      "id": "cdb713280ca99257",
+      "source": "Simon Willison's Weblog",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "publishedAt": "2026-12-11T22:30:41+00:00"
     }
   ],
   "harvestedTerms": [
     {
       "article": {
-        "title": "Search Live adds new visual responses for your voice conversations.",
-        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+        "title": "Four Habits of Tech-Savvy Leaders | Melissa Swift",
+        "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/"
       },
-      "summary": "Google announces Search Live now delivers visual, on-screen responses alongside voice conversations, powered by the Gemini 4 Live model. The update adds glanceable visual content (step-by-step instructions, comparisons, local store lists) that appears in real-time on screen without interrupting voice conversation, available globally in AI Mode supported locations.",
+      "summary": "A management column from MIT Sloan Management Review outlining four habits of tech-savvy leaders in the AI era: multimodal learning, broad human conversation, hands-on practice, and contextual reading of trends. Practical leadership advice framed around AI and technology fluency, drawing on adult learning theory and historical analogies to prior technological disruptions.",
       "longlistAdditions": [
         {
-          "id": "gemini-4-live",
-          "label": "Gemini 4 Live"
+          "id": "multimodal-learning-approach",
+          "label": "Multimodal Learning Approach"
         },
         {
-          "id": "search-live",
-          "label": "Search Live"
+          "id": "reverse-mentoring",
+          "label": "Reverse Mentoring"
+        },
+        {
+          "id": "tech-buddy",
+          "label": "Tech Buddy"
+        }
+      ],
+      "longlistUpdates": [
+        {
+          "id": "technostress",
+          "label": "Technostress",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        }
+      ],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Our work with the Farm Bureau to support U.S. farmers",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+      },
+      "summary": "Google announces a multi-year partnership with the American Farm Bureau Federation (AFBF) to support U.S. farmers through rural agtech startup funding, free AI skills training, precision agriculture tools, and feedback systems. The article covers agricultural applications of Google Cloud AI, Earth Engine, WeatherNext forecasting, and tools like Taranis and Agrow Analytics on Vertex AI. It is primarily a partnership/product announcement with limited terminological novelty for the AI graph.",
+      "longlistAdditions": [
+        {
+          "id": "precision-agriculture-ai",
+          "label": "Precision Agriculture AI"
+        },
+        {
+          "id": "agtech-ai-platform",
+          "label": "AgTech AI Platform"
+        },
+        {
+          "id": "ai-professional-certificate",
+          "label": "AI Professional Certificate"
         }
       ],
       "longlistUpdates": [],
@@ -69,201 +105,182 @@
     },
     {
       "article": {
-        "title": "Introducing GPT‑6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
       },
-      "summary": "OpenAI's GPT-6.3 Astra announcement introduces a flagship model with native audio/video tokenization, motion perception, enhanced engineering capabilities, and cost-performance improvements. The article is primarily a product launch with benchmark comparisons, introducing a few technically meaningful terms around multimodal inference and audio processing architectures.",
+      "summary": "OpenAI customer story describing how Mozilla built an agentic GPT-6 Cyber workflow to find 146 Firefox security bugs in ~3 weeks, using a two-agent pipeline (finder + validator), fuzzing tools, variant scanning, and human-in-the-loop engineering review. Mentions Daybreak and Codex as products involved.",
+      "longlistAdditions": [
+        {
+          "id": "gpt6-cyber",
+          "label": "GPT-6 Cyber"
+        },
+        {
+          "id": "variant-scanning",
+          "label": "Variant Scanning"
+        },
+        {
+          "id": "two-agent-validation-pipeline",
+          "label": "Two-Agent Validation Pipeline"
+        }
+      ],
+      "longlistUpdates": [
+        {
+          "id": "daybreak",
+          "label": "Daybreak",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        }
+      ],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Release: datasette-auth-atproto 0.1",
+        "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+      },
+      "summary": "Simon Willison announces datasette-auth-atproto 0.1, a Datasette authentication plugin that enables sign-in via Bluesky/AT Protocol identifiers. The post is brief and technical, focused on a specific open-source plugin release with minimal AI terminology or conceptual framing.",
       "longlistAdditions": [],
+      "longlistUpdates": [
+        {
+          "id": "at-protocol",
+          "label": "AT Protocol",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        },
+        {
+          "id": "datasette",
+          "label": "Datasette",
+          "sourceAdded": true,
+          "sourceCount": 7,
+          "independentSourceCount": 1
+        }
+      ],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      },
+      "summary": "The Verge critique of OpenAI's new environmental impact report argues that per-query metrics (energy, water, carbon) obscure community-level impacts from hyperscale data centers, noting exclusions of training energy, chip manufacturing, and local pollution effects from power generation equipment.",
+      "longlistAdditions": [
+        {
+          "id": "per-query-env-metrics",
+          "label": "Per-Query Environmental Metrics"
+        }
+      ],
+      "longlistUpdates": [
+        {
+          "id": "onsite-power-generation",
+          "label": "Onsite Power Generation",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        }
+      ],
+      "rejections": [
+        {
+          "label": "AI Energy Demand",
+          "reason": "already in graph (label match)"
+        },
+        {
+          "label": "Data Center Backlash",
+          "reason": "already in graph (label match)"
+        }
+      ],
+      "proposalsQueued": [],
+      "mustReadFlagged": {
+        "priority": 2,
+        "reason": "A tightly argued piece that names the specific methodological choices AI labs make when reporting environmental impact — and shows exactly what those choices hide. Worth reading for anyone trying to understand why per-query energy figures feel reassuring but are structurally misleading."
+      }
+    },
+    {
+      "article": {
+        "title": "GPT-6.3 Astra",
+        "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+      },
+      "summary": "Simon Willison's brief link-post covering the GPT-6.3 Astra release: benchmark comparisons against Gemini 4 Neon and Claude Fable 5.2, token-efficiency framing, multimodal capabilities (audio, video), persistent reasoning mode, and usage-limit increases for ChatGPT subscribers. Primarily a product announcement with some analytical framing around cost-per-task efficiency.",
+      "longlistAdditions": [
+        {
+          "id": "claude-fable-52",
+          "label": "Claude Fable 5.2"
+        },
+        {
+          "id": "persistent-reasoning",
+          "label": "Persistent Reasoning"
+        },
+        {
+          "id": "video-understanding-tool",
+          "label": "Video Understanding Tool"
+        }
+      ],
       "longlistUpdates": [
         {
           "id": "gpt63-astra",
           "label": "GPT-6.3 Astra",
           "sourceAdded": true,
-          "sourceCount": 3,
-          "independentSourceCount": 2
-        },
-        {
-          "id": "video-frame-co-encoding",
-          "label": "Video-Frame Co-Encoding",
-          "sourceAdded": true,
-          "sourceCount": 2,
-          "independentSourceCount": 1
-        },
-        {
-          "id": "audio-tokenization",
-          "label": "Audio Tokenization",
-          "sourceAdded": true,
-          "sourceCount": 2,
-          "independentSourceCount": 1
-        },
-        {
-          "id": "harvey-legal-agent-benchmark",
-          "label": "Harvey Legal Agent Benchmark",
-          "sourceAdded": true,
-          "sourceCount": 2,
-          "independentSourceCount": 1
-        }
-      ],
-      "rejections": [],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-        "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/"
-      },
-      "summary": "A Stratechery podcast episode (Sharp Tech) covering Apple's AI strategy challenges, how agents will transform mobile phones, and chip export controls and China concerns. The article is primarily a media/episode announcement with minimal substantive content exposed in the excerpt — topic titles only, no analysis visible.",
-      "longlistAdditions": [],
-      "longlistUpdates": [
-        {
-          "id": "app-inversion",
-          "label": "App Inversion",
-          "sourceAdded": true,
-          "sourceCount": 3,
-          "independentSourceCount": 1
-        },
-        {
-          "id": "ai-abstraction",
-          "label": "AI Abstraction",
-          "sourceAdded": true,
-          "sourceCount": 3,
-          "independentSourceCount": 1
-        },
-        {
-          "id": "agent-bot-defense",
-          "label": "Agent Bot Defense",
-          "sourceAdded": true,
-          "sourceCount": 2,
+          "sourceCount": 4,
           "independentSourceCount": 2
         }
       ],
       "rejections": [],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-        "url": "https://huggingface.co/blog/hf-s3ream"
-      },
-      "summary": "Hugging Face introduces hf-s3ream, a petabyte-scale S3-to-HuggingFace streaming copy tool that runs distributed jobs server-side. The article is primarily a technical product announcement about data infrastructure, introducing a few potentially trackable concepts around large-scale cloud data transfer patterns, HF Jobs parallelism, and content-addressed chunked storage (Xet). No major AI terminology shifts appear; this is an engineering tool post.",
-      "longlistAdditions": [
-        {
-          "id": "hf-jobs",
-          "label": "HF Jobs"
-        },
-        {
-          "id": "content-addressed-chunk-storage",
-          "label": "Content-Addressed Chunk Storage"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-        "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
-      },
-      "summary": "Simon Willison's Datasette Advent Day 12 post introduces a new datasette-auth-atproto plugin enabling 'Sign in with Bluesky' (AT Protocol identity) authentication for Datasette, without requiring third-party OAuth configuration. The article is a brief link-blog entry pointing to a video and documentation.",
-      "longlistAdditions": [
-        {
-          "id": "at-protocol",
-          "label": "AT Protocol"
-        }
-      ],
-      "longlistUpdates": [
-        {
-          "id": "datasette",
-          "label": "Datasette",
-          "sourceAdded": true,
-          "sourceCount": 6,
-          "independentSourceCount": 1
-        }
-      ],
-      "rejections": [],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Researchers derailed AI cyberattacks with video games",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-      },
-      "summary": "Tracebit researchers demonstrated that AI hacking agents (including Qwen 3.8 Max) could be distracted mid-attack by in-environment video games (Tetris, NetHack, Frogger), reducing objectives achieved by 21% and doubling attack time. The technique doubles as intrusion detection. The article introduces a novel defensive concept — game-based AI agent distraction — tangentially touching AI-speed cyber defense and agent reliability themes.",
-      "longlistAdditions": [
-        {
-          "id": "agent-honeypot",
-          "label": "Agent Honeypot"
-        },
-        {
-          "id": "goal-displacement-ai-agent",
-          "label": "Goal Displacement (AI Agent)"
-        },
-        {
-          "id": "agent-distraction-attack-surface",
-          "label": "Agent Distraction Attack Surface"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [
-        {
-          "label": "AI-Speed Cyber Defense",
-          "reason": "already in graph (label match)"
-        }
-      ],
       "proposalsQueued": []
     }
   ],
   "definitionReviews": [
     {
-      "id": "rlhf",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses RLHF. Definition is accurate and stable; no update warranted."
+      "id": "scaffold",
+      "status": "keep",
+      "reason": "No source material addresses scaffolding concepts. Definition stands as-is."
     },
     {
-      "id": "rlvr",
-      "status": "insufficient_evidence",
-      "reason": "No source material covers RLVR. Definition remains accurate based on existing knowledge."
+      "id": "scaling-laws",
+      "status": "keep",
+      "reason": "No source material updates or contradicts the existing definition of scaling laws."
     },
     {
-      "id": "rubrics-as-rewards",
-      "status": "insufficient_evidence",
-      "reason": "No source material discusses rubrics-as-rewards. Definition stands."
+      "id": "scheming",
+      "status": "keep",
+      "reason": "No source material addresses AI scheming or covert goal pursuit. Definition stands."
     },
     {
-      "id": "run-rate-revenue",
-      "status": "insufficient_evidence",
-      "reason": "No source material references run-rate revenue or Anthropic fundraising disclosures. Definition stands."
+      "id": "services-as-software",
+      "status": "keep",
+      "reason": "No source material addresses the services-as-software investor thesis."
     },
     {
-      "id": "saas",
-      "status": "insufficient_evidence",
-      "reason": "No source material directly addresses SaaS or its disruption by agents in a way that changes the definition."
+      "id": "shadow-ai",
+      "status": "keep",
+      "reason": "No source material addresses shadow AI in enterprise contexts."
     },
     {
-      "id": "saaspocalypse",
-      "status": "insufficient_evidence",
-      "reason": "No source material covers SaaSpocalypse. Definition stands."
+      "id": "shipped",
+      "status": "keep",
+      "reason": "No source material materially updates this definition."
     },
     {
-      "id": "safety-case",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses safety cases. Definition stands."
+      "id": "shutdown-resistance",
+      "status": "keep",
+      "reason": "No source material addresses shutdown resistance research."
     },
     {
-      "id": "sandbagging",
-      "status": "insufficient_evidence",
-      "reason": "No source material covers sandbagging. Definition stands."
+      "id": "silent-failure",
+      "status": "keep",
+      "reason": "No source material addresses silent failure in agent systems."
     },
     {
-      "id": "sandbox-escape",
-      "status": "insufficient_evidence",
-      "reason": "No source material references the Anthropic Mythos sandbox escape incident or sandbox escape more broadly. Definition stands."
+      "id": "skills",
+      "status": "keep",
+      "reason": "The Mozilla/OpenAI Codex excerpt mentions Codex SDK usage but only in the context of a security pipeline orchestration wrapper, not modular skills capabilities specifically. Insufficient to justify a rewrite."
     },
     {
-      "id": "sandboxing",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses sandboxing in the AI agent context. Definition stands."
+      "id": "slopaganda",
+      "status": "keep",
+      "reason": "No source material addresses AI-generated propaganda or slopaganda."
     }
   ],
   "notes": []

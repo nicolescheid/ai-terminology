@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T07:19:15.326Z",
-    "unreadCount": 67,
-    "totalCount": 67,
+    "generatedAt": "2026-12-13T08:56:55.884Z",
+    "unreadCount": 68,
+    "totalCount": 68,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -1165,6 +1165,23 @@
       ],
       "novelTermsInArticle": 3,
       "flaggedAt": "2026-12-12T09:10:06.151Z",
+      "status": "unread"
+    },
+    {
+      "id": "be3cd8a1227feda5",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge — AI",
+      "publishedAt": "2026-12-12T12:24:57-05:00",
+      "summary": "The Verge critique of OpenAI's new environmental impact report argues that per-query metrics (energy, water, carbon) obscure community-level impacts from hyperscale data centers, noting exclusions of training energy, chip manufacturing, and local pollution effects from power generation equipment.",
+      "priority": 2,
+      "reason": "A tightly argued piece that names the specific methodological choices AI labs make when reporting environmental impact — and shows exactly what those choices hide. Worth reading for anyone trying to understand why per-query energy figures feel reassuring but are structurally misleading.",
+      "clusters": [
+        "critical",
+        "technical"
+      ],
+      "novelTermsInArticle": 1,
+      "flaggedAt": "2026-12-13T08:56:55.884Z",
       "status": "unread"
     }
   ]

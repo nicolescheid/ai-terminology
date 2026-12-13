@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T07:19:15.326Z",
-    "entryCount": 383,
+    "generatedAt": "2026-12-13T08:56:55.884Z",
+    "entryCount": 396,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -8012,12 +8012,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-12T23:54:53+00:00",
           "firstSeen": "2026-12-13T07:19:15.326Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+          "domain": "simonwillison.net",
+          "title": "Release: datasette-auth-atproto 0.1",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-12T23:35:39+00:00",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
         }
       ],
-      "sourceCount": 6,
+      "sourceCount": 7,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-19T22:00:12.148Z",
-      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
       "sz": 14,
       "fullName": "Datasette (LLM Tool Plugin)",
       "nodeType": "product",
@@ -8889,12 +8897,20 @@
           "sourceLabel": "MIT Sloan Management Review",
           "publishedAt": "Wed, 21 Oct 2026 11:00:48 +0000",
           "firstSeen": "2026-10-21T22:03:58.255Z"
+        },
+        {
+          "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+          "domain": "sloanreview.mit.edu",
+          "title": "Four Habits of Tech-Savvy Leaders | Melissa Swift",
+          "sourceLabel": "MIT Sloan Management Review",
+          "publishedAt": "Tue, 24 Nov 2026 12:00:48 +0000",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-21T22:03:58.255Z",
-      "dateLastSeen": "2026-10-21T22:03:58.255Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
       "sz": 14,
       "fullName": "Technostress (Technology-Induced Workplace Stress)",
       "proposalReason": "A well-established IS research concept with growing relevance as generative AI tools proliferate in workplaces; useful anchor for discussions of AI adoption friction and employee wellbeing."
@@ -9191,12 +9207,20 @@
           "sourceLabel": "The Verge — AI",
           "publishedAt": "2026-10-21T18:33:44-04:00",
           "firstSeen": "2026-10-22T00:10:59.785Z"
+        },
+        {
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "domain": "theverge.com",
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-12T12:24:57-05:00",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-22T00:10:59.785Z",
-      "dateLastSeen": "2026-10-22T00:10:59.785Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
       "sz": 14,
       "proposalReason": "Emerging infrastructure pattern with significant environmental policy implications, distinct from grid-connected data center operation."
     },
@@ -10438,7 +10462,10 @@
       "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 14,
       "fullName": "Agent Bot Defense (Retailer Anti-Agent Controls)",
-      "proposalReason": "New term: the article is the first clear source documenting retailer-side anti-agent infrastructure as a distinct defensive category, triggered by real exploitation of a cart-reserve system by a major consumer AI agent."
+      "proposalReason": "New term: the article is the first clear source documenting retailer-side anti-agent infrastructure as a distinct defensive category, triggered by real exploitation of a cart-reserve system by a major consumer AI agent.",
+      "status": "promoted",
+      "promotedAt": "2026-12-13T08:59:26.253Z",
+      "promotedToGraphNodeId": "agent-bot-defense"
     },
     {
       "id": "tri-hybrid-architecture",
@@ -14106,12 +14133,20 @@
           "sourceLabel": "OpenAI News",
           "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "domain": "openai.com",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-12T09:10:06.151Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
       "sz": 14,
       "fullName": "Daybreak (OpenAI Defensive Cyber Access Program)",
       "nodeType": "product",
@@ -14383,12 +14418,20 @@
           "sourceLabel": "OpenAI News",
           "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
           "firstSeen": "2026-12-13T07:19:15.326Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "domain": "simonwillison.net",
+          "title": "GPT-6.3 Astra",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T22:30:41+00:00",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
         }
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-12T09:10:06.151Z",
-      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
       "sz": 14,
       "fullName": "GPT-6.3 Astra (OpenAI)",
       "nodeType": "product",
@@ -14702,12 +14745,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-12T23:54:53+00:00",
           "firstSeen": "2026-12-13T07:19:15.326Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+          "domain": "simonwillison.net",
+          "title": "Release: datasette-auth-atproto 0.1",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-12T23:35:39+00:00",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-13T07:19:15.326Z",
-      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
       "sz": 14,
       "fullName": "AT Protocol (Authenticated Transfer Protocol)",
       "proposalReason": "New term: AT Protocol is emerging as an authentication and identity primitive in developer tooling, with implications for decentralized identity patterns in AI-integrated applications."
@@ -14807,6 +14858,429 @@
       "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 16,
       "proposalReason": "Names the novel attack-surface class that the Tracebit research defines — useful for distinguishing distraction-based interference from prompt-injection and other known agent manipulation vectors."
+    },
+    {
+      "id": "multimodal-learning-approach",
+      "label": "Multimodal Learning Approach",
+      "workingDef": "A learning strategy in which individuals draw on multiple, varied information sources — vendor materials, technical publications, social media, video, podcasts — rather than relying on any single channel. Used here in the context of executive technology fluency, the approach is advocated as a way to balance biased but detailed sources against broader, less agenda-driven ones.",
+      "clusters": [
+        "human",
+        "work"
+      ],
+      "suggestedRels": [
+        "ai-fluency",
+        "ai-literacy",
+        "cognitive-offloading"
+      ],
+      "sources": [
+        {
+          "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+          "domain": "sloanreview.mit.edu",
+          "title": "Four Habits of Tech-Savvy Leaders | Melissa Swift",
+          "sourceLabel": "MIT Sloan Management Review",
+          "publishedAt": "Tue, 24 Nov 2026 12:00:48 +0000",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 16,
+      "proposalReason": "The article introduces this as a named practice for technology-savvy leadership, distinct from formal training programs. The concept has durable relevance to how organisations think about continuous learning."
+    },
+    {
+      "id": "reverse-mentoring",
+      "label": "Reverse Mentoring",
+      "workingDef": "A development practice in which senior leaders are mentored by junior colleagues, particularly around emerging technologies. In the AI context, described here as a way for executives to learn what AI agents and similar systems can do in practice, with junior team members sharing hands-on experience the leader lacks.",
+      "clusters": [
+        "human",
+        "work"
+      ],
+      "suggestedRels": [
+        "ai-fluency",
+        "ai-literacy",
+        "delegation",
+        "human-in-the-loop"
+      ],
+      "sources": [
+        {
+          "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+          "domain": "sloanreview.mit.edu",
+          "title": "Four Habits of Tech-Savvy Leaders | Melissa Swift",
+          "sourceLabel": "MIT Sloan Management Review",
+          "publishedAt": "Tue, 24 Nov 2026 12:00:48 +0000",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 16,
+      "proposalReason": "A well-established HR concept being materially applied to AI fluency building, with specific mention of AI agent construction as the trigger. Worth tracking as it resurfaces in AI-era leadership discourse."
+    },
+    {
+      "id": "tech-buddy",
+      "label": "Tech Buddy",
+      "workingDef": "An informal peer-learning relationship in which two individuals — colleagues or friends — compare notes and share real-time experiences with new technologies. Described in this article as a practice of tech-savvy leaders who treat technology learning as a team sport rather than a solo endeavour.",
+      "clusters": [
+        "human",
+        "work"
+      ],
+      "suggestedRels": [
+        "ai-fluency",
+        "ai-literacy",
+        "human-in-the-loop"
+      ],
+      "sources": [
+        {
+          "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+          "domain": "sloanreview.mit.edu",
+          "title": "Four Habits of Tech-Savvy Leaders | Melissa Swift",
+          "sourceLabel": "MIT Sloan Management Review",
+          "publishedAt": "Tue, 24 Nov 2026 12:00:48 +0000",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 16,
+      "proposalReason": "A lightweight but specific social-learning pattern named in the article, distinct from mentoring or formal training. Potentially trackable as AI-era workplace learning vocabulary."
+    },
+    {
+      "id": "precision-agriculture-ai",
+      "label": "Precision Agriculture AI",
+      "workingDef": "The application of machine learning and AI-powered analytics to farm management — combining aerial, thermal, weather, and soil data to identify crop stress, nutrient gaps, and pest infestations at field scale. Platforms such as Taranis and Agrow Analytics on Vertex AI are cited as examples. The term sits within the broader category of vertical AI applied to agriculture, emphasising the integration of multimodal sensor data with cloud inference to reduce chemical inputs and protect yields.",
+      "clusters": [
+        "tools",
+        "work"
+      ],
+      "suggestedRels": [
+        "vertical-ai",
+        "multimodal",
+        "grounding",
+        "google-co"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+          "domain": "blog.google",
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 10 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "Precision Agriculture AI (AI-Assisted Crop Management)",
+      "proposalReason": "Emerging as a named application category for vertical AI in a sector not yet represented in the graph; relevant as agentic and cloud AI tools extend into physical-world domains."
+    },
+    {
+      "id": "agtech-ai-platform",
+      "label": "AgTech AI Platform",
+      "workingDef": "A cloud-hosted platform combining satellite imagery, weather models, and machine learning to deliver actionable field-level insights to farmers. Distinguished from generic SaaS by its reliance on domain-specific sensor fusion and near-real-time inference for perishable agricultural decisions. Examples in this article include Taranis and Agrow Analytics running on Google Cloud Vertex AI.",
+      "clusters": [
+        "tools",
+        "business"
+      ],
+      "suggestedRels": [
+        "vertical-ai",
+        "saas",
+        "inference",
+        "google-co"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+          "domain": "blog.google",
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 10 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "AgTech AI Platform (Cloud-Hosted Agricultural Intelligence Platform)",
+      "proposalReason": "Represents a distinct deployment pattern for cloud AI — sensor-fused, domain-specific, outcome-oriented — worth tracking as vertical AI matures beyond software into physical-world management."
+    },
+    {
+      "id": "ai-professional-certificate",
+      "label": "AI Professional Certificate",
+      "workingDef": "A structured, vendor-issued credential programme designed to build practical AI skills in non-technical workforces. In this article, Google offers its AI Professional Certificate at no cost to American Farm Bureau Federation staff and member families. Sits within the broader AI literacy and AI fluency discourse, with a focus on enabling operational (rather than research) use of AI tools.",
+      "clusters": [
+        "human",
+        "work"
+      ],
+      "suggestedRels": [
+        "ai-literacy",
+        "ai-fluency",
+        "google-co"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+          "domain": "blog.google",
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 10 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "AI Professional Certificate (Workforce AI Literacy Credential)",
+      "proposalReason": "Tracks the expansion of AI literacy programmes beyond tech workers into traditionally offline sectors — a data point for how AI fluency efforts reach rural and agricultural communities."
+    },
+    {
+      "id": "gpt6-cyber",
+      "label": "GPT-6 Cyber",
+      "workingDef": "A specialized OpenAI model variant in the GPT-6 family oriented toward cybersecurity tasks — vulnerability discovery, exploit analysis, and patch suggestion. Distinct from general GPT-6 releases; positioned for enterprise security workflows.",
+      "clusters": [
+        "security",
+        "models"
+      ],
+      "suggestedRels": [
+        "openai-co",
+        "ai-generated-exploit",
+        "red-teaming",
+        "exploit",
+        "coding-agent",
+        "sandboxing"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "domain": "openai.com",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "GPT-6 Cyber (OpenAI)",
+      "nodeType": "product",
+      "proposalReason": "New product entry — GPT-6 Cyber is a named, distinct model variant requiring its own node separate from general GPT-6 family entries."
+    },
+    {
+      "id": "variant-scanning",
+      "label": "Variant Scanning",
+      "workingDef": "A technique in AI-assisted security workflows where an agent searches a codebase for patterns related to previously confirmed bugs, with the aim of finding related or structurally similar vulnerabilities. Used by Mozilla to surface new high-severity bugs by targeting 198 patterns derived from historical fixes.",
+      "clusters": [
+        "security",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "ai-generated-exploit",
+        "red-teaming",
+        "coding-agent",
+        "exploit",
+        "evals"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "domain": "openai.com",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "Variant Scanning (Security AI Pattern Search)",
+      "proposalReason": "A distinct named methodology in AI security workflows with enough specificity to warrant tracking — different from general fuzzing or red-teaming."
+    },
+    {
+      "id": "two-agent-validation-pipeline",
+      "label": "Two-Agent Validation Pipeline",
+      "workingDef": "An agentic architecture pattern in which a first agent generates candidate findings (e.g., potential vulnerabilities or bugs) and a second independent agent validates the finding's authenticity, severity, and integrity — specifically checking that the first agent did not alter the artifact to manufacture the result. Demonstrated by Mozilla's GPT-6 Cyber pipeline to achieve low false-positive rates.",
+      "clusters": [
+        "agentic",
+        "safety"
+      ],
+      "suggestedRels": [
+        "multi-agent",
+        "agent",
+        "sandboxing",
+        "human-in-the-loop",
+        "guardrails",
+        "evals",
+        "silent-failure"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "domain": "openai.com",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "Two-Agent Validation Pipeline (Finder + Validator Pattern)",
+      "proposalReason": "A named, operationally distinct multi-agent safety pattern that addresses a real failure mode (self-manufactured findings) and is likely to recur across AI security and QA literature."
+    },
+    {
+      "id": "per-query-env-metrics",
+      "label": "Per-Query Environmental Metrics",
+      "workingDef": "A disclosure methodology used by AI labs — most prominently by OpenAI in its December 2026 technical report — in which environmental impact (energy, water, carbon) is reported as a figure per individual query (median, average, 90th percentile) rather than as aggregate facility-level or community-level impact. Critics, including environmental reporters and community advocates, argue that the per-query frame obscures total footprint by: excluding model training energy, chip manufacturing emissions, and onsite generation pollution; flattening high-variance workloads into medians; and shifting the unit of analysis away from the places and communities bearing the actual burden of data center infrastructure.",
+      "clusters": [
+        "critical",
+        "technical"
+      ],
+      "suggestedRels": [
+        "ai-energy-demand",
+        "hyperscale-data-center",
+        "training",
+        "inference",
+        "data-center-backlash"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "domain": "theverge.com",
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-12T12:24:57-05:00",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "Per-Query Environmental Metrics (AI Energy / Water Disclosure)",
+      "proposalReason": "Proposes a new framing term for how AI labs report environmental impact — a methodological choice with real policy stakes that is worth tracking as disclosure norms develop."
+    },
+    {
+      "id": "claude-fable-52",
+      "label": "Claude Fable 5.2",
+      "workingDef": "An Anthropic flagship model referenced in competitive benchmarking against GPT-6.3 Astra on Terminal-Bench 4.1. Noted by Artificial Analysis as scoring approximately one point ahead of GPT-6.3 Astra Max, but at a substantially higher token cost — approximately 230,000 more output tokens per task. Successor to Claude Fable 5.1.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "claude-fable-51",
+        "anthropic-co",
+        "frontier-model",
+        "benchmark-gaming",
+        "tokenmaxxing"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "domain": "simonwillison.net",
+          "title": "GPT-6.3 Astra",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T22:30:41+00:00",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "Claude Fable 5.2 (Anthropic)",
+      "nodeType": "product",
+      "proposalReason": "New product entry; this article is the first source naming Claude Fable 5.2 as a distinct release in a competitive benchmark context."
+    },
+    {
+      "id": "persistent-reasoning",
+      "label": "Persistent Reasoning",
+      "workingDef": "A mode in OpenAI's Responses API (introduced with GPT-6.3 Astra) that allows a model to continue reasoning toward a goal across multiple tool calls over an extended window — up to 24 hours via a configurable deadline parameter. Distinct from single-turn or short-context reasoning; enables long-horizon task completion without user re-prompting. Related to but distinct from persistent memory: reasoning state, not user data, is what persists across the session.",
+      "clusters": [
+        "models",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "reasoning-models",
+        "long-horizon-autonomy",
+        "adjustable-reasoning-effort",
+        "tool-use",
+        "persistent-memory",
+        "context-window"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "domain": "simonwillison.net",
+          "title": "GPT-6.3 Astra",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T22:30:41+00:00",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "Persistent Reasoning (Multi-Turn Long-Horizon Inference)",
+      "proposalReason": "New concept; names a distinct inference mode with architectural implications for agentic, long-horizon workflows — worth tracking as it may become a cross-lab pattern."
+    },
+    {
+      "id": "video-understanding-tool",
+      "label": "Video Understanding Tool",
+      "workingDef": "A tool-based capability in OpenAI's Responses API (GPT-6.3 Astra) allowing video content to be passed to the model either by uploading to OpenAI or by implementing client-side execution of a video_read_call tool that samples frames (e.g. 2fps at 768×432) and audio. Represents a tool-mediated approach to video multimodality rather than native video tokenization, distinguishing it from end-to-end multimodal architectures.",
+      "clusters": [
+        "models",
+        "tools"
+      ],
+      "suggestedRels": [
+        "multimodal",
+        "tool-use",
+        "api",
+        "audio-tokenization",
+        "video-frame-co-encoding"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "domain": "simonwillison.net",
+          "title": "GPT-6.3 Astra",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-11T22:30:41+00:00",
+          "firstSeen": "2026-12-13T08:56:55.884Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "sz": 14,
+      "fullName": "Video Understanding Tool (Responses API)",
+      "proposalReason": "New concept naming a specific architectural pattern for video input — tool-mediated rather than natively tokenized — worth distinguishing from broader multimodal framing."
     }
   ]
 }

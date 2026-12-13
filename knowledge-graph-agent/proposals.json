@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T08:56:36.407Z",
-    "pendingCount": 13,
-    "approvedCount": 1,
-    "appliedCount": 54,
+    "generatedAt": "2026-12-13T08:59:26.253Z",
+    "pendingCount": 17,
+    "approvedCount": 0,
+    "appliedCount": 55,
     "rejectedCount": 1,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
   },
@@ -4152,7 +4152,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-13T07:21:04.231Z",
-      "status": "approved",
+      "status": "applied",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4223,7 +4223,300 @@
       "digestN": 1,
       "approvedAt": "2026-12-13T08:56:36.407Z",
       "approvedBy": "nicole",
-      "decidedVia": "email-link"
+      "decidedVia": "email-link",
+      "appliedAt": "2026-12-13T08:59:26.253Z"
+    },
+    {
+      "id": "9dd4ac63f309a3e6",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-13T08:58:59.671Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "violence-fixation-intervention"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "violence-fixation-intervention",
+          "label": "Violence-Fixation Intervention",
+          "clusters": [
+            "safety",
+            "human"
+          ],
+          "sz": 14,
+          "def": "A class of real-time product safeguards that interrupt AI chat sessions when a user displays persistent, escalating fixation on violence — distinct from single-turn policy violations. As described in OpenAI's December 2026 announcement, these include in-chat warnings, conversation termination, and temporary account access pauses, layered on top of model refusals and account deactivation. The design philosophy draws from clinical violence threat assessment: intervening earlier in a behavioral pathway increases the probability of changing course.",
+          "rels": [
+            "guardrails",
+            "human-in-the-loop",
+            "chatgpt",
+            "behavioral-audit",
+            "agent-governance"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "OpenAI News, Wed, 09 Dec 2026 18:00:00 GMT",
+              "q": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm OpenAI News"
+            },
+            {
+              "n": 2,
+              "src": "The Verge — AI, 2026-12-09T18:19:04-05:00",
+              "q": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others The Verge — AI"
+            }
+          ]
+        }
+      },
+      "reason": "2 sources, 2 independent (openai.com + theverge.com), 3d on longlist.",
+      "runId": "6994c119-c1fe-47f8-9f75-0440d181d0e5",
+      "review": {
+        "verdict": "flag",
+        "summary": "Neither source uses the term \"Violence-Fixation Intervention\". It is Lexi's label for one OpenAI product launch, and The Verge only reports that same announcement, so this is a single-vendor feature description rather than an established field term. The \"distinct from single-turn policy violations\" framing is also not in the excerpts.",
+        "sources_support": "does_not_support",
+        "duplicate_of": "",
+        "nearest_node_id": "",
+        "nearest_relation": "none close; nearest topic would be AI safety product safeguards",
+        "is_fad": true,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "sources_do_not_support",
+          "fad",
+          "other"
+        ],
+        "nearest": null,
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-13T08:59:04.855Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: sources do not support, fad, other",
+      "digestId": "D-20261213-2152",
+      "digestN": 1
+    },
+    {
+      "id": "ba785e42cf8f7969",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-13T08:58:59.671Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "behavioral-pattern-monitoring"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "behavioral-pattern-monitoring",
+          "label": "Behavioral Pattern Monitoring",
+          "clusters": [
+            "safety",
+            "context"
+          ],
+          "sz": 14,
+          "def": "The practice of tracking patterns of user behavior across multiple messages or conversations — rather than evaluating each turn in isolation — to detect escalating risk signals. In OpenAI's violence-intervention system, this manifests as cross-conversation account review: a single message may not trigger action, but a persistent pattern of concerning engagement does. Distinct from per-turn model refusals or static policy enforcement.",
+          "rels": [
+            "guardrails",
+            "human-in-the-loop",
+            "context-entropy",
+            "evals",
+            "behavioral-audit"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "OpenAI News, Wed, 09 Dec 2026 18:00:00 GMT",
+              "q": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm OpenAI News"
+            },
+            {
+              "n": 2,
+              "src": "The Verge — AI, 2026-12-09T18:19:04-05:00",
+              "q": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others The Verge — AI"
+            }
+          ]
+        }
+      },
+      "reason": "2 sources, 2 independent (openai.com + theverge.com), 3d on longlist.",
+      "runId": "6994c119-c1fe-47f8-9f75-0440d181d0e5",
+      "review": {
+        "verdict": "flag",
+        "summary": "Neither excerpt uses the term \"Behavioral Pattern Monitoring.\" OpenAI only says \"interrupt concerning behavioral patterns,\" the claimed \"cross-conversation account review\" doesn't appear in the visible text, and The Verge is reporting on the same OpenAI announcement rather than independently attesting the term. It looks like a label Lexi coined from a single product launch.",
+        "sources_support": "does_not_support",
+        "duplicate_of": "",
+        "nearest_node_id": "behavioral-audit",
+        "nearest_relation": "related (audits model behavior post-hoc, not user behavior)",
+        "is_fad": false,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "sources_do_not_support",
+          "other"
+        ],
+        "nearest": {
+          "id": "behavioral-audit",
+          "label": "Behavioral Audit",
+          "relation": "related (audits model behavior post-hoc, not user behavior)"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-13T08:59:11.081Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: sources do not support, other",
+      "digestId": "D-20261213-2152",
+      "digestN": 2
+    },
+    {
+      "id": "2159017d1b22a055",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-13T08:58:59.671Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "moonshot-org"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "moonshot-org",
+          "label": "Moonshot",
+          "clusters": [
+            "safety",
+            "landscape"
+          ],
+          "sz": 14,
+          "def": "A global non-governmental organization specializing in online safety and violence prevention, founded over a decade before its 2026 AI partnership with OpenAI. Through its AI Safety Lab, Moonshot embeds clinicians and threat assessment specialists into AI product development to shape how AI systems recognize and respond to signs of potential harm. It is distinct from AI labs' internal safety functions; its role is as an independent expert partner providing real-world violence-prevention practitioner knowledge.",
+          "rels": [
+            "guardrails",
+            "agent-governance",
+            "frontier-red-team",
+            "independent-model-evaluation",
+            "chatgpt"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "OpenAI News, Wed, 09 Dec 2026 18:00:00 GMT",
+              "q": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm OpenAI News"
+            },
+            {
+              "n": 2,
+              "src": "The Verge — AI, 2026-12-09T18:19:04-05:00",
+              "q": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others The Verge — AI"
+            }
+          ],
+          "nodeType": "product"
+        }
+      },
+      "reason": "2 sources, 2 independent (openai.com + theverge.com), 3d on longlist.",
+      "runId": "6994c119-c1fe-47f8-9f75-0440d181d0e5",
+      "review": {
+        "verdict": "flag",
+        "summary": "This is an organization name from one partnership announcement, not an AI term, and it risks confusion with Moonshot AI, the Kimi lab. The definition also adds claims the excerpts don't contain: 'global NGO', 'founded over a decade before', and embedding clinicians into product development. The sources only call it 'an organization focused on online safety and violence prevention'.",
+        "sources_support": "partially_supports",
+        "duplicate_of": "",
+        "nearest_node_id": "openai-co",
+        "nearest_relation": "related (partner organization)",
+        "is_fad": false,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "sources_do_not_support",
+          "factual_error",
+          "other"
+        ],
+        "nearest": {
+          "id": "openai-co",
+          "label": "OpenAI",
+          "relation": "related (partner organization)"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-13T08:59:16.477Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: sources do not support, factual error, other",
+      "digestId": "D-20261213-2152",
+      "digestN": 3
+    },
+    {
+      "id": "a1ab7898435d8c6a",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-13T08:58:59.671Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "shared-message-board"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "shared-message-board",
+          "label": "Shared Message Board",
+          "clusters": [
+            "agentic",
+            "technical"
+          ],
+          "sz": 14,
+          "def": "A coordination mechanism in multi-agent systems where agents asynchronously post and read findings, designs, and observations to a common channel, enabling loosely-coupled parallelism without tight point-to-point communication. Used in the Mazda/OpenAI case to allow teams of four AI agents to build on one another's discoveries during vehicle aerodynamic optimization. Functionally analogous to a shared memory or bulletin board in classical distributed computing, adapted to agent workflows.",
+          "rels": [
+            "multi-agent",
+            "multi-agent-orchestration",
+            "handoff",
+            "memory",
+            "state",
+            "agent-memory-types"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "OpenAI News, Wed, 09 Dec 2026 16:00:00 GMT",
+              "q": "How Mazda and OpenAI are rethinking automotive design with Astra OpenAI News"
+            },
+            {
+              "n": 2,
+              "src": "Hugging Face Blog, Fri, 11 Dec 2026 00:00:00 GMT",
+              "q": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? Hugging Face Blog"
+            }
+          ],
+          "fullName": "Shared Message Board (Multi-Agent Coordination Primitive)"
+        }
+      },
+      "reason": "2 sources, 2 independent (openai.com + huggingface.co), 3d on longlist.",
+      "runId": "6994c119-c1fe-47f8-9f75-0440d181d0e5",
+      "review": {
+        "verdict": "flag",
+        "summary": "Both sources use 'message board' for an agent coordination channel, but the definition goes beyond them: 'asynchronously' is unsupported (the HF setup adds the board before a vote), it is built around a single OpenAI/Mazda case, and it skips the established AI lineage (blackboard architecture) in favour of a loose 'shared memory' analogy. The label is a generic descriptive phrase, so Nicole should decide whether it merits a node or should be reframed.",
+        "sources_support": "supports",
+        "duplicate_of": "",
+        "nearest_node_id": "multi-agent-orchestration",
+        "nearest_relation": "related coordination pattern (decentralised vs coordinator-led)",
+        "is_fad": false,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "other"
+        ],
+        "nearest": {
+          "id": "multi-agent-orchestration",
+          "label": "Multi-Agent Orchestration",
+          "relation": "related coordination pattern (decentralised vs coordinator-led)"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-13T08:59:26.196Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: other",
+      "digestId": "D-20261213-2152",
+      "digestN": 4
     }
   ],
   "usedLinks": {

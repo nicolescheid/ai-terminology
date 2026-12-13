@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T07:21:09.020Z",
-    "count": 16,
+    "generatedAt": "2026-12-13T08:59:26.317Z",
+    "count": 17,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -1319,6 +1319,159 @@
       "waitingEarlier": 13,
       "thread": [],
       "subject": "1 item to review [Lexi D-20261213-d614]"
+    },
+    {
+      "id": "D-20261213-2152",
+      "createdAt": "2026-12-13T08:59:26.317Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2026-12-16T08:59:26.317Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "9dd4ac63f309a3e6",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Violence-Fixation Intervention",
+          "termId": "violence-fixation-intervention",
+          "definition": "A class of real-time product safeguards that interrupt AI chat sessions when a user displays persistent, escalating fixation on violence — distinct from single-turn policy violations. As described in OpenAI's December 2026 announcement, these include in-chat warnings, conversation termination, and temporary account access pauses, layered on top of model refusals and account deactivation. The design philosophy draws from clinical violence threat assessment: intervening earlier in a behavioral pathway increases the probability of changing course.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "OpenAI News: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+            },
+            {
+              "label": "The Verge — AI: OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+            }
+          ],
+          "nearest": null,
+          "rationale": "2 sources, 2 independent (openai.com + theverge.com), 3d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Neither source uses the term \"Violence-Fixation Intervention\". It is Lexi's label for one OpenAI product launch, and The Verge only reports that same announcement, so this is a single-vendor feature description rather than an established field term. The \"distinct from single-turn policy violations\" framing is also not in the excerpts.",
+            "flags": [
+              "sources_do_not_support",
+              "fad",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, fad, other"
+        },
+        {
+          "n": 2,
+          "proposalId": "ba785e42cf8f7969",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Behavioral Pattern Monitoring",
+          "termId": "behavioral-pattern-monitoring",
+          "definition": "The practice of tracking patterns of user behavior across multiple messages or conversations — rather than evaluating each turn in isolation — to detect escalating risk signals. In OpenAI's violence-intervention system, this manifests as cross-conversation account review: a single message may not trigger action, but a persistent pattern of concerning engagement does. Distinct from per-turn model refusals or static policy enforcement.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "OpenAI News: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+            },
+            {
+              "label": "The Verge — AI: OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+            }
+          ],
+          "nearest": {
+            "id": "behavioral-audit",
+            "label": "Behavioral Audit",
+            "relation": "related (audits model behavior post-hoc, not user behavior)"
+          },
+          "rationale": "2 sources, 2 independent (openai.com + theverge.com), 3d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Neither excerpt uses the term \"Behavioral Pattern Monitoring.\" OpenAI only says \"interrupt concerning behavioral patterns,\" the claimed \"cross-conversation account review\" doesn't appear in the visible text, and The Verge is reporting on the same OpenAI announcement rather than independently attesting the term. It looks like a label Lexi coined from a single product launch.",
+            "flags": [
+              "sources_do_not_support",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, other"
+        },
+        {
+          "n": 3,
+          "proposalId": "2159017d1b22a055",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Moonshot",
+          "termId": "moonshot-org",
+          "definition": "A global non-governmental organization specializing in online safety and violence prevention, founded over a decade before its 2026 AI partnership with OpenAI. Through its AI Safety Lab, Moonshot embeds clinicians and threat assessment specialists into AI product development to shape how AI systems recognize and respond to signs of potential harm. It is distinct from AI labs' internal safety functions; its role is as an independent expert partner providing real-world violence-prevention practitioner knowledge.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "OpenAI News: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+            },
+            {
+              "label": "The Verge — AI: OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+            }
+          ],
+          "nearest": {
+            "id": "openai-co",
+            "label": "OpenAI",
+            "relation": "related (partner organization)"
+          },
+          "rationale": "2 sources, 2 independent (openai.com + theverge.com), 3d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "This is an organization name from one partnership announcement, not an AI term, and it risks confusion with Moonshot AI, the Kimi lab. The definition also adds claims the excerpts don't contain: 'global NGO', 'founded over a decade before', and embedding clinicians into product development. The sources only call it 'an organization focused on online safety and violence prevention'.",
+            "flags": [
+              "sources_do_not_support",
+              "factual_error",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, factual error, other"
+        },
+        {
+          "n": 4,
+          "proposalId": "a1ab7898435d8c6a",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Shared Message Board",
+          "termId": "shared-message-board",
+          "definition": "A coordination mechanism in multi-agent systems where agents asynchronously post and read findings, designs, and observations to a common channel, enabling loosely-coupled parallelism without tight point-to-point communication. Used in the Mazda/OpenAI case to allow teams of four AI agents to build on one another's discoveries during vehicle aerodynamic optimization. Functionally analogous to a shared memory or bulletin board in classical distributed computing, adapted to agent workflows.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "OpenAI News: How Mazda and OpenAI are rethinking automotive design with Astra",
+              "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+            },
+            {
+              "label": "Hugging Face Blog: Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+              "url": "https://huggingface.co/blog/training-swarms-part-2"
+            }
+          ],
+          "nearest": {
+            "id": "multi-agent-orchestration",
+            "label": "Multi-Agent Orchestration",
+            "relation": "related coordination pattern (decentralised vs coordinator-led)"
+          },
+          "rationale": "2 sources, 2 independent (openai.com + huggingface.co), 3d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Both sources use 'message board' for an agent coordination channel, but the definition goes beyond them: 'asynchronously' is unsupported (the HF setup adds the board before a vote), it is built around a single OpenAI/Mazda case, and it skips the established AI lineage (blackboard architecture) in favour of a loose 'shared memory' analogy. The label is a generic descriptive phrase, so Nicole should decide whether it merits a node or should be reframed.",
+            "flags": [
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: other"
+        }
+      ],
+      "waitingEarlier": 13,
+      "thread": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-13T07:19:15.326Z",
-  "reviewCursor": 374,
+  "lastRunAt": "2026-12-13T08:56:55.884Z",
+  "reviewCursor": 384,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -1969,6 +1969,42 @@
       "title": "Researchers derailed AI cyberattacks with video games",
       "publishedAt": "2026-12-12T14:13:02-05:00",
       "seenAt": "2026-12-13T07:19:15.326Z"
+    },
+    "241bc037454aaecb": {
+      "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+      "title": "Four Habits of Tech-Savvy Leaders | Melissa Swift",
+      "publishedAt": "Tue, 24 Nov 2026 12:00:48 +0000",
+      "seenAt": "2026-12-13T08:56:55.884Z"
+    },
+    "3f30a6934e72246f": {
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "publishedAt": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "seenAt": "2026-12-13T08:56:55.884Z"
+    },
+    "e9e709dd7903baff": {
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-13T08:56:55.884Z"
+    },
+    "3f095e39711bff80": {
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "title": "Release: datasette-auth-atproto 0.1",
+      "publishedAt": "2026-12-12T23:35:39+00:00",
+      "seenAt": "2026-12-13T08:56:55.884Z"
+    },
+    "be3cd8a1227feda5": {
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "publishedAt": "2026-12-12T12:24:57-05:00",
+      "seenAt": "2026-12-13T08:56:55.884Z"
+    },
+    "cdb713280ca99257": {
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "title": "GPT-6.3 Astra",
+      "publishedAt": "2026-12-11T22:30:41+00:00",
+      "seenAt": "2026-12-13T08:56:55.884Z"
     }
   },
   "nodeReviews": {
@@ -2803,24 +2839,24 @@
       "reason": "No source material addresses sandboxing in the AI agent context. Definition stands."
     },
     "scaling-laws": {
-      "lastReviewedAt": "2026-05-15T19:28:01.171Z",
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
       "status": "keep",
-      "reason": "No source material touches scaling laws. Definition accurately captures Kaplan/Chinchilla findings and their implications."
+      "reason": "No source material updates or contradicts the existing definition of scaling laws."
     },
     "shipped": {
-      "lastReviewedAt": "2026-05-15T19:28:01.171Z",
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
       "status": "keep",
-      "reason": "No source material updates this definition. The concept and framing remain accurate."
+      "reason": "No source material materially updates this definition."
     },
     "silent-failure": {
-      "lastReviewedAt": "2026-05-15T19:28:01.171Z",
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
       "status": "keep",
-      "reason": "No source material addresses silent failure. Definition is accurate and well-framed."
+      "reason": "No source material addresses silent failure in agent systems."
     },
     "skills": {
-      "lastReviewedAt": "2026-05-15T19:28:01.171Z",
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
       "status": "keep",
-      "reason": "The Sea/Codex article confirms ongoing Codex usage but provides no new definitional information about 'skills' as a technical term. Definition stands."
+      "reason": "The Mozilla/OpenAI Codex excerpt mentions Codex SDK usage but only in the context of a security pipeline orchestration wrapper, not modular skills capabilities specifically. Insufficient to justify a rewrite."
     },
     "small-language-model": {
       "lastReviewedAt": "2026-05-15T19:28:01.171Z",
@@ -3656,6 +3692,36 @@
       "lastReviewedAt": "2026-12-13T07:19:15.326Z",
       "status": "insufficient_evidence",
       "reason": "No source material covers sandbagging. Definition stands."
+    },
+    "scaffold": {
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
+      "status": "keep",
+      "reason": "No source material addresses scaffolding concepts. Definition stands as-is."
+    },
+    "scheming": {
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
+      "status": "keep",
+      "reason": "No source material addresses AI scheming or covert goal pursuit. Definition stands."
+    },
+    "services-as-software": {
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
+      "status": "keep",
+      "reason": "No source material addresses the services-as-software investor thesis."
+    },
+    "shadow-ai": {
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
+      "status": "keep",
+      "reason": "No source material addresses shadow AI in enterprise contexts."
+    },
+    "shutdown-resistance": {
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
+      "status": "keep",
+      "reason": "No source material addresses shutdown resistance research."
+    },
+    "slopaganda": {
+      "lastReviewedAt": "2026-12-13T08:56:55.884Z",
+      "status": "keep",
+      "reason": "No source material addresses AI-generated propaganda or slopaganda."
     }
   }
 }
