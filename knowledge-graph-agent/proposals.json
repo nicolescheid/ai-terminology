@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T09:12:20.542Z",
-    "pendingCount": 13,
+    "generatedAt": "2026-12-13T07:21:04.231Z",
+    "pendingCount": 14,
     "appliedCount": 54,
     "rejectedCount": 1,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
@@ -4145,6 +4145,81 @@
       "digestId": "D-20261211-dc30",
       "digestN": 3,
       "autoApplyAt": "2026-12-14T08:56:29.035Z"
+    },
+    {
+      "id": "555729dd7c8f57ec",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-13T07:21:04.231Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "agent-bot-defense"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "agent-bot-defense",
+          "label": "Agent Bot Defense",
+          "clusters": [
+            "agentic",
+            "security"
+          ],
+          "sz": 14,
+          "def": "Retailer- and platform-side technical controls specifically designed to detect and block AI agents from interacting with commercial websites — distinct from traditional bot-management systems in that they target the login, cart, and checkout flows used by LLM-powered shopping agents rather than simple scrapers. The RealReal's response to Muse's reserve-system exploit illustrates an emerging category of defensive infrastructure as agentic commerce scales.",
+          "rels": [
+            "agentic-commerce",
+            "agentic-web",
+            "agent",
+            "sandboxing",
+            "guardrails"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "The Verge — AI, 2026-10-26T13:30:55-04:00",
+              "q": "The RealReal won’t let AI agents hog designer clothing The Verge — AI"
+            },
+            {
+              "n": 2,
+              "src": "Stratechery, Fri, 11 Dec 2026 11:00:00 +0000",
+              "q": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns Stratechery"
+            }
+          ],
+          "fullName": "Agent Bot Defense (Retailer Anti-Agent Controls)"
+        }
+      },
+      "reason": "2 sources, 2 independent (theverge.com + stratechery.com), 47d on longlist. Trusted: stratechery.com.",
+      "runId": "07da6e1d-c26f-4a63-9db3-77f02126873b",
+      "review": {
+        "verdict": "flag",
+        "summary": "Neither source uses \"Agent Bot Defense\" as a term: The Verge says The RealReal is \"updating its bot defense system\", and Stratechery only lists \"bots blocking agents\" as a podcast topic. The definition's claims are not in either excerpt, including that these controls are distinct from traditional bot management and target login, cart and checkout flows. The label looks coined by Lexi from a single news event.",
+        "sources_support": "does_not_support",
+        "duplicate_of": "",
+        "nearest_node_id": "agent-identity",
+        "nearest_relation": "related (counterpart: blocking vs. authenticating agents)",
+        "is_fad": true,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "sources_do_not_support",
+          "fad",
+          "other"
+        ],
+        "nearest": {
+          "id": "agent-identity",
+          "label": "Agent Identity",
+          "relation": "related (counterpart: blocking vs. authenticating agents)"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-13T07:21:08.905Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: sources do not support, fad, other",
+      "digestId": "D-20261213-d614",
+      "digestN": 1
     }
   ],
   "usedLinks": {

@@ -1,62 +1,66 @@
 {
-  "generatedAt": "2026-12-12T09:10:06.151Z",
+  "generatedAt": "2026-12-13T07:19:15.326Z",
   "model": "claude-sonnet-4-6",
   "sourcesConfigured": 15,
   "articlesConsidered": [
     {
-      "id": "6f49eb95de113634",
+      "id": "e3583bb0345f9a3d",
       "source": "Google AI Blog",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "26704865ba4f1c54",
+      "id": "a0beaac744c1327e",
       "source": "OpenAI News",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT"
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT"
     },
     {
-      "id": "bf28c9c56dc43c4b",
+      "id": "03a7503a9c67b402",
       "source": "Stratechery",
-      "title": "2026.50: Apple, Apps, and AI",
-      "url": "https://stratechery.com/2026/apple-apps-and-ai/",
-      "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000"
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "publishedAt": "Fri, 11 Dec 2026 11:00:00 +0000"
     },
     {
-      "id": "51f2b3cffcab07e4",
+      "id": "347d71f1c41d10e8",
       "source": "Hugging Face Blog",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
       "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "9d66665f419c7889",
+      "id": "ebe3f0e51b869142",
       "source": "Simon Willison's Weblog",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "publishedAt": "2026-12-11T23:52:35+00:00"
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "publishedAt": "2026-12-12T23:54:53+00:00"
     },
     {
-      "id": "622c21d527f954ad",
-      "source": "OpenAI Research",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "publishedAt": null
+      "id": "1221b6ac423178de",
+      "source": "The Verge — AI",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "publishedAt": "2026-12-12T14:13:02-05:00"
     }
   ],
   "harvestedTerms": [
     {
       "article": {
-        "title": "Playground is expanding to more countries and languages around the world.",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+        "title": "Search Live adds new visual responses for your voice conversations.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
       },
-      "summary": "Google's Playground game-creation platform expands from the US to 30+ countries and 40+ languages. The product allows users to generate browser-based games from text descriptions without coding. The article is primarily a product expansion announcement with minimal new terminology.",
+      "summary": "Google announces Search Live now delivers visual, on-screen responses alongside voice conversations, powered by the Gemini 4 Live model. The update adds glanceable visual content (step-by-step instructions, comparisons, local store lists) that appears in real-time on screen without interrupting voice conversation, available globally in AI Mode supported locations.",
       "longlistAdditions": [
         {
-          "id": "google-playground",
-          "label": "Playground"
+          "id": "gemini-4-live",
+          "label": "Gemini 4 Live"
+        },
+        {
+          "id": "search-live",
+          "label": "Search Live"
         }
       ],
       "longlistUpdates": [],
@@ -65,123 +69,107 @@
     },
     {
       "article": {
-        "title": "Honoring human rights defenders",
-        "url": "https://openai.com/index/honoring-human-rights-defenders"
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
       },
-      "summary": "OpenAI's Human Rights Day post announcing resources and partnerships for human rights defenders, including a defensive cybertools access program called 'Daybreak,' roundtables with civil society critics, and guidance on account security and data controls for high-risk users.",
-      "longlistAdditions": [
+      "summary": "OpenAI's GPT-6.3 Astra announcement introduces a flagship model with native audio/video tokenization, motion perception, enhanced engineering capabilities, and cost-performance improvements. The article is primarily a product launch with benchmark comparisons, introducing a few technically meaningful terms around multimodal inference and audio processing architectures.",
+      "longlistAdditions": [],
+      "longlistUpdates": [
         {
-          "id": "daybreak",
-          "label": "Daybreak"
+          "id": "gpt63-astra",
+          "label": "GPT-6.3 Astra",
+          "sourceAdded": true,
+          "sourceCount": 3,
+          "independentSourceCount": 2
         },
         {
-          "id": "reclamo-ai",
-          "label": "Reclamo AI"
+          "id": "video-frame-co-encoding",
+          "label": "Video-Frame Co-Encoding",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
         },
         {
-          "id": "hr-defender-roundtable",
-          "label": "Human Rights Defender Roundtable"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [
+          "id": "audio-tokenization",
+          "label": "Audio Tokenization",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        },
         {
-          "label": "AGI",
-          "reason": "already in graph (label match)"
+          "id": "harvey-legal-agent-benchmark",
+          "label": "Harvey Legal Agent Benchmark",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
         }
       ],
+      "rejections": [],
       "proposalsQueued": []
     },
     {
       "article": {
-        "title": "2026.50: Apple, Apps, and AI",
-        "url": "https://stratechery.com/2026/apple-apps-and-ai/"
+        "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+        "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/"
       },
-      "summary": "A Stratechery weekly roundup covering Apple's strategic challenges in the agentic era, chip export controls targeting China, cryptography concerns, and agentic commerce. The excerpt surfaces several recurring Stratechery frameworks — App Inversion, AI Abstraction — alongside the ongoing agentic-era framing, and touches on the solopreneur economy enabled by AI agents.",
-      "longlistAdditions": [
-        {
-          "id": "solopreneur",
-          "label": "Solopreneur"
-        }
-      ],
+      "summary": "A Stratechery podcast episode (Sharp Tech) covering Apple's AI strategy challenges, how agents will transform mobile phones, and chip export controls and China concerns. The article is primarily a media/episode announcement with minimal substantive content exposed in the excerpt — topic titles only, no analysis visible.",
+      "longlistAdditions": [],
       "longlistUpdates": [
         {
           "id": "app-inversion",
           "label": "App Inversion",
           "sourceAdded": true,
-          "sourceCount": 2,
+          "sourceCount": 3,
           "independentSourceCount": 1
         },
         {
           "id": "ai-abstraction",
           "label": "AI Abstraction",
           "sourceAdded": true,
-          "sourceCount": 2,
+          "sourceCount": 3,
           "independentSourceCount": 1
-        }
-      ],
-      "rejections": [
-        {
-          "label": "Agentic Commerce",
-          "reason": "already in graph (label match)"
-        }
-      ],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "url": "https://huggingface.co/blog/training-swarms-part-2"
-      },
-      "summary": "A technical Hugging Face blog post exploring when multi-agent communication improves over independent attempts at equal token budgets. Introduces an 'evaluation ladder' framework for measuring swarm value, describes communication protocols (blackboard, fact-forwarding, debate), and runs practical experiments on a laptop. The core question — does communication beat independent voting at matched cost? — is methodologically sophisticated and yields several trackable terms.",
-      "longlistAdditions": [
-        {
-          "id": "swarm-training",
-          "label": "Swarm Training"
         },
         {
-          "id": "equal-budget-eval-ladder",
-          "label": "Equal-Budget Evaluation Ladder"
-        },
-        {
-          "id": "fact-forwarding",
-          "label": "Fact Forwarding"
-        }
-      ],
-      "longlistUpdates": [
-        {
-          "id": "shared-message-board",
-          "label": "Shared Message Board",
+          "id": "agent-bot-defense",
+          "label": "Agent Bot Defense",
           "sourceAdded": true,
           "sourceCount": 2,
           "independentSourceCount": 2
         }
       ],
       "rejections": [],
-      "proposalsQueued": [],
-      "mustReadFlagged": {
-        "priority": 2,
-        "reason": "A methodologically careful piece that asks the right question about multi-agent systems — not 'can they communicate?' but 'does communication add value at equal cost?' The equal-budget evaluation ladder is a genuinely useful framing for anyone evaluating swarm architectures, and the empirical contrast between blackboard and fact-forwarding protocols is illuminating."
-      }
+      "proposalsQueued": []
     },
     {
       "article": {
-        "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "url": "https://huggingface.co/blog/hf-s3ream"
       },
-      "summary": "Simon Willison's Advent Day 11 post describes adding GraphQL support to Datasette via the datasette-graphql plugin, with Datasette Agent providing AI assistance for constructing GraphQL queries. The post also mentions GPT-6.3 Astra finding a creative workaround for a data normalization issue.",
+      "summary": "Hugging Face introduces hf-s3ream, a petabyte-scale S3-to-HuggingFace streaming copy tool that runs distributed jobs server-side. The article is primarily a technical product announcement about data infrastructure, introducing a few potentially trackable concepts around large-scale cloud data transfer patterns, HF Jobs parallelism, and content-addressed chunked storage (Xet). No major AI terminology shifts appear; this is an engineering tool post.",
       "longlistAdditions": [
         {
-          "id": "datasette-agent",
-          "label": "Datasette Agent"
+          "id": "hf-jobs",
+          "label": "HF Jobs"
         },
         {
-          "id": "gpt63-astra",
-          "label": "GPT-6.3 Astra"
-        },
+          "id": "content-addressed-chunk-storage",
+          "label": "Content-Addressed Chunk Storage"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+        "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+      },
+      "summary": "Simon Willison's Datasette Advent Day 12 post introduces a new datasette-auth-atproto plugin enabling 'Sign in with Bluesky' (AT Protocol identity) authentication for Datasette, without requiring third-party OAuth configuration. The article is a brief link-blog entry pointing to a video and documentation.",
+      "longlistAdditions": [
         {
-          "id": "graphql",
-          "label": "GraphQL"
+          "id": "at-protocol",
+          "label": "AT Protocol"
         }
       ],
       "longlistUpdates": [
@@ -189,7 +177,7 @@
           "id": "datasette",
           "label": "Datasette",
           "sourceAdded": true,
-          "sourceCount": 5,
+          "sourceCount": 6,
           "independentSourceCount": 1
         }
       ],
@@ -198,87 +186,84 @@
     },
     {
       "article": {
-        "title": "Introducing GPT‑6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
       },
-      "summary": "OpenAI announces GPT-6.3 Astra, a flagship multimodal model with native audio-token processing, video-frame encoding, and strong benchmarks across coding, professional work, and scientific research. The article introduces several benchmark names and technical capabilities including native sound-token processing and video-frame co-encoding.",
+      "summary": "Tracebit researchers demonstrated that AI hacking agents (including Qwen 3.8 Max) could be distracted mid-attack by in-environment video games (Tetris, NetHack, Frogger), reducing objectives achieved by 21% and doubling attack time. The technique doubles as intrusion detection. The article introduces a novel defensive concept — game-based AI agent distraction — tangentially touching AI-speed cyber defense and agent reliability themes.",
       "longlistAdditions": [
         {
-          "id": "audio-tokenization",
-          "label": "Audio Tokenization"
+          "id": "agent-honeypot",
+          "label": "Agent Honeypot"
         },
         {
-          "id": "video-frame-co-encoding",
-          "label": "Video-Frame Co-Encoding"
+          "id": "goal-displacement-ai-agent",
+          "label": "Goal Displacement (AI Agent)"
         },
         {
-          "id": "harvey-legal-agent-benchmark",
-          "label": "Harvey Legal Agent Benchmark"
+          "id": "agent-distraction-attack-surface",
+          "label": "Agent Distraction Attack Surface"
         }
       ],
-      "longlistUpdates": [
+      "longlistUpdates": [],
+      "rejections": [
         {
-          "id": "gpt63-astra",
-          "label": "GPT-6.3 Astra",
-          "sourceAdded": true,
-          "sourceCount": 2,
-          "independentSourceCount": 2
+          "label": "AI-Speed Cyber Defense",
+          "reason": "already in graph (label match)"
         }
       ],
-      "rejections": [],
       "proposalsQueued": []
     }
   ],
   "definitionReviews": [
     {
-      "id": "recursive-language-models",
-      "status": "keep",
-      "reason": "No source material addresses recursive language model inference strategies. Definition is accurate and stands."
+      "id": "rlhf",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses RLHF. Definition is accurate and stable; no update warranted."
     },
     {
-      "id": "recursive-self-improvement",
-      "status": "keep",
-      "reason": "No source material directly addresses recursive self-improvement. The GPT-6.3 Astra and swarm training sources touch on AI capability advances but do not provide new information warranting a definition change."
+      "id": "rlvr",
+      "status": "insufficient_evidence",
+      "reason": "No source material covers RLVR. Definition remains accurate based on existing knowledge."
     },
     {
-      "id": "red-teaming",
-      "status": "keep",
-      "reason": "No source material addresses red teaming. Definition is accurate and stands."
+      "id": "rubrics-as-rewards",
+      "status": "insufficient_evidence",
+      "reason": "No source material discusses rubrics-as-rewards. Definition stands."
     },
     {
-      "id": "reinforcement-learning",
-      "status": "keep",
-      "reason": "The Hugging Face swarm training post touches on RL-based multi-agent training but does not provide information that materially updates or contradicts the existing definition."
+      "id": "run-rate-revenue",
+      "status": "insufficient_evidence",
+      "reason": "No source material references run-rate revenue or Anthropic fundraising disclosures. Definition stands."
     },
     {
-      "id": "research-preview",
-      "status": "keep",
-      "reason": "No source material addresses the research preview concept. Definition is accurate and stands."
+      "id": "saas",
+      "status": "insufficient_evidence",
+      "reason": "No source material directly addresses SaaS or its disruption by agents in a way that changes the definition."
     },
     {
-      "id": "responsible-scaling-policy",
-      "status": "keep",
-      "reason": "No source material addresses Anthropic's Responsible Scaling Policy. Definition is accurate and stands."
+      "id": "saaspocalypse",
+      "status": "insufficient_evidence",
+      "reason": "No source material covers SaaSpocalypse. Definition stands."
     },
     {
-      "id": "retry-recovery",
-      "status": "keep",
-      "reason": "No source material addresses retry/recovery mechanisms. Definition is accurate and stands."
+      "id": "safety-case",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses safety cases. Definition stands."
     },
     {
-      "id": "reverse-centaur",
-      "status": "keep",
-      "reason": "No source material addresses the reverse centaur concept. Definition is accurate and stands."
+      "id": "sandbagging",
+      "status": "insufficient_evidence",
+      "reason": "No source material covers sandbagging. Definition stands."
     },
     {
-      "id": "reward-hacking",
-      "status": "keep",
-      "reason": "No source material directly addresses reward hacking. Definition is accurate and stands."
+      "id": "sandbox-escape",
+      "status": "insufficient_evidence",
+      "reason": "No source material references the Anthropic Mythos sandbox escape incident or sandbox escape more broadly. Definition stands."
     },
     {
-      "id": "rl-environments",
-      "status": "keep",
-      "reason": "The Hugging Face swarm training post mentions simulated environments for agent training but does not provide new information that materially updates the existing definition."
+      "id": "sandboxing",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses sandboxing in the AI agent context. Definition stands."
     }
   ],
   "notes": []

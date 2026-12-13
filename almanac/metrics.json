@@ -1,40 +1,23 @@
 {
-  "generatedAt": "2026-12-12T09:12:21.016Z",
+  "generatedAt": "2026-12-13T07:21:09.086Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
-    "articlesRead": 322,
-    "daysRunning": 230,
-    "longlistSize": 280,
+    "articlesRead": 328,
+    "daysRunning": 231,
+    "longlistSize": 288,
     "graphSize": 451
   },
   "thisWeek": {
-    "articlesFetched": 42,
-    "longlistAdded": 70,
-    "sourcesAdded": 12,
+    "articlesFetched": 48,
+    "longlistAdded": 78,
+    "sourcesAdded": 13,
     "promotionsToGraph": 4,
-    "proposalsQueued": 10,
+    "proposalsQueued": 11,
     "auditFlags": 6,
-    "notesAdded": 17
+    "notesAdded": 16
   },
   "almostThere": [
-    {
-      "id": "real-time-audio-pipeline",
-      "label": "Real-Time Audio Pipeline",
-      "fullName": null,
-      "clusters": [
-        "technical"
-      ],
-      "sourceCount": 3,
-      "independentSources": 2,
-      "daysOnLonglist": 221,
-      "domains": [
-        "openai.com",
-        "simonwillison.net"
-      ],
-      "gapCount": 1,
-      "gap": "no source seen in past 90d"
-    },
     {
       "id": "violence-fixation-intervention",
       "label": "Violence-Fixation Intervention",
@@ -45,13 +28,13 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 2,
+      "daysOnLonglist": 3,
       "domains": [
         "openai.com",
         "theverge.com"
       ],
-      "gapCount": 1,
-      "gap": "1 more day on longlist"
+      "gapCount": 0,
+      "gap": "meets credibility bar"
     },
     {
       "id": "behavioral-pattern-monitoring",
@@ -63,13 +46,13 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 2,
+      "daysOnLonglist": 3,
       "domains": [
         "openai.com",
         "theverge.com"
       ],
-      "gapCount": 1,
-      "gap": "1 more day on longlist"
+      "gapCount": 0,
+      "gap": "meets credibility bar"
     },
     {
       "id": "moonshot-org",
@@ -81,13 +64,48 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 2,
+      "daysOnLonglist": 3,
       "domains": [
         "openai.com",
         "theverge.com"
       ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
+    {
+      "id": "real-time-audio-pipeline",
+      "label": "Real-Time Audio Pipeline",
+      "fullName": null,
+      "clusters": [
+        "technical"
+      ],
+      "sourceCount": 3,
+      "independentSources": 2,
+      "daysOnLonglist": 222,
+      "domains": [
+        "openai.com",
+        "simonwillison.net"
+      ],
       "gapCount": 1,
-      "gap": "1 more day on longlist"
+      "gap": "no source seen in past 90d"
+    },
+    {
+      "id": "gpt63-astra",
+      "label": "GPT-6.3 Astra",
+      "fullName": "GPT-6.3 Astra (OpenAI)",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "sourceCount": 3,
+      "independentSources": 2,
+      "daysOnLonglist": 0,
+      "domains": [
+        "simonwillison.net",
+        "openai.com"
+      ],
+      "gapCount": 1,
+      "gap": "3 more days on longlist"
     },
     {
       "id": "shared-message-board",
@@ -108,24 +126,6 @@
       "gap": "1 more day on longlist"
     },
     {
-      "id": "gpt63-astra",
-      "label": "GPT-6.3 Astra",
-      "fullName": "GPT-6.3 Astra (OpenAI)",
-      "clusters": [
-        "models",
-        "companies"
-      ],
-      "sourceCount": 2,
-      "independentSources": 2,
-      "daysOnLonglist": 0,
-      "domains": [
-        "simonwillison.net",
-        "openai.com"
-      ],
-      "gapCount": 1,
-      "gap": "3 more days on longlist"
-    },
-    {
       "id": "aggregator-theory",
       "label": "Aggregator Theory",
       "fullName": "Aggregator Theory (Stratechery)",
@@ -135,7 +135,7 @@
       ],
       "sourceCount": 12,
       "independentSources": 1,
-      "daysOnLonglist": 192,
+      "daysOnLonglist": 193,
       "domains": [
         "stratechery.com"
       ],
@@ -150,9 +150,9 @@
         "tools",
         "technical"
       ],
-      "sourceCount": 5,
+      "sourceCount": 6,
       "independentSources": 1,
-      "daysOnLonglist": 53,
+      "daysOnLonglist": 54,
       "domains": [
         "simonwillison.net"
       ],
@@ -169,7 +169,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 52,
+      "daysOnLonglist": 53,
       "domains": [
         "simonwillison.net"
       ],
@@ -186,7 +186,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 49,
+      "daysOnLonglist": 50,
       "domains": [
         "simonwillison.net"
       ],
@@ -198,30 +198,30 @@
     "byDomain": [
       {
         "domain": "openai.com",
-        "count": 74
+        "count": 75
       },
       {
         "domain": "simonwillison.net",
-        "count": 52
+        "count": 53
       },
       {
         "domain": "stratechery.com",
-        "count": 41
+        "count": 42
       },
       {
         "domain": "huggingface.co",
-        "count": 33
+        "count": 34
       },
       {
         "domain": "blog.google",
-        "count": 31
-      },
-      {
-        "domain": "anthropic.com",
-        "count": 27
+        "count": 32
       },
       {
         "domain": "theverge.com",
+        "count": 28
+      },
+      {
+        "domain": "anthropic.com",
         "count": 27
       },
       {
@@ -341,31 +341,31 @@
         "id": "technical",
         "label": "Technical",
         "hex": "#D0D040",
-        "count": 112
+        "count": 115
       },
       {
         "id": "agentic",
         "label": "Agentic Systems",
         "hex": "#FF9040",
-        "count": 58
+        "count": 62
       },
       {
         "id": "models",
         "label": "Models",
         "hex": "#FFB060",
-        "count": 57
+        "count": 58
       },
       {
         "id": "safety",
         "label": "Safety",
         "hex": "#FF6090",
-        "count": 56
+        "count": 57
       },
       {
         "id": "tools",
         "label": "Tools & Platforms",
         "hex": "#70C8F8",
-        "count": 49
+        "count": 53
       },
       {
         "id": "critical",
@@ -407,7 +407,7 @@
         "id": "security",
         "label": "AI Security",
         "hex": "#E05050",
-        "count": 15
+        "count": 17
       },
       {
         "id": "autonomy",
@@ -441,7 +441,7 @@
     "note": "All graph promotions and substantive edits are currently human-gated. Lexi proposes; Nicole approves."
   },
   "proposalsByStatus": {
-    "pending": 13,
+    "pending": 14,
     "approved": 0,
     "applied": 54,
     "rejected": 1

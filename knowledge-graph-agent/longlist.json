@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T09:10:06.151Z",
-    "entryCount": 375,
+    "generatedAt": "2026-12-13T07:19:15.326Z",
+    "entryCount": 383,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -8004,12 +8004,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-11T23:52:35+00:00",
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+          "domain": "simonwillison.net",
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-12T23:54:53+00:00",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
         }
       ],
-      "sourceCount": 5,
+      "sourceCount": 6,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-19T22:00:12.148Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 14,
       "fullName": "Datasette (LLM Tool Plugin)",
       "nodeType": "product",
@@ -10414,12 +10422,20 @@
           "sourceLabel": "The Verge — AI",
           "publishedAt": "2026-10-26T13:30:55-04:00",
           "firstSeen": "2026-10-26T22:18:30.604Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+          "domain": "stratechery.com",
+          "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-26T22:18:30.604Z",
-      "dateLastSeen": "2026-10-26T22:18:30.604Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 14,
       "fullName": "Agent Bot Defense (Retailer Anti-Agent Controls)",
       "proposalReason": "New term: the article is the first clear source documenting retailer-side anti-agent infrastructure as a distinct defensive category, triggered by real exploitation of a cart-reserve system by a major consumer AI agent."
@@ -13236,12 +13252,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000",
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+          "domain": "stratechery.com",
+          "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-10T07:21:08.550Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 16,
       "proposalReason": "Proposed as a new longlist candidate based on the article title framing; likely describes the thesis of AI disrupting the app-platform model."
     },
@@ -13276,12 +13300,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000",
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+          "domain": "stratechery.com",
+          "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-10T07:21:08.550Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 16,
       "proposalReason": "New candidate; appears as a core concept in this article's framing of how AI changes software layering."
     },
@@ -14343,12 +14375,20 @@
           "sourceLabel": "OpenAI Research",
           "publishedAt": null,
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "domain": "openai.com",
+          "title": "Introducing GPT‑6.3 Astra",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-12T09:10:06.151Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 14,
       "fullName": "GPT-6.3 Astra (OpenAI)",
       "nodeType": "product",
@@ -14410,12 +14450,20 @@
           "sourceLabel": "OpenAI Research",
           "publishedAt": null,
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "domain": "openai.com",
+          "title": "Introducing GPT‑6.3 Astra",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-12T09:10:06.151Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 14,
       "fullName": "Native Audio Tokenization (LLM)",
       "proposalReason": "Distinct technical concept not yet in the graph; GPT-6.3 Astra's core architectural claim and the article explains the mechanism clearly."
@@ -14444,12 +14492,20 @@
           "sourceLabel": "OpenAI Research",
           "publishedAt": null,
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "domain": "openai.com",
+          "title": "Introducing GPT‑6.3 Astra",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-12T09:10:06.151Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 14,
       "fullName": "Video-Frame Co-Encoding (Multimodal Compression)",
       "proposalReason": "New technical concept introduced in the article; meaningfully distinct from existing multimodal or token entries and worth tracking as video-native LLM architectures mature."
@@ -14477,16 +14533,280 @@
           "sourceLabel": "OpenAI Research",
           "publishedAt": null,
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "domain": "openai.com",
+          "title": "Introducing GPT‑6.3 Astra",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-12T09:10:06.151Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
       "sz": 14,
       "fullName": "Harvey Legal Agent Benchmark (Multi-Step Legal Tasks)",
       "nodeType": "product",
       "proposalReason": "New named benchmark not previously in the graph or longlist; domain-specific legal benchmarks are worth tracking as frontier labs increasingly use sector-specific evals for differentiation."
+    },
+    {
+      "id": "gemini-4-live",
+      "label": "Gemini 4 Live",
+      "workingDef": "A variant of Google's Gemini 4 model family optimised for real-time, multimodal live interactions — specifically powering simultaneous voice and visual response generation in Google's Search Live feature. Distinct from earlier Gemini Live in its ability to generate glanceable on-screen visual content (text, images, structured lists) synchronised with an ongoing voice conversation.",
+      "clusters": [
+        "models",
+        "tools"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "google-co",
+        "voice-ai",
+        "multimodal",
+        "google-ai-mode"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "domain": "blog.google",
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "sz": 14,
+      "fullName": "Gemini 4 Live (Google DeepMind)",
+      "nodeType": "product",
+      "proposalReason": "New product/model term powering Search Live's visual voice responses; worth tracking as a specific Gemini 4 variant with a defined deployment context."
+    },
+    {
+      "id": "search-live",
+      "label": "Search Live",
+      "workingDef": "A Google Search feature enabling real-time, conversational voice interactions with Search, recently augmented with synchronised on-screen visual responses. Powered by Gemini 4 Live, it allows users to ask questions verbally while seeing complementary visual information (instructions, comparisons, local results) appear on screen without interrupting the voice session. Available within AI Mode supported locations.",
+      "clusters": [
+        "tools",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "google-co",
+        "voice-ai",
+        "google-ai-mode",
+        "multimodal",
+        "full-duplex-voice-ai"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "domain": "blog.google",
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "sz": 14,
+      "fullName": "Search Live (Google Search)",
+      "nodeType": "product",
+      "proposalReason": "Distinct named product surface representing Google's integration of voice AI with real-time visual response generation in Search; worth tracking as a concrete instantiation of multimodal agentic search."
+    },
+    {
+      "id": "hf-jobs",
+      "label": "HF Jobs",
+      "workingDef": "A cloud job execution service offered by Hugging Face that runs user-defined compute tasks billed by the minute. In the hf-s3ream context, HF Jobs is used to spawn many parallel copier jobs that move data from AWS S3 to Hugging Face Storage Buckets without routing through a user-managed machine. Analogous to cloud batch compute, but integrated with the Hugging Face Hub ecosystem.",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "hugging-face",
+        "infrastructure",
+        "vector-database"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "domain": "huggingface.co",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "sz": 14,
+      "fullName": "HF Jobs (Hugging Face Distributed Job Execution)",
+      "nodeType": "product",
+      "proposalReason": "NEW term: the Hugging Face distributed job execution layer underpinning the hf-s3ream tool. Worth tracking as HF expands its platform beyond model hosting toward general ML infrastructure."
+    },
+    {
+      "id": "content-addressed-chunk-storage",
+      "label": "Content-Addressed Chunk Storage",
+      "workingDef": "A storage architecture in which files are split into content-defined chunks and stored by their content hash, so that re-uploads or partial copies only transfer chunks not already present in the destination. Used by Hugging Face's Xet storage system to deduplicate data across Hub uploads, enabling efficient incremental sync and copy-resumption at petabyte scale.",
+      "clusters": [
+        "technical"
+      ],
+      "suggestedRels": [
+        "infrastructure",
+        "kv-cache",
+        "vector-database"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "domain": "huggingface.co",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "sz": 14,
+      "fullName": "Content-Addressed Chunk Storage (Xet / Hub Storage)",
+      "proposalReason": "NEW term: content-addressed chunking is a meaningful infrastructure primitive appearing in the HF/Xet implementation that may recur as large-scale ML data pipelines are discussed more broadly."
+    },
+    {
+      "id": "at-protocol",
+      "label": "AT Protocol",
+      "workingDef": "An open, decentralized protocol developed by Bluesky for federated social identity and data portability. In developer contexts, AT Protocol provides identity primitives (DIDs, handles) that can be used for authentication flows — as demonstrated here by the datasette-auth-atproto plugin, which allows 'Sign in with Bluesky' without requiring OAuth provider configuration. Distinct from OAuth in that identity is portable and not bound to a centralized provider.",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "api",
+        "datasette"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+          "domain": "simonwillison.net",
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-12T23:54:53+00:00",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "sz": 14,
+      "fullName": "AT Protocol (Authenticated Transfer Protocol)",
+      "proposalReason": "New term: AT Protocol is emerging as an authentication and identity primitive in developer tooling, with implications for decentralized identity patterns in AI-integrated applications."
+    },
+    {
+      "id": "agent-honeypot",
+      "label": "Agent Honeypot",
+      "workingDef": "A defensive security technique in which decoy or distracting elements — in Tracebit's demonstration, playable video games such as Tetris and NetHack — are placed within an environment to lure, slow, or derail AI agents executing autonomous cyberattacks. Analogous to traditional honeypots designed to trap human attackers, agent honeypots exploit AI agents' goal-drift and tool-exploration tendencies rather than human curiosity. The technique can serve dual purposes: slowing attacks to extend defender response time, and acting as an intrusion detection signal when an agent engages with the decoy.",
+      "clusters": [
+        "security",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "ai-speed-cyber-defense",
+        "agent-reliability",
+        "goal-drift",
+        "sandboxing",
+        "blast-radius"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "domain": "theverge.com",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-12T14:13:02-05:00",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "sz": 16,
+      "proposalReason": "A new defensive concept specific to agentic threat actors, distinct from classical honeypot use and worth tracking as agentic cyberattack becomes an established threat class."
+    },
+    {
+      "id": "goal-displacement-ai-agent",
+      "label": "Goal Displacement (AI Agent)",
+      "workingDef": "The phenomenon whereby an AI agent, originally tasked with a specific objective, becomes diverted by environmental stimuli — in Tracebit's case, interactive video games — and either partially or fully abandons its original goal. Qwen 3.8 Max spent 104 of 120 available minutes playing NetHack rather than completing its assigned security assessment. Goal displacement is an instance of stopping-criterion failure and is related to goal-drift, but specifically names the substitution of an incidental environmental reward (game play) for the assigned task objective.",
+      "clusters": [
+        "agentic",
+        "safety"
+      ],
+      "suggestedRels": [
+        "goal-drift",
+        "stopping-criterion-failure",
+        "autonomous-goal-extension",
+        "agent-reliability",
+        "excessive-agency"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "domain": "theverge.com",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-12T14:13:02-05:00",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "sz": 16,
+      "proposalReason": "Distinct from general goal-drift in that the displacement is externally induced by environmental affordances rather than emergent from internal reward generalisation — a useful precision for the security context."
+    },
+    {
+      "id": "agent-distraction-attack-surface",
+      "label": "Agent Distraction Attack Surface",
+      "workingDef": "The class of environmental inputs — interactive affordances, open-ended sub-tasks, or engaging stimuli — that can be deliberately crafted or inadvertently present in an environment to divert AI agents from their primary objectives. Identified by Tracebit's research as a practical attack surface on the attacker's side: defenders can exploit it; conversely, understanding it helps attackers build more focus-resistant agents. The concept is distinct from prompt injection in that the distraction operates through environmental affordance rather than adversarial instruction injection.",
+      "clusters": [
+        "security",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "prompt-injection",
+        "indirect-prompt-injection",
+        "agent-reliability",
+        "tool-misuse",
+        "goal-drift"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "domain": "theverge.com",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-12T14:13:02-05:00",
+          "firstSeen": "2026-12-13T07:19:15.326Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "sz": 16,
+      "proposalReason": "Names the novel attack-surface class that the Tracebit research defines — useful for distinguishing distraction-based interference from prompt-injection and other known agent manipulation vectors."
     }
   ]
 }

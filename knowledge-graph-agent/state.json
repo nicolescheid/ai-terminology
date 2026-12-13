@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-12T09:10:06.151Z",
-  "reviewCursor": 364,
+  "lastRunAt": "2026-12-13T07:19:15.326Z",
+  "reviewCursor": 374,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -1933,6 +1933,42 @@
       "title": "Introducing GPT‑6.3 Astra",
       "publishedAt": null,
       "seenAt": "2026-12-12T09:10:06.151Z"
+    },
+    "e3583bb0345f9a3d": {
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "seenAt": "2026-12-13T07:19:15.326Z"
+    },
+    "a0beaac744c1327e": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "seenAt": "2026-12-13T07:19:15.326Z"
+    },
+    "03a7503a9c67b402": {
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "publishedAt": "Fri, 11 Dec 2026 11:00:00 +0000",
+      "seenAt": "2026-12-13T07:19:15.326Z"
+    },
+    "347d71f1c41d10e8": {
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-13T07:19:15.326Z"
+    },
+    "ebe3f0e51b869142": {
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "publishedAt": "2026-12-12T23:54:53+00:00",
+      "seenAt": "2026-12-13T07:19:15.326Z"
+    },
+    "1221b6ac423178de": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "publishedAt": "2026-12-12T14:13:02-05:00",
+      "seenAt": "2026-12-13T07:19:15.326Z"
     }
   },
   "nodeReviews": {
@@ -2742,29 +2778,29 @@
       "reason": "No source material addresses retry/recovery mechanisms. Definition is accurate and stands."
     },
     "rlhf": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
-      "status": "keep",
-      "reason": "No source material addresses RLHF. Definition stands as written."
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses RLHF. Definition is accurate and stable; no update warranted."
     },
     "saas": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
-      "status": "keep",
-      "reason": "No source material addresses SaaS or the agentic disruption thesis. Definition stands as written."
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material directly addresses SaaS or its disruption by agents in a way that changes the definition."
     },
     "saaspocalypse": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
-      "status": "keep",
-      "reason": "No source material addresses the SaaSpocalypse thesis. Definition stands as written."
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material covers SaaSpocalypse. Definition stands."
     },
     "sandbox-escape": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
-      "status": "keep",
-      "reason": "No source material addresses the sandbox-escape event described. Definition stands as written."
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material references the Anthropic Mythos sandbox escape incident or sandbox escape more broadly. Definition stands."
     },
     "sandboxing": {
-      "lastReviewedAt": "2026-05-14T19:44:37.204Z",
-      "status": "keep",
-      "reason": "The OpenAI Codex Windows sandbox article is consistent with the existing definition — it describes a constrained execution environment limiting file writes and network access — but adds no information that contradicts or materially updates the definition. No refresh warranted."
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses sandboxing in the AI agent context. Definition stands."
     },
     "scaling-laws": {
       "lastReviewedAt": "2026-05-15T19:28:01.171Z",
@@ -3595,6 +3631,31 @@
       "lastReviewedAt": "2026-12-12T09:10:06.151Z",
       "status": "keep",
       "reason": "The Hugging Face swarm training post mentions simulated environments for agent training but does not provide new information that materially updates the existing definition."
+    },
+    "rlvr": {
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material covers RLVR. Definition remains accurate based on existing knowledge."
+    },
+    "rubrics-as-rewards": {
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material discusses rubrics-as-rewards. Definition stands."
+    },
+    "run-rate-revenue": {
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material references run-rate revenue or Anthropic fundraising disclosures. Definition stands."
+    },
+    "safety-case": {
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material addresses safety cases. Definition stands."
+    },
+    "sandbagging": {
+      "lastReviewedAt": "2026-12-13T07:19:15.326Z",
+      "status": "insufficient_evidence",
+      "reason": "No source material covers sandbagging. Definition stands."
     }
   }
 }
