@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T08:59:26.253Z",
+    "generatedAt": "2026-12-13T10:05:31.461Z",
     "pendingCount": 17,
     "approvedCount": 0,
     "appliedCount": 55,
@@ -4294,7 +4294,10 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, fad, other",
       "digestId": "D-20261213-2152",
-      "digestN": 1
+      "digestN": 1,
+      "heldAt": "2026-12-13T10:05:31.461Z",
+      "heldBy": "nicole",
+      "decidedVia": "email-link"
     },
     {
       "id": "ba785e42cf8f7969",
@@ -4522,6 +4525,7 @@
   "usedLinks": {
     "qsExDxcpPhbQWIVx": "2026-12-10T08:48:21.175Z",
     "8kn3pOHNluSujvRJ": "2026-12-10T08:49:07.007Z",
-    "t-NUThyupTE8VT_Z": "2026-12-13T08:56:36.407Z"
+    "t-NUThyupTE8VT_Z": "2026-12-13T08:56:36.407Z",
+    "Mwg_jwhxyEP2c3k5": "2026-12-13T10:05:31.461Z"
   }
 }
