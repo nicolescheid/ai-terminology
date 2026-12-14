@@ -1,23 +1,59 @@
 {
-  "generatedAt": "2026-12-13T08:59:26.380Z",
+  "generatedAt": "2026-12-14T07:22:33.661Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
     "articlesRead": 334,
-    "daysRunning": 231,
+    "daysRunning": 232,
     "longlistSize": 300,
     "graphSize": 452
   },
   "thisWeek": {
-    "articlesFetched": 54,
-    "longlistAdded": 91,
-    "sourcesAdded": 15,
+    "articlesFetched": 48,
+    "longlistAdded": 73,
+    "sourcesAdded": 18,
     "promotionsToGraph": 5,
     "proposalsQueued": 15,
     "auditFlags": 6,
-    "notesAdded": 16
+    "notesAdded": 13
   },
   "almostThere": [
+    {
+      "id": "moonshot-org",
+      "label": "Moonshot",
+      "fullName": null,
+      "clusters": [
+        "safety",
+        "landscape"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 4,
+      "domains": [
+        "openai.com",
+        "theverge.com"
+      ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
+    {
+      "id": "shared-message-board",
+      "label": "Shared Message Board",
+      "fullName": "Shared Message Board (Multi-Agent Coordination Primitive)",
+      "clusters": [
+        "agentic",
+        "technical"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 3,
+      "domains": [
+        "openai.com",
+        "huggingface.co"
+      ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
     {
       "id": "gpt63-astra",
       "label": "GPT-6.3 Astra",
@@ -28,13 +64,13 @@
       ],
       "sourceCount": 4,
       "independentSources": 2,
-      "daysOnLonglist": 0,
+      "daysOnLonglist": 1,
       "domains": [
         "simonwillison.net",
         "openai.com"
       ],
       "gapCount": 1,
-      "gap": "3 more days on longlist"
+      "gap": "2 more days on longlist"
     },
     {
       "id": "real-time-audio-pipeline",
@@ -45,7 +81,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 222,
+      "daysOnLonglist": 223,
       "domains": [
         "openai.com",
         "simonwillison.net"
@@ -63,7 +99,7 @@
       ],
       "sourceCount": 12,
       "independentSources": 1,
-      "daysOnLonglist": 193,
+      "daysOnLonglist": 194,
       "domains": [
         "stratechery.com"
       ],
@@ -80,7 +116,7 @@
       ],
       "sourceCount": 7,
       "independentSources": 1,
-      "daysOnLonglist": 54,
+      "daysOnLonglist": 55,
       "domains": [
         "simonwillison.net"
       ],
@@ -97,7 +133,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 53,
+      "daysOnLonglist": 54,
       "domains": [
         "simonwillison.net"
       ],
@@ -114,7 +150,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 50,
+      "daysOnLonglist": 51,
       "domains": [
         "simonwillison.net"
       ],
@@ -131,7 +167,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 197,
+      "daysOnLonglist": 198,
       "domains": [
         "normaltech.ai"
       ],
@@ -151,39 +187,6 @@
       "daysOnLonglist": 58,
       "domains": [
         "stratechery.com"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "torchneuron",
-      "label": "TorchNeuron",
-      "fullName": "TorchNeuron (AWS/PyTorch Neuron Backend)",
-      "clusters": [
-        "technical",
-        "tools"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 54,
-      "domains": [
-        "huggingface.co"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "static-shape-compilation",
-      "label": "Static Shape Compilation",
-      "fullName": "Static Shape Compilation (AI Accelerator Constraint)",
-      "clusters": [
-        "technical"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 54,
-      "domains": [
-        "huggingface.co"
       ],
       "gapCount": 1,
       "gap": "needs 1 more independent source"
@@ -436,19 +439,19 @@
     "note": "All graph promotions and substantive edits are currently human-gated. Lexi proposes; Nicole approves."
   },
   "proposalsByStatus": {
-    "pending": 17,
+    "pending": 15,
     "approved": 0,
     "applied": 55,
-    "rejected": 1
+    "rejected": 3
   },
   "decisionsByCluster": {
     "technical": {
       "approved": 18,
-      "rejected": 1
+      "rejected": 2
     },
     "agentic": {
       "approved": 17,
-      "rejected": 0
+      "rejected": 1
     },
     "autonomy": {
       "approved": 1,
@@ -468,7 +471,7 @@
     },
     "safety": {
       "approved": 7,
-      "rejected": 0
+      "rejected": 1
     },
     "companies": {
       "approved": 9,
@@ -492,7 +495,7 @@
     },
     "landscape": {
       "approved": 7,
-      "rejected": 0
+      "rejected": 1
     },
     "human": {
       "approved": 2,

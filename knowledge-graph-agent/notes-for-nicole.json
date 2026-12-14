@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T08:56:55.884Z",
-    "unreadCount": 9,
-    "totalCount": 424,
+    "generatedAt": "2026-12-14T07:22:32.452Z",
+    "unreadCount": 10,
+    "totalCount": 425,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -10940,6 +10940,34 @@
       },
       "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
       "readAt": "2026-12-12T12:20:34.714Z"
+    },
+    {
+      "id": "03518e276f9fd92c",
+      "type": "run_paused",
+      "writtenAt": "2026-12-14T07:22:32.452Z",
+      "runId": "ba90cad2-f97e-4ba9-8744-278f8f856917",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Lexi run paused: unread_notes_over_7d",
+      "details": "4 Note(s) for Nicole have been unread for more than 7 days (oldest: 7d). Read or action them to resume publication.",
+      "evidence": {
+        "pauseReasons": [
+          {
+            "type": "unread_notes_over_7d",
+            "unreadCount": 4,
+            "oldestUnreadAgeDays": 7,
+            "oldestWrittenAt": "2026-12-06T23:55:47.899Z",
+            "entryIds": [
+              "ef83acaa6d2976d7",
+              "70605033f7396b83",
+              "690e9cc11393ac07",
+              "cabfdfc919ac6dec"
+            ],
+            "details": "4 Note(s) for Nicole have been unread for more than 7 days (oldest: 7d). Read or action them to resume publication."
+          }
+        ]
+      },
+      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally."
     }
   ],
   "usedLinks": {
