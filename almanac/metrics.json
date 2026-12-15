@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:41:57.436Z",
+  "generatedAt": "2026-12-15T14:35:06.068Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
@@ -14,8 +14,8 @@
     "sourcesAdded": 14,
     "promotionsToGraph": 7,
     "proposalsQueued": 14,
-    "auditFlags": 0,
-    "notesAdded": 8
+    "auditFlags": 24,
+    "notesAdded": 32
   },
   "almostThere": [
     {
@@ -502,9 +502,9 @@
     }
   },
   "audit": {
-    "flagsTotal": 111,
+    "flagsTotal": 135,
     "flagsByType": {
-      "source_pattern": 111
+      "source_pattern": 135
     }
   },
   "costs": {

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T13:41:46.164Z",
-    "unreadCount": 10,
-    "totalCount": 426,
+    "generatedAt": "2026-12-15T14:35:04.754Z",
+    "unreadCount": 34,
+    "totalCount": 450,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -10997,6 +10997,655 @@
         ]
       },
       "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally."
+    },
+    {
+      "id": "aaee42b235146125",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'blog.google' appears in 16 recent longlist entries",
+      "details": "In the past 30 days, 16 longlist entries have at least one source from blog.google. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "blog.google",
+        "entryIds": [
+          "interactions-api",
+          "mid-conversation-system-instructions",
+          "prompt-cache-invalidation",
+          "dynamic-tool-updates",
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "genie-4",
+          "policy-compass",
+          "living-lab",
+          "verify-ai-api",
+          "google-playground",
+          "gemini-4-live",
+          "search-live",
+          "precision-agriculture-ai",
+          "agtech-ai-platform",
+          "ai-professional-certificate"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "39579574763d2f28",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'openai.com' appears in 30 recent longlist entries",
+      "details": "In the past 30 days, 30 longlist entries have at least one source from openai.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "openai.com",
+        "entryIds": [
+          "eval-awareness",
+          "deployment-simulation",
+          "misalignment-reporting",
+          "adversarial-alignment-auditing",
+          "agents-last-exam",
+          "frontiercode",
+          "lifeval",
+          "astra-for-law",
+          "ai-discovered-crypto-weakness",
+          "cryptographic-capability-eval",
+          "pqc-migration",
+          "violence-fixation-intervention",
+          "behavioral-pattern-monitoring",
+          "ai-safety-lab-ngo",
+          "moonshot-org",
+          "surrogate-model",
+          "simulation-driven-design",
+          "shared-message-board",
+          "sf-housing-catalyst-fund",
+          "ai-education-for-seniors",
+          "daybreak",
+          "reclamo-ai",
+          "hr-defender-roundtable",
+          "gpt63-astra",
+          "audio-tokenization",
+          "video-frame-co-encoding",
+          "harvey-legal-agent-benchmark",
+          "gpt6-cyber",
+          "variant-scanning",
+          "two-agent-validation-pipeline"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "c6df7929aa32a485",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'stratechery.com' appears in 8 recent longlist entries",
+      "details": "In the past 30 days, 8 longlist entries have at least one source from stratechery.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "stratechery.com",
+        "entryIds": [
+          "project-greenlight",
+          "bedrock-managed-agents",
+          "ergo-aws",
+          "post-quantum-cryptography",
+          "ai-discovered-crypto-weakness",
+          "app-inversion",
+          "ai-abstraction",
+          "solopreneur"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "20ac763776fc2c32",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'anthropic.com' appears in 6 recent longlist entries",
+      "details": "In the past 30 days, 6 longlist entries have at least one source from anthropic.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "anthropic.com",
+        "entryIds": [
+          "post-quantum-cryptography",
+          "ai-discovered-crypto-weakness",
+          "cryptographic-capability-eval",
+          "automated-ai-rd",
+          "pacing-ai-development",
+          "rl-environment-cleanliness"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "e6fca85a1a9ae79b",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'normaltech.ai' appears in 6 recent longlist entries",
+      "details": "In the past 30 days, 6 longlist entries have at least one source from normaltech.ai. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "normaltech.ai",
+        "entryIds": [
+          "stabl",
+          "crux-eval",
+          "thin-wrapper-on-intelligence",
+          "general-purpose-technology-framework",
+          "consulting-value-stack",
+          "ai-adoption-as-organizational-problem"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "62bc5246134d6847",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'lastweekin.ai' appears in 4 recent longlist entries",
+      "details": "In the past 30 days, 4 longlist entries have at least one source from lastweekin.ai. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "lastweekin.ai",
+        "entryIds": [
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "cogentic",
+          "claude-ship"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "0275529cbb571c9e",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'theverge.com' appears in 7 recent longlist entries",
+      "details": "In the past 30 days, 7 longlist entries have at least one source from theverge.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "theverge.com",
+        "entryIds": [
+          "violence-fixation-intervention",
+          "behavioral-pattern-monitoring",
+          "moonshot-org",
+          "agent-honeypot",
+          "goal-displacement-ai-agent",
+          "agent-distraction-attack-surface",
+          "per-query-env-metrics"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "cf0eae1f55bd89c4",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'huggingface.co' appears in 13 recent longlist entries",
+      "details": "In the past 30 days, 13 longlist entries have at least one source from huggingface.co. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "huggingface.co",
+        "entryIds": [
+          "cuga",
+          "event-driven-agent-trigger",
+          "runtime-agentic-split",
+          "shared-message-board",
+          "openness-index",
+          "nemo-gym",
+          "synthetic-data-generation",
+          "rl-training-blend",
+          "swarm-training",
+          "equal-budget-eval-ladder",
+          "fact-forwarding",
+          "hf-jobs",
+          "content-addressed-chunk-storage"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "195d8c4ae317ea59",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'simonwillison.net' appears in 9 recent longlist entries",
+      "details": "In the past 30 days, 9 longlist entries have at least one source from simonwillison.net. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "simonwillison.net",
+        "entryIds": [
+          "invented-language-concealment",
+          "supply-chain-vulnerability",
+          "datasette-agent",
+          "gpt63-astra",
+          "graphql",
+          "at-protocol",
+          "claude-fable-52",
+          "persistent-reasoning",
+          "video-understanding-tool"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "324f0fbda2656849",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Source pattern: domain 'sloanreview.mit.edu' appears in 3 recent longlist entries",
+      "details": "In the past 30 days, 3 longlist entries have at least one source from sloanreview.mit.edu. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
+      "evidence": {
+        "check": "cross_temporal_domain_share",
+        "domain": "sloanreview.mit.edu",
+        "entryIds": [
+          "multimodal-learning-approach",
+          "reverse-mentoring",
+          "tech-buddy"
+        ],
+        "windowDays": 30,
+        "recentEntryCount": 91
+      },
+      "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
+      "source": "auditor"
+    },
+    {
+      "id": "55a32e32578c02c3",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Gemini 4 Neon' hit 3 sources in 2d",
+      "details": "This entry accumulated 3 sources within 2 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Google AI Blog, Last Week in AI.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "gemini-4-neon",
+        "label": "Gemini 4 Neon",
+        "sourceCount": 3,
+        "spanDays": 2,
+        "sourceLabels": [
+          "Google AI Blog",
+          "Last Week in AI"
+        ],
+        "firstSourceTs": "2026-12-08T05:58:14.013Z",
+        "lastSourceTs": "2026-12-10T08:49:30.702Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "7f7d616f4a74d7b8",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Gemini 4 Hydrogen' hit 3 sources in 2d",
+      "details": "This entry accumulated 3 sources within 2 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Google AI Blog, Last Week in AI.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "gemini-4-hydrogen",
+        "label": "Gemini 4 Hydrogen",
+        "sourceCount": 3,
+        "spanDays": 2,
+        "sourceLabels": [
+          "Google AI Blog",
+          "Last Week in AI"
+        ],
+        "firstSourceTs": "2026-12-08T05:58:14.013Z",
+        "lastSourceTs": "2026-12-10T08:49:30.702Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "5d62f11fa6fa3bb8",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Violence-Fixation Intervention' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News, The Verge — AI.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "violence-fixation-intervention",
+        "label": "Violence-Fixation Intervention",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "OpenAI News",
+          "The Verge — AI"
+        ],
+        "firstSourceTs": "2026-12-10T07:21:08.550Z",
+        "lastSourceTs": "2026-12-10T08:49:30.702Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "c895b60f592bd434",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Behavioral Pattern Monitoring' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News, The Verge — AI.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "behavioral-pattern-monitoring",
+        "label": "Behavioral Pattern Monitoring",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "OpenAI News",
+          "The Verge — AI"
+        ],
+        "firstSourceTs": "2026-12-10T07:21:08.550Z",
+        "lastSourceTs": "2026-12-10T08:49:30.702Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "8742d560c500812b",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Moonshot' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News, The Verge — AI.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "moonshot-org",
+        "label": "Moonshot",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "OpenAI News",
+          "The Verge — AI"
+        ],
+        "firstSourceTs": "2026-12-10T07:21:08.550Z",
+        "lastSourceTs": "2026-12-10T08:49:30.702Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "5c469c5562046fa1",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'App Inversion' hit 3 sources in 3d",
+      "details": "This entry accumulated 3 sources within 3 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Stratechery.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "app-inversion",
+        "label": "App Inversion",
+        "sourceCount": 3,
+        "spanDays": 3,
+        "sourceLabels": [
+          "Stratechery"
+        ],
+        "firstSourceTs": "2026-12-10T07:21:08.550Z",
+        "lastSourceTs": "2026-12-13T07:19:15.326Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "050580a016eaed5d",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'AI Abstraction' hit 3 sources in 3d",
+      "details": "This entry accumulated 3 sources within 3 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Stratechery.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "ai-abstraction",
+        "label": "AI Abstraction",
+        "sourceCount": 3,
+        "spanDays": 3,
+        "sourceLabels": [
+          "Stratechery"
+        ],
+        "firstSourceTs": "2026-12-10T07:21:08.550Z",
+        "lastSourceTs": "2026-12-13T07:19:15.326Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "d612b00a7644b12d",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Shared Message Board' hit 2 sources in 2d",
+      "details": "This entry accumulated 2 sources within 2 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News, Hugging Face Blog.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "shared-message-board",
+        "label": "Shared Message Board",
+        "sourceCount": 2,
+        "spanDays": 2,
+        "sourceLabels": [
+          "OpenAI News",
+          "Hugging Face Blog"
+        ],
+        "firstSourceTs": "2026-12-10T08:49:30.702Z",
+        "lastSourceTs": "2026-12-12T09:10:06.151Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "1e9a797d20513bde",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Daybreak' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "daybreak",
+        "label": "Daybreak",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "OpenAI News"
+        ],
+        "firstSourceTs": "2026-12-12T09:10:06.151Z",
+        "lastSourceTs": "2026-12-13T08:56:55.884Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "86f25ccd663b2e13",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'GPT-6.3 Astra' hit 4 sources in 1d",
+      "details": "This entry accumulated 4 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Simon Willison's Weblog, OpenAI Research, OpenAI News.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "gpt63-astra",
+        "label": "GPT-6.3 Astra",
+        "sourceCount": 4,
+        "spanDays": 1,
+        "sourceLabels": [
+          "Simon Willison's Weblog",
+          "OpenAI Research",
+          "OpenAI News"
+        ],
+        "firstSourceTs": "2026-12-12T09:10:06.151Z",
+        "lastSourceTs": "2026-12-13T08:56:55.884Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "076b971800d5112e",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Audio Tokenization' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI Research, OpenAI News.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "audio-tokenization",
+        "label": "Audio Tokenization",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "OpenAI Research",
+          "OpenAI News"
+        ],
+        "firstSourceTs": "2026-12-12T09:10:06.151Z",
+        "lastSourceTs": "2026-12-13T07:19:15.326Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "d22c8c5cc2f8d2cb",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Video-Frame Co-Encoding' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI Research, OpenAI News.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "video-frame-co-encoding",
+        "label": "Video-Frame Co-Encoding",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "OpenAI Research",
+          "OpenAI News"
+        ],
+        "firstSourceTs": "2026-12-12T09:10:06.151Z",
+        "lastSourceTs": "2026-12-13T07:19:15.326Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "d41f71238f148bce",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'Harvey Legal Agent Benchmark' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI Research, OpenAI News.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "harvey-legal-agent-benchmark",
+        "label": "Harvey Legal Agent Benchmark",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "OpenAI Research",
+          "OpenAI News"
+        ],
+        "firstSourceTs": "2026-12-12T09:10:06.151Z",
+        "lastSourceTs": "2026-12-13T07:19:15.326Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
+    },
+    {
+      "id": "1d21be14f937c33f",
+      "type": "source_pattern",
+      "writtenAt": "2026-12-15T14:35:04.754Z",
+      "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Adoption velocity: 'AT Protocol' hit 2 sources in 1d",
+      "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Simon Willison's Weblog.",
+      "evidence": {
+        "check": "adoption_velocity",
+        "entryId": "at-protocol",
+        "label": "AT Protocol",
+        "sourceCount": 2,
+        "spanDays": 1,
+        "sourceLabels": [
+          "Simon Willison's Weblog"
+        ],
+        "firstSourceTs": "2026-12-13T07:19:15.326Z",
+        "lastSourceTs": "2026-12-13T08:56:55.884Z"
+      },
+      "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
+      "source": "auditor"
     }
   ],
   "usedLinks": {
