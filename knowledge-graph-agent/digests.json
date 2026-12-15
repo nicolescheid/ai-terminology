@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T08:59:26.317Z",
-    "count": 17,
+    "generatedAt": "2026-12-15T13:41:57.359Z",
+    "count": 18,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -1473,6 +1473,61 @@
       "waitingEarlier": 13,
       "thread": [],
       "subject": "4 items to review [Lexi D-20261213-2152]"
+    },
+    {
+      "id": "D-20261215-4bc1",
+      "createdAt": "2026-12-15T13:41:57.359Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2026-12-18T13:41:57.359Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "004d038031eb980d",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "GPT-6.3 Astra",
+          "termId": "gpt63-astra",
+          "definition": "A model variant in OpenAI's GPT-6 Astra family, mentioned here in the context of Simon Willison's Datasette Advent series as the model used to find a creative workaround for a denormalized data schema. Part of a broader GPT-6 Astra line previously observed in the graph.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Simon Willison's Weblog: Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+              "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+            },
+            {
+              "label": "OpenAI Research: Introducing GPT‑6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            },
+            {
+              "label": "OpenAI News: Introducing GPT‑6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+            },
+            {
+              "label": "Simon Willison's Weblog: GPT-6.3 Astra",
+              "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+            }
+          ],
+          "nearest": {
+            "id": "gpt55",
+            "label": "GPT-5.5",
+            "relation": "later model in the same OpenAI GPT lineage"
+          },
+          "rationale": "4 sources, 2 independent (simonwillison.net + openai.com), 3d on longlist. Trusted: simonwillison.net.",
+          "review": {
+            "verdict": "flag",
+            "summary": "The sources do confirm GPT-6.3 Astra as OpenAI's new flagship model, released 11 Dec 2026. But the definition is built around an incidental mention in a Datasette Advent post and never says what the model is (flagship, successor to GPT-6.2 Astra, adds direct motion and sound perception). It also claims a GPT-6 Astra line was 'previously observed in the graph', which isn't backed by any listed node. The two openai.com URLs are the same page, so there are only two independent sources.",
+            "flags": [
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: other"
+        }
+      ],
+      "waitingEarlier": 13,
+      "thread": []
     }
   ]
 }

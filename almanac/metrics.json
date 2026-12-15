@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-14T07:22:33.661Z",
+  "generatedAt": "2026-12-15T13:41:57.436Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
     "articlesRead": 334,
-    "daysRunning": 232,
-    "longlistSize": 300,
-    "graphSize": 452
+    "daysRunning": 233,
+    "longlistSize": 298,
+    "graphSize": 454
   },
   "thisWeek": {
-    "articlesFetched": 48,
-    "longlistAdded": 73,
-    "sourcesAdded": 18,
-    "promotionsToGraph": 5,
-    "proposalsQueued": 15,
-    "auditFlags": 6,
-    "notesAdded": 13
+    "articlesFetched": 42,
+    "longlistAdded": 67,
+    "sourcesAdded": 14,
+    "promotionsToGraph": 7,
+    "proposalsQueued": 14,
+    "auditFlags": 0,
+    "notesAdded": 8
   },
   "almostThere": [
     {
@@ -28,7 +28,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 4,
+      "daysOnLonglist": 5,
       "domains": [
         "openai.com",
         "theverge.com"
@@ -46,31 +46,13 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 3,
+      "daysOnLonglist": 5,
       "domains": [
         "openai.com",
         "huggingface.co"
       ],
       "gapCount": 0,
       "gap": "meets credibility bar"
-    },
-    {
-      "id": "gpt63-astra",
-      "label": "GPT-6.3 Astra",
-      "fullName": "GPT-6.3 Astra (OpenAI)",
-      "clusters": [
-        "models",
-        "companies"
-      ],
-      "sourceCount": 4,
-      "independentSources": 2,
-      "daysOnLonglist": 1,
-      "domains": [
-        "simonwillison.net",
-        "openai.com"
-      ],
-      "gapCount": 1,
-      "gap": "2 more days on longlist"
     },
     {
       "id": "real-time-audio-pipeline",
@@ -81,7 +63,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 223,
+      "daysOnLonglist": 224,
       "domains": [
         "openai.com",
         "simonwillison.net"
@@ -99,7 +81,7 @@
       ],
       "sourceCount": 12,
       "independentSources": 1,
-      "daysOnLonglist": 194,
+      "daysOnLonglist": 195,
       "domains": [
         "stratechery.com"
       ],
@@ -116,7 +98,7 @@
       ],
       "sourceCount": 7,
       "independentSources": 1,
-      "daysOnLonglist": 55,
+      "daysOnLonglist": 56,
       "domains": [
         "simonwillison.net"
       ],
@@ -133,7 +115,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 54,
+      "daysOnLonglist": 55,
       "domains": [
         "simonwillison.net"
       ],
@@ -150,7 +132,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 51,
+      "daysOnLonglist": 52,
       "domains": [
         "simonwillison.net"
       ],
@@ -167,7 +149,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 198,
+      "daysOnLonglist": 199,
       "domains": [
         "normaltech.ai"
       ],
@@ -184,9 +166,26 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 58,
+      "daysOnLonglist": 60,
       "domains": [
         "stratechery.com"
+      ],
+      "gapCount": 1,
+      "gap": "needs 1 more independent source"
+    },
+    {
+      "id": "torchneuron",
+      "label": "TorchNeuron",
+      "fullName": "TorchNeuron (AWS/PyTorch Neuron Backend)",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "sourceCount": 3,
+      "independentSources": 1,
+      "daysOnLonglist": 56,
+      "domains": [
+        "huggingface.co"
       ],
       "gapCount": 1,
       "gap": "needs 1 more independent source"
@@ -351,7 +350,7 @@
         "id": "models",
         "label": "Models",
         "hex": "#FFB060",
-        "count": 62
+        "count": 60
       },
       {
         "id": "safety",
@@ -399,7 +398,7 @@
         "id": "companies",
         "label": "Companies",
         "hex": "#9090A8",
-        "count": 25
+        "count": 23
       },
       {
         "id": "security",
@@ -434,14 +433,14 @@
     ]
   },
   "velocity": {
-    "humanGated": 55,
+    "humanGated": 57,
     "autonomous": 0,
     "note": "All graph promotions and substantive edits are currently human-gated. Lexi proposes; Nicole approves."
   },
   "proposalsByStatus": {
-    "pending": 15,
+    "pending": 14,
     "approved": 0,
-    "applied": 55,
+    "applied": 57,
     "rejected": 3
   },
   "decisionsByCluster": {
@@ -474,11 +473,11 @@
       "rejected": 1
     },
     "companies": {
-      "approved": 9,
+      "approved": 11,
       "rejected": 0
     },
     "models": {
-      "approved": 10,
+      "approved": 12,
       "rejected": 0
     },
     "business": {

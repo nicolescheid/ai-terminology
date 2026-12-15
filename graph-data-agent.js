@@ -1,6 +1,6 @@
 window.AGENT_GRAPH_PATCH = {
   "meta": {
-    "generatedAt": "2026-12-14T07:22:32.452Z",
+    "generatedAt": "2026-12-15T13:41:57.280Z",
     "sourceCount": 0,
     "note": "Agent-managed overlay. Graph-affecting changes are routed through the permissions matrix (actions.mjs) — see proposals.json for pending items."
   },
@@ -1696,6 +1696,80 @@ window.AGENT_GRAPH_PATCH = {
         }
       ],
       "fullName": "Agent Bot Defense (Retailer Anti-Agent Controls)"
+    },
+    {
+      "id": "gemini-4-neon",
+      "label": "Gemini 4 Neon",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "sz": 14,
+      "def": "A model in Google's Gemini 4 series, positioned as balancing frontier-level intelligence with fast end-to-end task completion. Targeted at coding, deep research, and scientific workflows, with a 1 million-token context window. Available via the Gemini API, Google AI Studio, and Google Workspace.",
+      "rels": [
+        "gemini",
+        "google-co",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "context-window",
+        "google-antigravity"
+      ],
+      "refs": [
+        {
+          "n": 1,
+          "src": "Google AI Blog, Thu, 03 Dec 2026 17:00:00 +0000",
+          "q": "The latest AI news we announced in November 2026 Google AI Blog"
+        },
+        {
+          "n": 2,
+          "src": "Google AI Blog, Wed, 09 Dec 2026 22:30:00 +0000",
+          "q": "Try your Google AI Ultra plan in eligible coding agents Google AI Blog"
+        },
+        {
+          "n": 3,
+          "src": "Last Week in AI, Sat, 21 Nov 2026 08:41:43 GMT",
+          "q": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate Last Week in AI"
+        }
+      ],
+      "fullName": "Gemini 4 Neon (Google DeepMind)",
+      "nodeType": "product"
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "label": "Gemini 4 Hydrogen",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "sz": 14,
+      "def": "A speed- and efficiency-focused model in Google's Gemini 4 series, designed for everyday coding, debugging, and agentic workflows. Offers four configurable thinking levels and is intended to run alongside frontier models like Carbon. Deployed in Google Search globally as of November 2026.",
+      "rels": [
+        "gemini",
+        "google-co",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "agentic-era",
+        "effort-control"
+      ],
+      "refs": [
+        {
+          "n": 1,
+          "src": "Google AI Blog, Thu, 03 Dec 2026 17:00:00 +0000",
+          "q": "The latest AI news we announced in November 2026 Google AI Blog"
+        },
+        {
+          "n": 2,
+          "src": "Google AI Blog, Wed, 09 Dec 2026 22:30:00 +0000",
+          "q": "Try your Google AI Ultra plan in eligible coding agents Google AI Blog"
+        },
+        {
+          "n": 3,
+          "src": "Last Week in AI, Sat, 21 Nov 2026 08:41:43 GMT",
+          "q": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate Last Week in AI"
+        }
+      ],
+      "fullName": "Gemini 4 Hydrogen (Google DeepMind)",
+      "nodeType": "product"
     }
   ],
   "definitionOverrides": [

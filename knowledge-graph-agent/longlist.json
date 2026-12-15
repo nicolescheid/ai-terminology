@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T07:22:32.452Z",
+    "generatedAt": "2026-12-15T13:41:46.164Z",
     "entryCount": 396,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
@@ -12850,7 +12850,10 @@
       "sz": 14,
       "fullName": "Gemini 4 Neon (Google DeepMind)",
       "nodeType": "product",
-      "proposalReason": "New entry in the Gemini 4 model family; Google is expanding this product line rapidly and each model variant is worth tracking as the naming scheme and capability tiers solidify."
+      "proposalReason": "New entry in the Gemini 4 model family; Google is expanding this product line rapidly and each model variant is worth tracking as the naming scheme and capability tiers solidify.",
+      "status": "promoted",
+      "promotedAt": "2026-12-15T13:41:57.280Z",
+      "promotedToGraphNodeId": "gemini-4-neon"
     },
     {
       "id": "gemini-4-hydrogen",
@@ -12901,7 +12904,10 @@
       "sz": 14,
       "fullName": "Gemini 4 Hydrogen (Google DeepMind)",
       "nodeType": "product",
-      "proposalReason": "New Gemini 4 tier with notable capability characteristics (four thinking levels) and Search integration; worth tracking as evidence of inference-tier differentiation within a single model family."
+      "proposalReason": "New Gemini 4 tier with notable capability characteristics (four thinking levels) and Search integration; worth tracking as evidence of inference-tier differentiation within a single model family.",
+      "status": "promoted",
+      "promotedAt": "2026-12-15T13:41:57.280Z",
+      "promotedToGraphNodeId": "gemini-4-hydrogen"
     },
     {
       "id": "genie-4",
