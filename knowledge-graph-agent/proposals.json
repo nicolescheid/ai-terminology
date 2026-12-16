@@ -1,8 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T13:41:57.280Z",
+    "generatedAt": "2026-12-16T08:22:04.212Z",
     "pendingCount": 14,
-    "approvedCount": 0,
     "appliedCount": 57,
     "rejectedCount": 3,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
