@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:22:04.545Z",
+  "generatedAt": "2026-12-16T23:45:38.573Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
@@ -15,7 +15,7 @@
     "promotionsToGraph": 7,
     "proposalsQueued": 14,
     "auditFlags": 24,
-    "notesAdded": 33
+    "notesAdded": 34
   },
   "almostThere": [
     {
@@ -46,7 +46,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 5,
+      "daysOnLonglist": 6,
       "domains": [
         "openai.com",
         "huggingface.co"
@@ -63,7 +63,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 225,
+      "daysOnLonglist": 226,
       "domains": [
         "openai.com",
         "simonwillison.net"
@@ -81,7 +81,7 @@
       ],
       "sourceCount": 12,
       "independentSources": 1,
-      "daysOnLonglist": 196,
+      "daysOnLonglist": 197,
       "domains": [
         "stratechery.com"
       ],
@@ -98,7 +98,7 @@
       ],
       "sourceCount": 7,
       "independentSources": 1,
-      "daysOnLonglist": 57,
+      "daysOnLonglist": 58,
       "domains": [
         "simonwillison.net"
       ],
@@ -115,7 +115,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 56,
+      "daysOnLonglist": 57,
       "domains": [
         "simonwillison.net"
       ],
@@ -132,7 +132,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 53,
+      "daysOnLonglist": 54,
       "domains": [
         "simonwillison.net"
       ],
@@ -149,7 +149,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 200,
+      "daysOnLonglist": 201,
       "domains": [
         "normaltech.ai"
       ],
@@ -183,7 +183,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 57,
+      "daysOnLonglist": 58,
       "domains": [
         "huggingface.co"
       ],

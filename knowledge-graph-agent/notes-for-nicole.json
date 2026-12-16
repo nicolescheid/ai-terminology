@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T08:22:03.499Z",
+    "generatedAt": "2026-12-16T23:45:37.225Z",
     "unreadCount": 34,
-    "totalCount": 451,
+    "totalCount": 452,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -11653,6 +11653,35 @@
       "type": "run_paused",
       "writtenAt": "2026-12-16T08:22:03.499Z",
       "runId": "0b6b29de-7969-4857-8b17-8c32cfba2af9",
+      "phase": 1,
+      "status": "dismissed",
+      "subject": "Lexi run paused: unread_notes_over_7d",
+      "details": "4 Note(s) for Nicole have been unread for more than 7 days (oldest: 9d). Read or action them to resume publication.",
+      "evidence": {
+        "pauseReasons": [
+          {
+            "type": "unread_notes_over_7d",
+            "unreadCount": 4,
+            "oldestUnreadAgeDays": 9,
+            "oldestWrittenAt": "2026-12-06T23:55:47.899Z",
+            "entryIds": [
+              "ef83acaa6d2976d7",
+              "70605033f7396b83",
+              "690e9cc11393ac07",
+              "cabfdfc919ac6dec"
+            ],
+            "details": "4 Note(s) for Nicole have been unread for more than 7 days (oldest: 9d). Read or action them to resume publication."
+          }
+        ]
+      },
+      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally.",
+      "supersededByRunId": "b530de9f-ea0a-44e3-ba61-a0df889ebee8"
+    },
+    {
+      "id": "6e7cd32d3126647a",
+      "type": "run_paused",
+      "writtenAt": "2026-12-16T23:45:37.225Z",
+      "runId": "b530de9f-ea0a-44e3-ba61-a0df889ebee8",
       "phase": 1,
       "status": "unread",
       "subject": "Lexi run paused: unread_notes_over_7d",
