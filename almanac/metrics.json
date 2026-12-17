@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-16T23:45:38.573Z",
+  "generatedAt": "2026-12-17T21:47:24.503Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
     "articlesRead": 334,
-    "daysRunning": 234,
+    "daysRunning": 235,
     "longlistSize": 298,
     "graphSize": 454
   },
   "thisWeek": {
-    "articlesFetched": 36,
-    "longlistAdded": 63,
-    "sourcesAdded": 14,
-    "promotionsToGraph": 7,
-    "proposalsQueued": 14,
+    "articlesFetched": 24,
+    "longlistAdded": 46,
+    "sourcesAdded": 8,
+    "promotionsToGraph": 3,
+    "proposalsQueued": 9,
     "auditFlags": 24,
-    "notesAdded": 34
+    "notesAdded": 33
   },
   "almostThere": [
     {
@@ -28,7 +28,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 6,
+      "daysOnLonglist": 7,
       "domains": [
         "openai.com",
         "theverge.com"
@@ -46,7 +46,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 6,
+      "daysOnLonglist": 7,
       "domains": [
         "openai.com",
         "huggingface.co"
@@ -63,7 +63,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 226,
+      "daysOnLonglist": 227,
       "domains": [
         "openai.com",
         "simonwillison.net"
@@ -81,7 +81,7 @@
       ],
       "sourceCount": 12,
       "independentSources": 1,
-      "daysOnLonglist": 197,
+      "daysOnLonglist": 198,
       "domains": [
         "stratechery.com"
       ],
@@ -115,7 +115,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 57,
+      "daysOnLonglist": 58,
       "domains": [
         "simonwillison.net"
       ],
@@ -132,7 +132,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 54,
+      "daysOnLonglist": 55,
       "domains": [
         "simonwillison.net"
       ],
@@ -149,7 +149,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 201,
+      "daysOnLonglist": 202,
       "domains": [
         "normaltech.ai"
       ],
@@ -166,7 +166,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 61,
+      "daysOnLonglist": 62,
       "domains": [
         "stratechery.com"
       ],
