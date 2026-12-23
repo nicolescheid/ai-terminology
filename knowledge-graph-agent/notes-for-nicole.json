@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T22:44:49.184Z",
+    "generatedAt": "2026-12-23T22:35:04.059Z",
     "unreadCount": 34,
-    "totalCount": 458,
+    "totalCount": 459,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -11879,7 +11879,7 @@
       "writtenAt": "2026-12-22T22:44:49.184Z",
       "runId": "496c0141-c326-49a6-9b0c-a3fc93c22d5b",
       "phase": 1,
-      "status": "unread",
+      "status": "dismissed",
       "subject": "Lexi run paused: unread_notes_over_7d",
       "details": "33 Note(s) for Nicole have been unread for more than 7 days (oldest: 15d). Read or action them to resume publication.",
       "evidence": {
@@ -11925,6 +11925,64 @@
               "1d21be14f937c33f"
             ],
             "details": "33 Note(s) for Nicole have been unread for more than 7 days (oldest: 15d). Read or action them to resume publication."
+          }
+        ]
+      },
+      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally.",
+      "supersededByRunId": "76ab6074-1f8f-4585-9a20-fe30f59c373e"
+    },
+    {
+      "id": "03a9d84383f63c6b",
+      "type": "run_paused",
+      "writtenAt": "2026-12-23T22:35:04.059Z",
+      "runId": "76ab6074-1f8f-4585-9a20-fe30f59c373e",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Lexi run paused: unread_notes_over_7d",
+      "details": "33 Note(s) for Nicole have been unread for more than 7 days (oldest: 16d). Read or action them to resume publication.",
+      "evidence": {
+        "pauseReasons": [
+          {
+            "type": "unread_notes_over_7d",
+            "unreadCount": 33,
+            "oldestUnreadAgeDays": 16,
+            "oldestWrittenAt": "2026-12-06T23:55:47.899Z",
+            "entryIds": [
+              "ef83acaa6d2976d7",
+              "70605033f7396b83",
+              "690e9cc11393ac07",
+              "cabfdfc919ac6dec",
+              "3eeafc32bf9f236f",
+              "d01ce6148a7a2014",
+              "078bfe5e0a22d5c2",
+              "c9e71b0373b1845f",
+              "7f8112e8ac3d21ea",
+              "aaee42b235146125",
+              "39579574763d2f28",
+              "c6df7929aa32a485",
+              "20ac763776fc2c32",
+              "e6fca85a1a9ae79b",
+              "62bc5246134d6847",
+              "0275529cbb571c9e",
+              "cf0eae1f55bd89c4",
+              "195d8c4ae317ea59",
+              "324f0fbda2656849",
+              "55a32e32578c02c3",
+              "7f7d616f4a74d7b8",
+              "5d62f11fa6fa3bb8",
+              "c895b60f592bd434",
+              "8742d560c500812b",
+              "5c469c5562046fa1",
+              "050580a016eaed5d",
+              "d612b00a7644b12d",
+              "1e9a797d20513bde",
+              "86f25ccd663b2e13",
+              "076b971800d5112e",
+              "d22c8c5cc2f8d2cb",
+              "d41f71238f148bce",
+              "1d21be14f937c33f"
+            ],
+            "details": "33 Note(s) for Nicole have been unread for more than 7 days (oldest: 16d). Read or action them to resume publication."
           }
         ]
       },
