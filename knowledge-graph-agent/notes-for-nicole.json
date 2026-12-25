@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T22:29:46.256Z",
-    "unreadCount": 34,
+    "generatedAt": "2026-12-25T01:10:10.239Z",
+    "unreadCount": 0,
     "totalCount": 460,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
@@ -10592,7 +10592,7 @@
       "writtenAt": "2026-12-06T23:55:47.899Z",
       "runId": "a7ddf8ff-1132-4353-839b-832c64c37f0e",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Deployment Simulation'",
       "details": "The term 'Deployment Simulation' matches the contested-cluster pattern 'alignment' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10604,7 +10604,8 @@
         "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
         "sourceLabel": "OpenAI News"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "70605033f7396b83",
@@ -10612,7 +10613,7 @@
       "writtenAt": "2026-12-06T23:55:47.899Z",
       "runId": "a7ddf8ff-1132-4353-839b-832c64c37f0e",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Misalignment Reporting'",
       "details": "The term 'Misalignment Reporting' matches the contested-cluster pattern 'alignment' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10624,7 +10625,8 @@
         "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
         "sourceLabel": "OpenAI News"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "690e9cc11393ac07",
@@ -10632,7 +10634,7 @@
       "writtenAt": "2026-12-06T23:55:47.899Z",
       "runId": "a7ddf8ff-1132-4353-839b-832c64c37f0e",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Adversarial Alignment Auditing'",
       "details": "The term 'Adversarial Alignment Auditing' matches the contested-cluster pattern 'alignment' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10644,7 +10646,8 @@
         "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
         "sourceLabel": "OpenAI News"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "cabfdfc919ac6dec",
@@ -10652,7 +10655,7 @@
       "writtenAt": "2026-12-06T23:55:47.899Z",
       "runId": "a7ddf8ff-1132-4353-839b-832c64c37f0e",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Ergo'",
       "details": "The term 'Ergo' matches the contested-cluster pattern 'open-weights' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10664,7 +10667,8 @@
         "sourceUrl": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
         "sourceLabel": "Stratechery"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "69462f9287aa5d47",
@@ -10826,7 +10830,7 @@
       "writtenAt": "2026-12-10T07:21:08.550Z",
       "runId": "72e4da13-5b34-43c3-939c-0ce31f225f9b",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'AI Safety Lab (NGO)'",
       "details": "The term 'AI Safety Lab (NGO)' matches the contested-cluster pattern 'AI safety' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10838,7 +10842,8 @@
         "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
         "sourceLabel": "OpenAI News"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "d01ce6148a7a2014",
@@ -10846,7 +10851,7 @@
       "writtenAt": "2026-12-10T08:49:30.702Z",
       "runId": "0e1f5a4d-6e77-4047-b73d-8e605cb22700",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Runtime-Agentic Split'",
       "details": "The term 'Runtime-Agentic Split' matches the contested-cluster pattern 'agentic' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10858,7 +10863,8 @@
         "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
         "sourceLabel": "Hugging Face Blog"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "078bfe5e0a22d5c2",
@@ -10866,7 +10872,7 @@
       "writtenAt": "2026-12-11T08:54:04.913Z",
       "runId": "db22decc-8e60-4258-8ee3-6304c1f8f341",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'NeMo Gym'",
       "details": "The term 'NeMo Gym' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10878,7 +10884,8 @@
         "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "sourceLabel": "Hugging Face Blog"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "c9e71b0373b1845f",
@@ -10886,7 +10893,7 @@
       "writtenAt": "2026-12-11T08:54:04.913Z",
       "runId": "db22decc-8e60-4258-8ee3-6304c1f8f341",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'RL Training Blend'",
       "details": "The term 'RL Training Blend' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10898,7 +10905,8 @@
         "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "sourceLabel": "Hugging Face Blog"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "7f8112e8ac3d21ea",
@@ -10906,7 +10914,7 @@
       "writtenAt": "2026-12-11T08:54:04.913Z",
       "runId": "db22decc-8e60-4258-8ee3-6304c1f8f341",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'RL Environment Cleanliness'",
       "details": "The term 'RL Environment Cleanliness' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -10918,7 +10926,8 @@
         "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
         "sourceLabel": "Anthropic Newsroom"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "d120e4e0ce7be0e8",
@@ -11005,7 +11014,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'blog.google' appears in 16 recent longlist entries",
       "details": "In the past 30 days, 16 longlist entries have at least one source from blog.google. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11033,7 +11042,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "39579574763d2f28",
@@ -11041,7 +11051,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'openai.com' appears in 30 recent longlist entries",
       "details": "In the past 30 days, 30 longlist entries have at least one source from openai.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11083,7 +11093,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "c6df7929aa32a485",
@@ -11091,7 +11102,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'stratechery.com' appears in 8 recent longlist entries",
       "details": "In the past 30 days, 8 longlist entries have at least one source from stratechery.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11111,7 +11122,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "20ac763776fc2c32",
@@ -11119,7 +11131,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'anthropic.com' appears in 6 recent longlist entries",
       "details": "In the past 30 days, 6 longlist entries have at least one source from anthropic.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11137,7 +11149,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "e6fca85a1a9ae79b",
@@ -11145,7 +11158,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'normaltech.ai' appears in 6 recent longlist entries",
       "details": "In the past 30 days, 6 longlist entries have at least one source from normaltech.ai. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11163,7 +11176,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "62bc5246134d6847",
@@ -11171,7 +11185,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'lastweekin.ai' appears in 4 recent longlist entries",
       "details": "In the past 30 days, 4 longlist entries have at least one source from lastweekin.ai. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11187,7 +11201,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "0275529cbb571c9e",
@@ -11195,7 +11210,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'theverge.com' appears in 7 recent longlist entries",
       "details": "In the past 30 days, 7 longlist entries have at least one source from theverge.com. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11214,7 +11229,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "cf0eae1f55bd89c4",
@@ -11222,7 +11238,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'huggingface.co' appears in 13 recent longlist entries",
       "details": "In the past 30 days, 13 longlist entries have at least one source from huggingface.co. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11247,7 +11263,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "195d8c4ae317ea59",
@@ -11255,7 +11272,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'simonwillison.net' appears in 9 recent longlist entries",
       "details": "In the past 30 days, 9 longlist entries have at least one source from simonwillison.net. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11276,7 +11293,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "324f0fbda2656849",
@@ -11284,7 +11302,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Source pattern: domain 'sloanreview.mit.edu' appears in 3 recent longlist entries",
       "details": "In the past 30 days, 3 longlist entries have at least one source from sloanreview.mit.edu. This isn't necessarily wrong — official-source feeds naturally cluster — but it's a signal worth checking, especially if these entries also share authors or were promoted in close temporal proximity.",
       "evidence": {
@@ -11299,7 +11317,8 @@
         "recentEntryCount": 91
       },
       "suggestedAction": "Skim the listed entries: are they describing genuinely new vocabulary, or different framings of the same underlying concept from the same source-network? If the latter, consider conflating or holding for additional independent sources before promotion.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "55a32e32578c02c3",
@@ -11307,7 +11326,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Gemini 4 Neon' hit 3 sources in 2d",
       "details": "This entry accumulated 3 sources within 2 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Google AI Blog, Last Week in AI.",
       "evidence": {
@@ -11324,7 +11343,8 @@
         "lastSourceTs": "2026-12-10T08:49:30.702Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "7f7d616f4a74d7b8",
@@ -11332,7 +11352,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Gemini 4 Hydrogen' hit 3 sources in 2d",
       "details": "This entry accumulated 3 sources within 2 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Google AI Blog, Last Week in AI.",
       "evidence": {
@@ -11349,7 +11369,8 @@
         "lastSourceTs": "2026-12-10T08:49:30.702Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "5d62f11fa6fa3bb8",
@@ -11357,7 +11378,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Violence-Fixation Intervention' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News, The Verge — AI.",
       "evidence": {
@@ -11374,7 +11395,8 @@
         "lastSourceTs": "2026-12-10T08:49:30.702Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "c895b60f592bd434",
@@ -11382,7 +11404,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Behavioral Pattern Monitoring' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News, The Verge — AI.",
       "evidence": {
@@ -11399,7 +11421,8 @@
         "lastSourceTs": "2026-12-10T08:49:30.702Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "8742d560c500812b",
@@ -11407,7 +11430,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Moonshot' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News, The Verge — AI.",
       "evidence": {
@@ -11424,7 +11447,8 @@
         "lastSourceTs": "2026-12-10T08:49:30.702Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "5c469c5562046fa1",
@@ -11432,7 +11456,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'App Inversion' hit 3 sources in 3d",
       "details": "This entry accumulated 3 sources within 3 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Stratechery.",
       "evidence": {
@@ -11448,7 +11472,8 @@
         "lastSourceTs": "2026-12-13T07:19:15.326Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "050580a016eaed5d",
@@ -11456,7 +11481,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'AI Abstraction' hit 3 sources in 3d",
       "details": "This entry accumulated 3 sources within 3 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Stratechery.",
       "evidence": {
@@ -11472,7 +11497,8 @@
         "lastSourceTs": "2026-12-13T07:19:15.326Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "d612b00a7644b12d",
@@ -11480,7 +11506,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Shared Message Board' hit 2 sources in 2d",
       "details": "This entry accumulated 2 sources within 2 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News, Hugging Face Blog.",
       "evidence": {
@@ -11497,7 +11523,8 @@
         "lastSourceTs": "2026-12-12T09:10:06.151Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "1e9a797d20513bde",
@@ -11505,7 +11532,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Daybreak' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI News.",
       "evidence": {
@@ -11521,7 +11548,8 @@
         "lastSourceTs": "2026-12-13T08:56:55.884Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "86f25ccd663b2e13",
@@ -11529,7 +11557,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'GPT-6.3 Astra' hit 4 sources in 1d",
       "details": "This entry accumulated 4 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Simon Willison's Weblog, OpenAI Research, OpenAI News.",
       "evidence": {
@@ -11547,7 +11575,8 @@
         "lastSourceTs": "2026-12-13T08:56:55.884Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "076b971800d5112e",
@@ -11555,7 +11584,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Audio Tokenization' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI Research, OpenAI News.",
       "evidence": {
@@ -11572,7 +11601,8 @@
         "lastSourceTs": "2026-12-13T07:19:15.326Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "d22c8c5cc2f8d2cb",
@@ -11580,7 +11610,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Video-Frame Co-Encoding' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI Research, OpenAI News.",
       "evidence": {
@@ -11597,7 +11627,8 @@
         "lastSourceTs": "2026-12-13T07:19:15.326Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "d41f71238f148bce",
@@ -11605,7 +11636,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'Harvey Legal Agent Benchmark' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: OpenAI Research, OpenAI News.",
       "evidence": {
@@ -11622,7 +11653,8 @@
         "lastSourceTs": "2026-12-13T07:19:15.326Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "1d21be14f937c33f",
@@ -11630,7 +11662,7 @@
       "writtenAt": "2026-12-15T14:35:04.754Z",
       "runId": "0a461a9a-e1b1-4640-adb3-025b5c7c249d",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Adoption velocity: 'AT Protocol' hit 2 sources in 1d",
       "details": "This entry accumulated 2 sources within 1 day(s) of first sighting. Often legitimate for product launches, but rapid multi-sourcing from a tight source pool can also signal coordinated promotion. Source labels involved: Simon Willison's Weblog.",
       "evidence": {
@@ -11646,7 +11678,8 @@
         "lastSourceTs": "2026-12-13T08:56:55.884Z"
       },
       "suggestedAction": "Cross-check the sources for shared authors or cross-citation. If sources are tightly coupled (same publication network, same author byline), treat as one source for promotion-eligibility purposes.",
-      "source": "auditor"
+      "source": "auditor",
+      "readAt": "2026-12-25T01:10:10.239Z"
     },
     {
       "id": "688b519ec3a86d60",
@@ -11995,7 +12028,7 @@
       "writtenAt": "2026-12-24T22:29:46.256Z",
       "runId": "1ff045c7-b2c6-43e6-85cd-b338b7db6c56",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Lexi run paused: unread_notes_over_7d",
       "details": "33 Note(s) for Nicole have been unread for more than 7 days (oldest: 17d). Read or action them to resume publication.",
       "evidence": {
@@ -12044,13 +12077,15 @@
           }
         ]
       },
-      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally."
+      "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally.",
+      "readAt": "2026-12-25T01:10:10.239Z"
     }
   ],
   "usedLinks": {
     "TUe7Yyde6Md0PhYe": "2026-12-03T22:54:57.992Z",
     "Vc0HjBU5KJ5RW_Wr": "2026-12-06T00:37:39.344Z",
     "J9BJMCqa-uHpOttY": "2026-12-08T08:13:53.666Z",
-    "ISD6K3o-BJUpNImu": "2026-12-12T12:20:34.714Z"
+    "ISD6K3o-BJUpNImu": "2026-12-12T12:20:34.714Z",
+    "BDTL37-RtzjTb8N6": "2026-12-25T01:10:10.239Z"
   }
 }
