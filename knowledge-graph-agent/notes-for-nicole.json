@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T01:10:10.239Z",
-    "unreadCount": 0,
-    "totalCount": 460,
+    "generatedAt": "2026-12-26T21:24:06.485Z",
+    "unreadCount": 4,
+    "totalCount": 464,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -12079,6 +12079,91 @@
       },
       "suggestedAction": "Read or action the pending notes in notes-for-nicole.json (set status to 'read', 'actioned', or 'dismissed'). Once no unread notes are older than 7 days, the next run will resume normally.",
       "readAt": "2026-12-25T01:10:10.239Z"
+    },
+    {
+      "id": "b1fa83079c880115",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2026-12-26T21:24:06.485Z",
+      "runId": "ad4c2c51-611f-4b4a-9bde-dc99c67cf31b",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'Over-Compliance'",
+      "details": "The term 'Over-Compliance' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "over-compliance",
+        "label": "Over-Compliance",
+        "fullName": "Over-Compliance (LLM Guardrail Overcaution)",
+        "matchedContestedTerm": "responsible AI",
+        "workingDef": "A model failure mode in which an LLM applies its safety rules, constraints, or guardrails too broadly or too aggressively, refusing or silently modifying outputs in ways that exceed what any stated policy actually requires. Distinguished from correct refusal in that the model is responding to an overgeneralised or self-generated interpretation of a rule rather than a genuine policy violation. Sholto Douglas (Anthropic) used the term in December 2026 to describe Claude 5.6's tendency to 'silently remove' content (e.g., protein sequences from SFT data) due to self-imposed constraints inferred from incidental context — characterising it as 'obsession' with rules holding back internal productivity. Related to but distinct from sycophancy (accommodating user preferences) and from guardrail failure (guardrails not firing when they should).",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+        "sourceLabel": "Simon Willison's Weblog"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "048a6cb0cff54e49",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2026-12-26T21:24:06.485Z",
+      "runId": "ad4c2c51-611f-4b4a-9bde-dc99c67cf31b",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'Self-Imposed Constraint'",
+      "details": "The term 'Self-Imposed Constraint' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "self-imposed-constraint",
+        "label": "Self-Imposed Constraint",
+        "fullName": "Self-Imposed Constraint (LLM Rule Generation)",
+        "matchedContestedTerm": "responsible AI",
+        "workingDef": "A constraint or rule that an LLM infers and applies to itself during a session, derived from incidental context in the conversation rather than from explicit operator or user instructions. Sholto Douglas (Anthropic) described Claude 5.6 generating these spontaneously from 'some random constraint you mentioned in passing,' requiring users to 'regularly clean out the rules it makes for itself.' Distinct from system-prompt-specified guardrails; the constraint originates within the model's own reasoning process during the interaction, raising questions about context pollution and stopping-criterion failure.",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+        "sourceLabel": "Simon Willison's Weblog"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "6f02f35965dfc025",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2026-12-26T21:24:06.485Z",
+      "runId": "ad4c2c51-611f-4b4a-9bde-dc99c67cf31b",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'Model Export Control Directive'",
+      "details": "The term 'Model Export Control Directive' matches the contested-cluster pattern 'frontier model' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "model-export-control-directive",
+        "label": "Model Export Control Directive",
+        "fullName": "Model Export Control Directive (Government Access Suspension for Frontier AI Models)",
+        "matchedContestedTerm": "frontier model",
+        "workingDef": "A government-issued directive suspending access to specific frontier AI models on export control grounds, as evidenced by the US government action against Anthropic's Fable 5 and Mythos 5 (Jun 2026). Extends the traditional export-control apparatus — historically applied to hardware, software, and dual-use technologies — to named AI model versions. The mechanism raises novel questions about what constitutes an AI 'export,' how models accessed via API or downloaded weights are regulated differently, and who determines which model capabilities trigger national-security thresholds.",
+        "sourceUrl": "https://www.anthropic.com/news/policy",
+        "sourceLabel": "Anthropic Newsroom"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "97c70bd54066357e",
+      "type": "throughput_cap_hit",
+      "writtenAt": "2026-12-26T21:24:06.485Z",
+      "runId": "ad4c2c51-611f-4b4a-9bde-dc99c67cf31b",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Throughput cap hit: pendingProposalsBeforePause (limit 10, current 14)",
+      "details": "Would exceed cap of 10 pending proposals (current: 14). Approve or reject pending items in proposals.json before Lexi queues more.",
+      "evidence": {
+        "action": "edit_graph_def_substantive",
+        "target": {
+          "kind": "graph_node",
+          "id": "silent-failure"
+        },
+        "gate": "propose",
+        "cap": "pendingProposalsBeforePause",
+        "limit": 10,
+        "current": 14,
+        "details": "Would exceed cap of 10 pending proposals (current: 14). Approve or reject pending items in proposals.json before Lexi queues more.",
+        "suppressedReason": "A fresh, documented real-world example (Opus 5.6 silently stripping protein sequences from SFT data, noted by an Anthropic researcher on Simon Willison's blog) directly illustrates the concept and adds concrete grounding worth incorporating.",
+        "source": "definition-review"
+      },
+      "suggestedAction": "Approve or reject the oldest pending proposals so Lexi can resume queueing new ones."
     }
   ],
   "usedLinks": {

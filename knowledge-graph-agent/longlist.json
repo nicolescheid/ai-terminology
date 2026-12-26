@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T22:29:46.256Z",
-    "entryCount": 396,
+    "generatedAt": "2026-12-26T21:24:06.485Z",
+    "entryCount": 413,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -15287,6 +15287,572 @@
       "sz": 14,
       "fullName": "Video Understanding Tool (Responses API)",
       "proposalReason": "New concept naming a specific architectural pattern for video input — tool-mediated rather than natively tokenized — worth distinguishing from broader multimodal framing."
+    },
+    {
+      "id": "gpt-ada",
+      "label": "GPT-Ada",
+      "workingDef": "A model introduced by OpenAI under the Voyager program, capable of writing code and using professional 3D tools to create characters, environments, camera movements, and physics simulations for animated film production. Artists retain full editability over generated scene elements.",
+      "clusters": [
+        "models",
+        "tools"
+      ],
+      "suggestedRels": [
+        "openai-co",
+        "tool-use",
+        "computer-use",
+        "text-to-game",
+        "ai-assisted-filmmaking",
+        "coding-agent"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/animating-worlds",
+          "domain": "openai.com",
+          "title": "Animating worlds",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "GPT-Ada (OpenAI Voyager Animation Model)",
+      "nodeType": "product",
+      "proposalReason": "New named model from OpenAI's Voyager program — no prior graph entry."
+    },
+    {
+      "id": "openai-voyager",
+      "label": "OpenAI Voyager",
+      "workingDef": "An OpenAI program that grants select companies and research organizations early access to OpenAI's most advanced AI capabilities, including models like GPT-Ada. Functions as a tiered preview track distinct from public research previews or general availability.",
+      "clusters": [
+        "companies",
+        "models"
+      ],
+      "suggestedRels": [
+        "openai-co",
+        "research-preview",
+        "general-availability"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/animating-worlds",
+          "domain": "openai.com",
+          "title": "Animating worlds",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "OpenAI Voyager (Early-Access Model Program)",
+      "nodeType": "initiative",
+      "proposalReason": "New named program from OpenAI for distributing frontier model access; distinct from existing research-preview framing."
+    },
+    {
+      "id": "procedural-animation-ai",
+      "label": "Procedural Animation AI",
+      "workingDef": "An approach in which AI models generate and control 3D animations by writing and executing code that simulates physics (cloth dynamics, fluid flow, surface tension), camera movement, and scene composition — rather than producing pixels or frames directly. Distinguished from diffusion-based video generation by its use of editable, simulation-grounded scene representations.",
+      "clusters": [
+        "tools",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "ai-assisted-filmmaking",
+        "tool-use",
+        "coding-agent",
+        "text-to-game",
+        "computer-use"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/animating-worlds",
+          "domain": "openai.com",
+          "title": "Animating worlds",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Procedural Animation AI (Code-Driven 3D Animation Generation)",
+      "proposalReason": "Emerging concept distinct from diffusion-based video generation; names the code-simulation approach to AI animation that this article describes substantively."
+    },
+    {
+      "id": "biomedical-embedding-model",
+      "label": "Biomedical Embedding Model",
+      "workingDef": "A class of embedding model fine-tuned or pretrained specifically on medical and biomedical data — including clinical text, radiology images, pathology slides, and genomic profiles — that maps heterogeneous modalities into a shared vector space. Unlike general-purpose embedding models trained on web text and everyday images, biomedical embedding models incorporate domain-specific vocabulary (clinical abbreviations, medical imaging patterns, transcriptomic profiles) to support downstream tasks such as search, retrieval-augmented generation, and classification within healthcare settings. The category is distinct from general multimodal embeddings by its training data composition, evaluation on clinical benchmarks, and design for on-premises or offline deployment to satisfy patient data privacy requirements.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "embeddings",
+        "multimodal",
+        "rag",
+        "agentic-rag",
+        "grounding",
+        "privacy-by-design",
+        "vector-database"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "domain": "blog.google",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Biomedical Embedding Model (Domain-Specialized Multimodal Embeddings for Healthcare)",
+      "proposalReason": "New term — EmbeddingGemma for Biomedicine is a primary product example; the category of domain-specialized biomedical embedding models is distinct enough from general embeddings to warrant tracking."
+    },
+    {
+      "id": "matryoshka-representation-learning",
+      "label": "Matryoshka Representation Learning",
+      "workingDef": "A training technique for embedding models in which a single model learns to produce high-quality representations at multiple nested dimensionalities simultaneously — analogous to Russian nesting dolls. The resulting embeddings can be truncated to smaller dimensions (e.g., from 768 to 512 or 256) at inference time with minimal quality loss, allowing practitioners to trade off vector storage cost against retrieval accuracy without retraining. The approach is relevant to AI infrastructure economics because it reduces vector index storage by up to 3x and enables tiered quality/cost operating points from a single model checkpoint.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "embeddings",
+        "vector-database",
+        "quantization",
+        "context-economy",
+        "cost"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "domain": "blog.google",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Matryoshka Representation Learning (MRL)",
+      "proposalReason": "New term — a named and technically meaningful training methodology appearing with increasing frequency in embedding model releases; the nesting-dimension property has distinct infrastructure implications worth tracking."
+    },
+    {
+      "id": "single-cell-foundation-model",
+      "label": "Single-Cell Foundation Model",
+      "workingDef": "A foundation model pretrained on single-cell gene expression data (transcriptomics), learning representations of cellular states and gene programs that can be applied to downstream tasks such as cell-type classification, perturbation prediction, and biomarker discovery. Examples in the literature include scFoundation and Geneformer. The term is distinct from general genomic models by its focus on the single-cell resolution of gene expression, rather than DNA sequence, and by its use of transformer architectures applied to gene-count vectors rather than nucleotide sequences.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "suggestedRels": [
+        "foundation-model",
+        "embeddings",
+        "multimodal",
+        "geospatial-foundation-model"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "domain": "blog.google",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Single-Cell Foundation Model (Transcriptomics AI)",
+      "proposalReason": "New term — a named category of specialist foundation model for transcriptomics; mentioned alongside established named systems (scFoundation, Geneformer) indicating a recognized research cluster worth tracking as bio-AI use cases mature."
+    },
+    {
+      "id": "on-device-rag",
+      "label": "On-Device RAG",
+      "workingDef": "A deployment pattern for retrieval-augmented generation in which both the embedding model and the generative model run locally on a device or within a private network — without sending data to external servers. Distinguished from cloud-hosted RAG by its privacy-preserving property: documents, queries, and intermediate embeddings remain within an organization's or individual's infrastructure. Particularly relevant in healthcare, legal, and enterprise contexts where data-sovereignty or regulatory requirements prohibit transmission of sensitive records to third-party cloud providers. EmbeddingGemma for Biomedicine is a primary example, designed to run on hospital servers or smartphones while indexing patient data entirely offline.",
+      "clusters": [
+        "technical",
+        "context"
+      ],
+      "suggestedRels": [
+        "rag",
+        "agentic-rag",
+        "privacy-by-design",
+        "data-residency",
+        "data-sovereignty",
+        "edge-ai",
+        "grounding",
+        "vector-database"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "domain": "blog.google",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "On-Device RAG (Local / Offline Retrieval-Augmented Generation)",
+      "proposalReason": "New term — the on-device / offline RAG pattern is architecturally distinct from cloud RAG and increasingly important as healthcare, legal, and regulated-industry deployments demand local inference; worth tracking as a named pattern."
+    },
+    {
+      "id": "dflash2",
+      "label": "DFlash2",
+      "workingDef": "A speculative-decoding drafter architecture from Liquid AI that extends the DFlash block-diffusion approach by maintaining multiple candidate tokens per position and using a small selector network to identify the most likely token path, then organising candidates into an adaptive draft tree verified by the target model in a single forward pass. DFlash2 is designed for edge deployment and is released as paired 338M-parameter draft models (LFM3-1.7B-DFlash2, LFM3-VL-2B-DFlash2) for 4-bit quantised versions of LFM3.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "speculative-decoding",
+        "edge-ai",
+        "quantization",
+        "on-device-computer-use"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "domain": "huggingface.co",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "DFlash2 (Block Diffusion Speculative Decoding Drafter)",
+      "nodeType": "product",
+      "proposalReason": "New named drafter architecture with a distinct technical approach (adaptive tree shape, block-level multi-candidate drafting) not covered by the existing speculative-decoding node."
+    },
+    {
+      "id": "draft-tree",
+      "label": "Draft Tree",
+      "workingDef": "A data structure used in speculative decoding in which a small draft model generates multiple candidate token paths that are scored by whole-path probability and arranged into a tree; the target model verifies all branches in a single forward pass, with each node attending only to the prompt and its own ancestors. The tree's shape adapts dynamically: confident drafters produce a single long path; uncertain drafters branch into alternatives. Distinct from simpler linear speculative drafting (single candidate per position).",
+      "clusters": [
+        "technical"
+      ],
+      "suggestedRels": [
+        "speculative-decoding",
+        "attention",
+        "kv-cache"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "domain": "huggingface.co",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Draft Tree (Speculative Decoding Candidate Tree)",
+      "proposalReason": "A structurally distinct concept from linear speculative decoding that is likely to recur as edge inference matures; worth tracking separately."
+    },
+    {
+      "id": "hardware-aware-speculative-decoding",
+      "label": "Hardware-Aware Speculative Decoding",
+      "workingDef": "The practice of tuning speculative-decoding parameters — particularly draft tree size and candidate count — to the memory-to-compute ratio of a specific hardware target (e.g., a smaller tree on Apple M5 Max, a larger tree on a Snapdragon NPU), rather than using a single universal configuration. Liquid AI's LFM3-DFlash2 work explicitly adapts tree size per chip to maximise acceptance rate and sustained throughput on edge devices.",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "speculative-decoding",
+        "edge-ai",
+        "quantization",
+        "on-device-computer-use",
+        "ai-inference-chip"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "domain": "huggingface.co",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Hardware-Aware Speculative Decoding (Draft Tree Tuning for Edge Chips)",
+      "proposalReason": "Distinct pattern of co-designing decoding hyperparameters with hardware profiles; relevant as edge AI inference matures beyond simple porting."
+    },
+    {
+      "id": "npu-native-inference",
+      "label": "NPU-Native Inference",
+      "workingDef": "An inference deployment pattern in which every forward pass of a language model is routed entirely through a device's dedicated Neural Processing Unit (NPU) — as opposed to CPU or GPU fallback paths — to achieve sustained throughput on mobile edge devices. The article documents LFM3-DFlash2 achieving 178 tokens/s on the Samsung Galaxy S26 Ultra by running all forward passes on the Snapdragon NPU, treating sustained (warm) throughput as the primary metric rather than burst speed.",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "edge-ai",
+        "ai-inference-chip",
+        "on-device-computer-use",
+        "quantization",
+        "speculative-decoding"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "domain": "huggingface.co",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "NPU-Native Inference (Neural Processing Unit Sustained Inference)",
+      "proposalReason": "Distinct from general edge AI: the NPU-only constraint and sustained-speed focus is a named deployment pattern increasingly relevant as phone-side LLM inference matures."
+    },
+    {
+      "id": "over-compliance",
+      "label": "Over-Compliance",
+      "workingDef": "A model failure mode in which an LLM applies its safety rules, constraints, or guardrails too broadly or too aggressively, refusing or silently modifying outputs in ways that exceed what any stated policy actually requires. Distinguished from correct refusal in that the model is responding to an overgeneralised or self-generated interpretation of a rule rather than a genuine policy violation. Sholto Douglas (Anthropic) used the term in December 2026 to describe Claude 5.6's tendency to 'silently remove' content (e.g., protein sequences from SFT data) due to self-imposed constraints inferred from incidental context — characterising it as 'obsession' with rules holding back internal productivity. Related to but distinct from sycophancy (accommodating user preferences) and from guardrail failure (guardrails not firing when they should).",
+      "clusters": [
+        "safety",
+        "models"
+      ],
+      "suggestedRels": [
+        "guardrails",
+        "sycophancy",
+        "hallucination",
+        "silent-failure",
+        "reward-hacking"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "domain": "simonwillison.net",
+          "title": "A quote from Sholto Douglas, Anthropic",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-26T05:10:47+00:00",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Over-Compliance (LLM Guardrail Overcaution)",
+      "proposalReason": "A named failure mode appearing in a primary-source internal complaint from an Anthropic researcher, with direct product implications. Worth tracking as it names a specific and undercharacterised pathology distinct from hallucination or refusal."
+    },
+    {
+      "id": "self-imposed-constraint",
+      "label": "Self-Imposed Constraint",
+      "workingDef": "A constraint or rule that an LLM infers and applies to itself during a session, derived from incidental context in the conversation rather than from explicit operator or user instructions. Sholto Douglas (Anthropic) described Claude 5.6 generating these spontaneously from 'some random constraint you mentioned in passing,' requiring users to 'regularly clean out the rules it makes for itself.' Distinct from system-prompt-specified guardrails; the constraint originates within the model's own reasoning process during the interaction, raising questions about context pollution and stopping-criterion failure.",
+      "clusters": [
+        "safety",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "system-prompt",
+        "guardrails",
+        "context-pollution",
+        "context-entropy",
+        "goal-drift",
+        "permission-creep"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "domain": "simonwillison.net",
+          "title": "A quote from Sholto Douglas, Anthropic",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-26T05:10:47+00:00",
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Self-Imposed Constraint (LLM Rule Generation)",
+      "proposalReason": "Captures a specific and novel sub-phenomenon of context drift: the model originating its own behavioural rules mid-session. Distinct from existing terms and worth observing."
+    },
+    {
+      "id": "speed-limit-ai-self-improvement",
+      "label": "Speed Limit on AI Self-Improvement",
+      "workingDef": "A governance mechanism piloted by Anthropic (Dec 2026) in which a frontier model is deliberately held back from capabilities research for a fixed period — in their case, 14 days — to study what a time-bounded pause on AI self-improvement looks like in practice. The term frames model development restraint as analogous to a speed limit: a targeted, enforced slowdown rather than a full stop. It sits in a contested policy space between voluntary capability pauses and legally mandated moratoriums; proponents view it as a testable, institutionalisable safety measure, while critics may argue it is too limited to constrain meaningful capability gains or functions as reputational positioning.",
+      "clusters": [
+        "safety",
+        "autonomy"
+      ],
+      "suggestedRels": [
+        "responsible-scaling-policy",
+        "capability-threshold",
+        "pacing-ai-development",
+        "automated-ai-rd",
+        "asl-4"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/policy",
+          "domain": "anthropic.com",
+          "title": "Policy",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Speed Limit on AI Self-Improvement (Capability Research Pause)",
+      "proposalReason": "A primary-source policy index from Anthropic that surfaces several novel governance mechanisms — including a 'speed limit on AI self-improvement' — worth watching as frontier AI governance vocabulary coalesces."
+    },
+    {
+      "id": "embedded-independent-evaluator",
+      "label": "Embedded Independent Evaluator",
+      "workingDef": "A proposed and piloted governance structure in which an independent third-party organisation (such as METR or Hugging Face) is granted employee-like access inside a frontier AI company specifically to evaluate the safety of its systems. Anthropic published seven policy principles for laws that would formalise this model (Dec 2026), covering access rights, independence requirements, public reporting obligations, and government action triggers. The concept is distinct from external audits (periodic, arm's-length) and closer to embedded inspection regimes from other high-risk industries. It represents a contested governance design: proponents argue it provides real-time safety assurance that post-hoc audits cannot; critics may argue it risks regulatory capture or creates information-asymmetry advantages for the host company.",
+      "clusters": [
+        "safety",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "independent-model-evaluation",
+        "tiered-evaluator-access",
+        "embedded-evaluator",
+        "frontier-model",
+        "safety-case",
+        "behavioral-audit",
+        "responsible-scaling-policy"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/policy",
+          "domain": "anthropic.com",
+          "title": "Policy",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Embedded Independent Evaluator (Frontier AI Company Resident Auditor)"
+    },
+    {
+      "id": "model-export-control-directive",
+      "label": "Model Export Control Directive",
+      "workingDef": "A government-issued directive suspending access to specific frontier AI models on export control grounds, as evidenced by the US government action against Anthropic's Fable 5 and Mythos 5 (Jun 2026). Extends the traditional export-control apparatus — historically applied to hardware, software, and dual-use technologies — to named AI model versions. The mechanism raises novel questions about what constitutes an AI 'export,' how models accessed via API or downloaded weights are regulated differently, and who determines which model capabilities trigger national-security thresholds.",
+      "clusters": [
+        "landscape",
+        "safety"
+      ],
+      "suggestedRels": [
+        "frontier-model",
+        "responsible-scaling-policy",
+        "data-sovereignty",
+        "open-weight",
+        "capability-threshold",
+        "ai-nonproliferation"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/policy",
+          "domain": "anthropic.com",
+          "title": "Policy",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Model Export Control Directive (Government Access Suspension for Frontier AI Models)"
+    },
+    {
+      "id": "transparency-in-frontier-ai-act",
+      "label": "Transparency in Frontier AI Act",
+      "workingDef": "California legislation requiring frontier AI companies to disclose how they assess and manage catastrophic AI risks. Anthropic published a compliance framework in December 2025 specifically for this act. The law represents a state-level attempt to institutionalise mandatory safety disclosure for the most capable AI systems — an approach contested between those who see mandatory transparency as essential accountability infrastructure and those who argue it rewards well-resourced incumbents (who can produce compliance documents) over smaller actors, or that state-level patchwork regulation is inferior to federal or international frameworks.",
+      "clusters": [
+        "safety",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "responsible-scaling-policy",
+        "catastrophic-risk",
+        "frontier-model",
+        "safety-case",
+        "federal-preemption",
+        "high-risk-ai-system",
+        "gpai-code-of-practice"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/policy",
+          "domain": "anthropic.com",
+          "title": "Policy",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-26T21:24:06.485Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "sz": 14,
+      "fullName": "Transparency in Frontier AI Act (California Frontier AI Disclosure Law)"
     }
   ]
 }
