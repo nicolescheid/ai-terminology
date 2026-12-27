@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-26T21:26:30.893Z",
+  "generatedAt": "2026-12-27T21:56:03.635Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
-    "articlesRead": 340,
-    "daysRunning": 244,
-    "longlistSize": 315,
+    "articlesRead": 346,
+    "daysRunning": 245,
+    "longlistSize": 325,
     "graphSize": 454
   },
   "thisWeek": {
-    "articlesFetched": 6,
-    "longlistAdded": 17,
-    "sourcesAdded": 0,
+    "articlesFetched": 12,
+    "longlistAdded": 27,
+    "sourcesAdded": 4,
     "promotionsToGraph": 0,
-    "proposalsQueued": 0,
+    "proposalsQueued": 3,
     "auditFlags": 0,
-    "notesAdded": 9
+    "notesAdded": 8
   },
   "almostThere": [
     {
@@ -28,7 +28,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 16,
+      "daysOnLonglist": 17,
       "domains": [
         "openai.com",
         "theverge.com"
@@ -46,7 +46,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 16,
+      "daysOnLonglist": 17,
       "domains": [
         "openai.com",
         "huggingface.co"
@@ -63,7 +63,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 236,
+      "daysOnLonglist": 237,
       "domains": [
         "openai.com",
         "simonwillison.net"
@@ -79,9 +79,9 @@
         "business",
         "landscape"
       ],
-      "sourceCount": 12,
+      "sourceCount": 13,
       "independentSources": 1,
-      "daysOnLonglist": 207,
+      "daysOnLonglist": 208,
       "domains": [
         "stratechery.com"
       ],
@@ -98,7 +98,7 @@
       ],
       "sourceCount": 7,
       "independentSources": 1,
-      "daysOnLonglist": 67,
+      "daysOnLonglist": 68,
       "domains": [
         "simonwillison.net"
       ],
@@ -115,7 +115,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 67,
+      "daysOnLonglist": 68,
       "domains": [
         "simonwillison.net"
       ],
@@ -132,7 +132,7 @@
       ],
       "sourceCount": 4,
       "independentSources": 1,
-      "daysOnLonglist": 64,
+      "daysOnLonglist": 65,
       "domains": [
         "simonwillison.net"
       ],
@@ -149,7 +149,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 211,
+      "daysOnLonglist": 212,
       "domains": [
         "normaltech.ai"
       ],
@@ -166,7 +166,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 71,
+      "daysOnLonglist": 72,
       "domains": [
         "stratechery.com"
       ],
@@ -183,7 +183,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 1,
-      "daysOnLonglist": 67,
+      "daysOnLonglist": 68,
       "domains": [
         "huggingface.co"
       ],
@@ -195,31 +195,31 @@
     "byDomain": [
       {
         "domain": "openai.com",
-        "count": 77
+        "count": 78
       },
       {
         "domain": "simonwillison.net",
-        "count": 56
+        "count": 57
       },
       {
         "domain": "stratechery.com",
-        "count": 43
+        "count": 44
       },
       {
         "domain": "huggingface.co",
-        "count": 35
+        "count": 36
       },
       {
         "domain": "blog.google",
-        "count": 34
+        "count": 35
+      },
+      {
+        "domain": "anthropic.com",
+        "count": 29
       },
       {
         "domain": "theverge.com",
         "count": 29
-      },
-      {
-        "domain": "anthropic.com",
-        "count": 28
       },
       {
         "domain": "lastweekin.ai",
@@ -338,31 +338,31 @@
         "id": "technical",
         "label": "Technical",
         "hex": "#D0D040",
-        "count": 124
+        "count": 129
       },
       {
         "id": "models",
         "label": "Models",
         "hex": "#FFB060",
-        "count": 67
+        "count": 71
       },
       {
         "id": "agentic",
         "label": "Agentic Systems",
         "hex": "#FF9040",
-        "count": 66
+        "count": 70
       },
       {
         "id": "safety",
         "label": "Safety",
         "hex": "#FF6090",
-        "count": 64
+        "count": 68
       },
       {
         "id": "tools",
         "label": "Tools & Platforms",
         "hex": "#70C8F8",
-        "count": 60
+        "count": 61
       },
       {
         "id": "critical",
@@ -410,7 +410,7 @@
         "id": "autonomy",
         "label": "Autonomy Spectrum",
         "hex": "#58B8E8",
-        "count": 5
+        "count": 6
       },
       {
         "id": "context",
@@ -429,6 +429,12 @@
         "label": "Core",
         "hex": "#C070FF",
         "count": 1
+      },
+      {
+        "id": "evolved",
+        "label": "Evolved",
+        "hex": "#5090FF",
+        "count": 1
       }
     ]
   },
@@ -438,7 +444,7 @@
     "note": "All graph promotions and substantive edits are currently human-gated. Lexi proposes; Nicole approves."
   },
   "proposalsByStatus": {
-    "pending": 14,
+    "pending": 17,
     "approved": 0,
     "applied": 57,
     "rejected": 3

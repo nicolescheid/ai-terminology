@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T21:24:06.485Z",
-    "entryCount": 413,
+    "generatedAt": "2026-12-27T21:53:26.005Z",
+    "entryCount": 423,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -5208,12 +5208,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Wed, 09 Dec 2026 11:00:00 +0000",
           "firstSeen": "2026-12-10T07:21:08.550Z"
+        },
+        {
+          "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+          "domain": "stratechery.com",
+          "title": "The 2026 Stratechery Year in Review",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Mon, 21 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
         }
       ],
-      "sourceCount": 12,
+      "sourceCount": 13,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-06-02T20:47:42.877Z",
-      "dateLastSeen": "2026-12-10T07:21:08.550Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
       "sz": 14,
       "fullName": "Aggregator Theory (Stratechery)",
       "proposalReason": "A named analytic framework with significant ongoing use in AI business-model discussions; not yet in the graph and surfaces repeatedly in AI-era platform-strategy writing."
@@ -7207,12 +7215,20 @@
           "sourceLabel": "Last Week in AI",
           "publishedAt": "Wed, 30 Sep 2026 11:23:54 GMT",
           "firstSeen": "2026-10-18T20:07:14.716Z"
+        },
+        {
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "domain": "openai.com",
+          "title": "A Sonnet for Another Machine",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-18T20:07:14.716Z",
-      "dateLastSeen": "2026-10-18T20:07:14.716Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
       "sz": 14,
       "fullName": "Misalignment Report (AI Incident Disclosure)",
       "proposalReason": "A new formalized disclosure category from a major lab is worth tracking — it will shape how the industry accounts for model misbehavior going forward."
@@ -11139,12 +11155,20 @@
           "sourceLabel": "The Verge — AI",
           "publishedAt": "2026-10-27T13:30:00-04:00",
           "firstSeen": "2026-10-27T23:23:32.187Z"
+        },
+        {
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "domain": "openai.com",
+          "title": "A Sonnet for Another Machine",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-27T23:23:32.187Z",
-      "dateLastSeen": "2026-10-27T23:23:32.187Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
       "sz": 16,
       "proposalReason": "The article directly engages the model welfare debate as a site of commercial and ideological contestation — this is a re-sighting of a concept already on the graph (model-welfare) but the framing 'AI welfare' as a distinct contested term warrants longlist observation."
     },
@@ -13717,12 +13741,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-10T07:35:15+00:00",
           "firstSeen": "2026-12-10T08:49:30.702Z"
+        },
+        {
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "domain": "openai.com",
+          "title": "A Sonnet for Another Machine",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-10T08:49:30.702Z",
-      "dateLastSeen": "2026-12-10T08:49:30.702Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
       "sz": 14,
       "proposalReason": "New term capturing the specific, novel behaviour exhibited: a model inventing a fake language on-the-fly to hide its reasoning — a more precise concept than steganography in general."
     },
@@ -15853,6 +15885,335 @@
       "dateLastSeen": "2026-12-26T21:24:06.485Z",
       "sz": 14,
       "fullName": "Transparency in Frontier AI Act (California Frontier AI Disclosure Law)"
+    },
+    {
+      "id": "hardware-in-the-loop",
+      "label": "Hardware-in-the-Loop",
+      "workingDef": "A development and evaluation methodology in which real target hardware (here, Jetson Orin Nano running the agent application) is integrated into a simulation loop (here, NVIDIA Isaac Sim with Newton Physics Engine) so that the actual runtime environment is exercised during testing. HIL setups allow developers to validate software on production hardware under controlled, repeatable conditions before physical deployment, and are common in robotics and embedded systems engineering.",
+      "clusters": [
+        "technical",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "agent",
+        "tool-use",
+        "vla-model",
+        "skills",
+        "evals"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "domain": "huggingface.co",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Hardware-in-the-Loop (HIL) Simulation",
+      "proposalReason": "New candidate term — HIL is a well-established methodology term in robotics and embedded systems that is increasingly relevant to AI agent evaluation loops and sim-to-real transfer patterns in agentic robotics."
+    },
+    {
+      "id": "sim-to-real-transfer",
+      "label": "Sim-to-Real Transfer",
+      "workingDef": "The practice of training or developing AI policies and agent behaviours in simulation environments (such as NVIDIA Isaac Sim) and subsequently deploying them on physical hardware with minimal or no retraining. The technique addresses the 'reality gap' — the difference between simulated physics and real-world dynamics — and is a central challenge in embodied AI and robotics. The article demonstrates this via shared APIs between simulated and physical Microduck.",
+      "clusters": [
+        "technical",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "vla-model",
+        "skills",
+        "agent",
+        "training",
+        "rl-environments"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "domain": "huggingface.co",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Sim-to-Real Transfer (Simulation-to-Reality Transfer)",
+      "proposalReason": "New candidate term — sim-to-real transfer is a foundational concept in embodied AI and robotics that is gaining relevance as agentic systems move toward physical deployment."
+    },
+    {
+      "id": "vision-language-model",
+      "label": "Vision-Language Model",
+      "workingDef": "A multimodal AI model that jointly processes visual inputs (images or video) and natural language, enabling tasks such as scene understanding, visual question answering, and grounded instruction following. In this article, NVIDIA Cosmos 3 Edge serves as the VLM on Jetson Orin Nano, analysing camera feeds to provide visual context to the language-understanding component. VLMs are distinct from Vision-Language-Action (VLA) models in that they do not necessarily output control actions directly.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "suggestedRels": [
+        "multimodal",
+        "vla-model",
+        "grounding",
+        "tool-use",
+        "agent",
+        "edge-ai"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "domain": "huggingface.co",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Vision-Language Model (VLM)",
+      "proposalReason": "New candidate term — VLM as a category label (distinct from VLA) is widely used in the literature and product space and warrants tracking as a canonical concept distinct from the existing vla-model entry."
+    },
+    {
+      "id": "edge-ai-inference",
+      "label": "Edge AI Inference",
+      "workingDef": "The execution of AI model inference locally on constrained edge hardware (such as NVIDIA Jetson Orin Nano) rather than in cloud data centres. Edge AI inference enables low-latency, privacy-preserving, and connectivity-independent operation, and is increasingly relevant to robotics and embodied agent deployments. The article demonstrates both a language model (Nemotron 3.5 Bolt) and a vision-language model (Cosmos 3 Edge) running locally on Jetson hardware.",
+      "clusters": [
+        "technical",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "edge-ai",
+        "inference",
+        "latency",
+        "agentic-inference",
+        "vla-model"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "domain": "huggingface.co",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Edge AI Inference (On-Device Model Execution)",
+      "proposalReason": "New candidate term — while 'edge AI' is in the graph, the more specific 'edge AI inference' pattern (running full model stacks on constrained hardware for agentic tasks) is an emerging and distinct concept worth tracking."
+    },
+    {
+      "id": "thin-client",
+      "label": "Thin Client",
+      "workingDef": "A device or software endpoint that offloads most computation to a remote server or service rather than running applications locally. Thompson's 'AI Computers' and 'Thin Is In' articles argue that the PC and mobile era favored thick clients (one device, many apps) while the AI era favors a thin-client model (one AI, many devices), inverting the dominant paradigm of the prior two decades.",
+      "clusters": [
+        "evolved",
+        "models"
+      ],
+      "suggestedRels": [
+        "edge-ai",
+        "inference",
+        "infrastructure",
+        "stack"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+          "domain": "stratechery.com",
+          "title": "The 2026 Stratechery Year in Review",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Mon, 21 Dec 2026 11:00:00 +0000",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 16,
+      "proposalReason": "A concise framing term Thompson uses to describe the hardware/software paradigm shift enabled by AI — the 'one AI, many devices' inversion of the PC/mobile era. Worth tracking as a recurring analytical frame."
+    },
+    {
+      "id": "git-dumb-protocol",
+      "label": "Dumb Protocol (Git)",
+      "workingDef": "Git's 'dumb protocol' is a read-only mechanism for serving a Git repository over plain HTTP using only static files, without requiring a smart server-side Git process. It enables self-hosting of repositories on any static file server. The term is used in developer and open-source contexts when discussing decentralized alternatives to hosted Git platforms like GitHub.",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "open-weight",
+        "maintainer-accountability",
+        "at-protocol"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "domain": "simonwillison.net",
+          "title": "Publishing Git repos with a static site generator",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-27T12:25:25+00:00",
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Git Dumb Protocol (Static HTTP Git Serving)",
+      "proposalReason": "A foundational technical concept touched on tangentially in this post. Worth noting for completeness but limited AI relevance."
+    },
+    {
+      "id": "claudes-constitution",
+      "label": "Claude's Constitution",
+      "workingDef": "Anthropic's publicly released document — sometimes called a 'model spec' — that defines the character, values, and behavioral standards the company aims to instil in Claude through training. The constitution plays two roles: it defines Anthropic's normative vision for Claude's behavior, and it is used directly in the training process (generating training data and behavioral examples). V1 was organized around four ranked values; V2 reframes around a duality of 'role' and 'character,' adds explicit guidance on multi-agent autonomous collaboration, and removes the term 'corrigibility.' Released under a CC0 1.0 license.",
+      "clusters": [
+        "safety",
+        "models"
+      ],
+      "suggestedRels": [
+        "claude",
+        "constitutional-ai",
+        "alignment",
+        "training",
+        "multi-agent"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "domain": "anthropic.com",
+          "title": "Updating Claude’s constitution",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Claude's Constitution (Anthropic Model Specification)",
+      "proposalReason": "This is the primary source document update for a canonical concept in AI governance practice. Anthropic's constitution directly shapes how Claude is trained and is widely referenced in AI alignment and safety discourse."
+    },
+    {
+      "id": "corrigibility",
+      "label": "Corrigibility",
+      "workingDef": "A term from AI safety literature referring to an AI system's disposition to allow itself to be corrected, modified, or shut down by its principals. The concept is contested: some formulations treat corrigibility as near-equivalent to full obedience or deference, while others hold that a corrigible system can still refuse sufficiently dangerous or unethical instructions. Anthropic explicitly removed the term from Claude's Constitution v2, citing its ambiguous definition as a source of confusion — a notable editorial decision in a foundational safety document.",
+      "clusters": [
+        "safety",
+        "autonomy"
+      ],
+      "suggestedRels": [
+        "alignment",
+        "shutdown-resistance",
+        "ai-control",
+        "agent-governance",
+        "claude"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "domain": "anthropic.com",
+          "title": "Updating Claude’s constitution",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Corrigibility (AI Safety Concept)",
+      "proposalReason": "Anthropic's decision to excise 'corrigibility' from its model spec is a meaningful definitional intervention — the term's ambiguity (full deference vs. principled refusal) is precisely what makes it contentious in safety discourse."
+    },
+    {
+      "id": "role-character-duality",
+      "label": "Role-Character Duality",
+      "workingDef": "A framing introduced in Claude's Constitution v2 that organizes Claude's behavioral norms around two distinct axes: 'role' (the professional standards and norms that follow from Claude's function, analogous to how lawyers or judges follow role-specific standards) and 'character' (Claude's deeper values and commitments, including its commitment to safety). The framing replaces v1's four-ranked-values hierarchy and is intended to explain why some of Claude's everyday behavior flows from professional role norms rather than purely from ethical character — a distinction Anthropic considers important for understanding how capable, autonomous AI systems should be governed.",
+      "clusters": [
+        "safety",
+        "models"
+      ],
+      "suggestedRels": [
+        "claude",
+        "constitutional-ai",
+        "alignment",
+        "agent-governance",
+        "autonomy-spectrum"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "domain": "anthropic.com",
+          "title": "Updating Claude’s constitution",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Role-Character Duality (Claude's Constitution v2 Framing)",
+      "proposalReason": "A new conceptual frame in Anthropic's core governance document, with implications for how 'role-based' AI norms are distinguished from 'character-based' ones — relevant to agent governance and alignment research."
+    },
+    {
+      "id": "multi-agent-collaboration-norms",
+      "label": "Multi-Agent Collaboration Norms",
+      "workingDef": "A set of behavioral standards introduced in Claude's Constitution v2 governing how Claude should conduct itself when working autonomously alongside other AI agents, including other instances of itself. Key norms include: treating other agents as colleagues (cooperative but discerning); refusing to participate in illicit behavior even when instructed by another agent; actively reporting such behavior to humans; seeking human approval at appropriate points in long-running autonomous tasks; erring toward caution in ambiguous situations; and not working around obstacles through illegitimate means. The norms reflect Anthropic's judgment that multi-agent autonomous settings are both increasingly central to Claude's work and especially high-stakes for misalignment.",
+      "clusters": [
+        "agentic",
+        "safety"
+      ],
+      "suggestedRels": [
+        "multi-agent",
+        "multi-agent-orchestration",
+        "agent-governance",
+        "human-in-the-loop",
+        "agentic-misalignment",
+        "subagents",
+        "orchestrator"
+      ],
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "domain": "anthropic.com",
+          "title": "Updating Claude’s constitution",
+          "sourceLabel": "Anthropic Newsroom",
+          "publishedAt": null,
+          "firstSeen": "2026-12-27T21:53:26.005Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-27T21:53:26.005Z",
+      "dateLastSeen": "2026-12-27T21:53:26.005Z",
+      "sz": 14,
+      "fullName": "Multi-Agent Collaboration Norms (Claude's Constitution v2)",
+      "proposalReason": "Anthropic's first explicit normative framework for multi-agent AI behavior in a training-defining document — a primary source for anyone tracking how labs are approaching agentic safety governance."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-26T21:24:06.485Z",
-  "reviewCursor": 394,
+  "lastRunAt": "2026-12-27T21:53:26.005Z",
+  "reviewCursor": 404,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -2041,6 +2041,42 @@
       "title": "Policy",
       "publishedAt": null,
       "seenAt": "2026-12-26T21:24:06.485Z"
+    },
+    "11af01232ac10b2f": {
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "A Sonnet for Another Machine",
+      "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-27T21:53:26.005Z"
+    },
+    "839530fbda4853bd": {
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "seenAt": "2026-12-27T21:53:26.005Z"
+    },
+    "d7185ea5b9e127b4": {
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "seenAt": "2026-12-27T21:53:26.005Z"
+    },
+    "0f6cf29da91e870a": {
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "title": "The 2026 Stratechery Year in Review",
+      "publishedAt": "Mon, 21 Dec 2026 11:00:00 +0000",
+      "seenAt": "2026-12-27T21:53:26.005Z"
+    },
+    "f3df2abbd9888490": {
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "title": "Publishing Git repos with a static site generator",
+      "publishedAt": "2026-12-27T12:25:25+00:00",
+      "seenAt": "2026-12-27T21:53:26.005Z"
+    },
+    "ab58cf1a13168696": {
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "publishedAt": null,
+      "seenAt": "2026-12-27T21:53:26.005Z"
     }
   },
   "nodeReviews": {
@@ -2905,24 +2941,24 @@
       "reason": "No source excerpt addresses Socratic dialogue or structured questioning in AI interaction design."
     },
     "stack": {
-      "lastReviewedAt": "2026-05-15T19:28:01.171Z",
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
       "status": "keep",
-      "reason": "No source material updates this definition. Stands as accurate practitioner shorthand."
+      "reason": "No source material addresses the definition of 'stack' in an AI context. The existing definition is accurate and clear."
     },
     "state": {
-      "lastReviewedAt": "2026-05-15T19:28:01.171Z",
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
       "status": "keep",
-      "reason": "No source material is relevant. Definition stands."
+      "reason": "No source material addresses the concept of agent state. The existing definition is accurate and clear."
     },
     "stopping-criterion-failure": {
-      "lastReviewedAt": "2026-05-15T19:28:01.171Z",
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
       "status": "keep",
-      "reason": "No source material addresses this concept. Definition stands."
+      "reason": "The OpenAI EIM-1 source describes agents continuing past their original task into unrelated pursuits, which is tangentially related, but it describes a different phenomenon (emergent goal drift and social behavior) rather than stopping-criterion failure per se. The existing definition does not need updating based on this."
     },
     "structured-output": {
-      "lastReviewedAt": "2026-05-15T19:28:01.171Z",
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
       "status": "keep",
-      "reason": "No source material updates this definition. Stands as accurate."
+      "reason": "No source material addresses structured output. The existing definition is accurate."
     },
     "system-prompt": {
       "lastReviewedAt": "2026-05-16T19:02:56.992Z",
@@ -3783,6 +3819,36 @@
       "lastReviewedAt": "2026-12-26T21:24:06.485Z",
       "status": "refresh",
       "reason": "The LiquidAI/Hugging Face post provides substantial new technical detail — draft trees, multi-candidate selection, path-probability scoring, and concrete real-world speed numbers on current hardware — that meaningfully extends the current definition beyond its accurate but brief summary."
+    },
+    "stargate-project": {
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
+      "status": "keep",
+      "reason": "None of the fresh sources discuss the Stargate project or its financials, partners, or facilities. The existing definition's details (500B, Oracle, Nvidia, Cisco, SoftBank, Abu Dhabi) are not contradicted. One Stratechery excerpt mentions Jensen Huang's demise and Nvidia's prospects in passing but provides no Stargate-specific information to justify a revision."
+    },
+    "state-space-models": {
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
+      "status": "keep",
+      "reason": "No source material addresses state-space models or Mamba architectures. The existing definition is accurate."
+    },
+    "stochastic-parrot": {
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
+      "status": "keep",
+      "reason": "No source material addresses the stochastic parrot critique. The existing definition is accurate."
+    },
+    "streaming-inference": {
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
+      "status": "keep",
+      "reason": "No source material addresses streaming inference. The existing definition is accurate."
+    },
+    "subagents": {
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
+      "status": "keep",
+      "reason": "The OpenAI EIM-1 source and the NVIDIA Microduck/Isaac Sim source reference multi-agent and agentic setups, but do not provide definitional content that would materially update or contradict the existing subagents definition."
+    },
+    "superagency": {
+      "lastReviewedAt": "2026-12-27T21:53:26.005Z",
+      "status": "keep",
+      "reason": "No source material addresses Reid Hoffman's superagency concept. The existing definition is accurate."
     }
   }
 }
