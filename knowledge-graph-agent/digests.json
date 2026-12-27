@@ -1535,8 +1535,8 @@
       "createdAt": "2026-12-27T21:56:03.546Z",
       "autoApplyHours": 72,
       "autoApplyAt": "2026-12-30T21:56:03.546Z",
-      "sentAt": null,
-      "messageId": null,
+      "sentAt": "2026-12-27T21:56:07.100Z",
+      "messageId": "<rMiUmSTPt4Vw9wmIfXzbHa204v76bYBzL4lK@ai-terminology.com>",
       "items": [
         {
           "n": 1,
@@ -1652,7 +1652,8 @@
         }
       ],
       "waitingEarlier": 14,
-      "thread": []
+      "thread": [],
+      "subject": "3 items to review [Lexi D-20261227-2ec1]"
     }
   ]
 }
