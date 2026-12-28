@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T15:38:37.129Z",
-    "pendingCount": 8,
-    "approvedCount": 1,
+    "generatedAt": "2026-12-28T15:40:40.971Z",
+    "pendingCount": 7,
+    "approvedCount": 2,
     "appliedCount": 57,
     "rejectedCount": 11,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
@@ -4647,7 +4647,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-27T21:55:44.466Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4716,7 +4716,10 @@
       "tier": "nicole",
       "tierReason": "contested cluster (§10: alignment)",
       "digestId": "D-20261227-2ec1",
-      "digestN": 1
+      "digestN": 1,
+      "approvedAt": "2026-12-28T15:40:40.971Z",
+      "approvedBy": "nicole",
+      "decidedVia": "email-link"
     },
     {
       "id": "81497a3126b8d81b",
@@ -4887,6 +4890,7 @@
     "Mwg_jwhxyEP2c3k5": "2026-12-13T10:05:31.461Z",
     "anpCnvOj2O0t1Vcd": "2026-12-13T10:06:11.744Z",
     "6jSU2lGyU8K1GUVL": "2026-12-13T10:07:27.261Z",
-    "2ckOv2WD7dp-IiV-": "2026-12-13T10:08:19.726Z"
+    "2ckOv2WD7dp-IiV-": "2026-12-13T10:08:19.726Z",
+    "ZXwt66poWk4APMlZ": "2026-12-28T15:40:40.971Z"
   }
 }
