@@ -1,9 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T21:55:44.466Z",
-    "pendingCount": 17,
+    "generatedAt": "2026-12-28T15:38:37.129Z",
+    "pendingCount": 8,
+    "approvedCount": 1,
     "appliedCount": 57,
-    "rejectedCount": 3,
+    "rejectedCount": 11,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
   },
   "proposals": [
@@ -1138,7 +1139,7 @@
       "action": "edit_graph_def_substantive",
       "gate": "propose",
       "proposedAt": "2026-05-29T20:24:10.894Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "definition-review",
       "target": {
         "kind": "graph_node",
@@ -1188,7 +1189,11 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, stale or dated, other",
       "digestId": "D-20261016-abed",
-      "digestN": 1
+      "digestN": 1,
+      "rejectedAt": "2026-12-28T15:38:37.129Z",
+      "rejectedBy": "nicole",
+      "decidedVia": "email-reply",
+      "rejectionReason": "Out of date, and the sources aren't about Anthropic."
     },
     {
       "id": "874cfa6c75ef4ed2",
@@ -2015,7 +2020,7 @@
       "action": "edit_graph_def_substantive",
       "gate": "propose",
       "proposedAt": "2026-10-16T07:47:38.193Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "definition-review",
       "target": {
         "kind": "graph_node",
@@ -2064,14 +2069,18 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, other",
       "digestId": "D-20261016-abed",
-      "digestN": 2
+      "digestN": 2,
+      "rejectedAt": "2026-12-28T15:38:37.129Z",
+      "rejectedBy": "nicole",
+      "decidedVia": "email-reply",
+      "rejectionReason": "Out of date, and the sources are unrelated."
     },
     {
       "id": "54ab276f254e0dc2",
       "action": "edit_graph_def_substantive",
       "gate": "propose",
       "proposedAt": "2026-10-16T07:47:38.193Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "definition-review",
       "target": {
         "kind": "graph_node",
@@ -2119,7 +2128,11 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support",
       "digestId": "D-20261016-abed",
-      "digestN": 3
+      "digestN": 3,
+      "rejectedAt": "2026-12-28T15:38:37.129Z",
+      "rejectedBy": "nicole",
+      "decidedVia": "email-reply",
+      "rejectionReason": "The sources are unrelated."
     },
     {
       "id": "58ddd016441369d9",
@@ -2667,7 +2680,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-10-23T21:02:00.652Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -2733,7 +2746,11 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support",
       "digestId": "D-20261023-2dce",
-      "digestN": 2
+      "digestN": 2,
+      "rejectedAt": "2026-12-28T15:38:37.129Z",
+      "rejectedBy": "nicole",
+      "decidedVia": "email-reply",
+      "rejectionReason": "Replaced by GPT-6.1 Sol within a week."
     },
     {
       "id": "b45206b700724bd9",
@@ -2976,7 +2993,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-10-27T23:25:15.781Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3045,7 +3062,10 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, stale or dated",
       "digestId": "D-20261027-f586",
-      "digestN": 1
+      "digestN": 1,
+      "approvedAt": "2026-12-28T15:38:37.129Z",
+      "approvedBy": "nicole",
+      "decidedVia": "email-reply"
     },
     {
       "id": "8a3a15bbb1c44e4d",
@@ -4238,7 +4258,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-13T08:58:59.671Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4304,14 +4324,17 @@
       "digestN": 1,
       "heldAt": "2026-12-13T10:05:31.461Z",
       "heldBy": "nicole",
-      "decidedVia": "email-link"
+      "decidedVia": "email-reply",
+      "rejectedAt": "2026-12-28T15:38:37.129Z",
+      "rejectedBy": "nicole",
+      "rejectionReason": "Neither source uses the term."
     },
     {
       "id": "ba785e42cf8f7969",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-13T08:58:59.671Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4380,7 +4403,10 @@
       "digestN": 2,
       "heldAt": "2026-12-13T10:06:11.744Z",
       "heldBy": "nicole",
-      "decidedVia": "email-link"
+      "decidedVia": "email-reply",
+      "rejectedAt": "2026-12-28T15:38:37.129Z",
+      "rejectedBy": "nicole",
+      "rejectionReason": "Neither source uses the term."
     },
     {
       "id": "2159017d1b22a055",
@@ -4697,7 +4723,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-27T21:55:44.466Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4765,14 +4791,19 @@
       "tier": "nicole",
       "tierReason": "contested cluster (§10: AI welfare)",
       "digestId": "D-20261227-2ec1",
-      "digestN": 2
+      "digestN": 2,
+      "aliasOf": "model-welfare",
+      "rejectedAt": "2026-12-28T15:38:37.129Z",
+      "rejectedBy": "nicole",
+      "decidedVia": "email-reply",
+      "rejectionReason": "Duplicate/alias of existing node 'model-welfare'. 'AI Welfare' is an alias of the existing Model Welfare node; the proposed definition itself names 'model welfare' as an alternative term. Promotion rejected per Nicole."
     },
     {
       "id": "a7257ed407c5c761",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-27T21:55:44.466Z",
-      "status": "pending",
+      "status": "rejected",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4842,7 +4873,11 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, fad, factual error, contested framing missing",
       "digestId": "D-20261227-2ec1",
-      "digestN": 3
+      "digestN": 3,
+      "rejectedAt": "2026-12-28T15:38:37.129Z",
+      "rejectedBy": "nicole",
+      "decidedVia": "email-reply",
+      "rejectionReason": "Neither source uses the term, and llm-steganography covers it."
     }
   ],
   "usedLinks": {
