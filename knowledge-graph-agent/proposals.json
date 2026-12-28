@@ -2076,6 +2076,39 @@
       "rejectionReason": "Out of date, and the sources are unrelated."
     },
     {
+      "id": "wording-20261228-claude",
+      "action": "edit_graph_def_substantive",
+      "gate": "propose",
+      "proposedAt": "2026-12-28T16:40:00.000Z",
+      "status": "approved",
+      "source": "curator-edit",
+      "target": {
+        "kind": "graph_node",
+        "id": "claude"
+      },
+      "payload": {
+        "def": "Anthropic's family of AI models, named after Claude Shannon, father of information theory. It comes in tiers: Haiku for fast, high-volume tasks, Sonnet for a balance of speed and intelligence, Opus for long-running coding and knowledge work, and Fable for the most demanding reasoning. Version numbers change often, so this entry names only the tiers.",
+        "refs": [
+          {
+            "n": 1,
+            "src": "Claude Platform Docs",
+            "q": "Models overview",
+            "url": "https://platform.claude.com/docs/en/models/overview"
+          },
+          {
+            "n": 2,
+            "src": "Anthropic",
+            "q": "Claude Fable 5.2",
+            "url": "https://anthropic.com/claude/fable"
+          }
+        ]
+      },
+      "reason": "The entry still listed Claude 4.6 as current. It now names the model tiers, not version numbers that date quickly.",
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
+    },
+    {
       "id": "54ab276f254e0dc2",
       "action": "edit_graph_def_substantive",
       "gate": "propose",
@@ -2133,6 +2166,39 @@
       "rejectedBy": "nicole",
       "decidedVia": "email-reply",
       "rejectionReason": "The sources are unrelated."
+    },
+    {
+      "id": "wording-20261228-claude-mythos",
+      "action": "edit_graph_def_substantive",
+      "gate": "propose",
+      "proposedAt": "2026-12-28T16:40:00.000Z",
+      "status": "approved",
+      "source": "curator-edit",
+      "target": {
+        "kind": "graph_node",
+        "id": "claude-mythos"
+      },
+      "payload": {
+        "def": "Anthropic's restricted-access model line, announced in April 2026 and withheld from general release because it can find and exploit software vulnerabilities. Access began with Project Glasswing partners. Since October 2026 it has run through the Cyber Verification Program, whose three tiers cover vetted security organisations and some individuals.",
+        "refs": [
+          {
+            "n": 1,
+            "src": "Claude blog, 21 Aug 2026",
+            "q": "Bringing the cybersecurity capabilities of Claude Mythos 5 to more defenders",
+            "url": "https://claude.com/blog/bringing-claude-mythos-5-to-more-defenders"
+          },
+          {
+            "n": 2,
+            "src": "XenoSpectrum, 7 Oct 2026",
+            "q": "Anthropic's Cyber Verification Program: three tiers",
+            "url": "https://xenospectrum.com/en/anthropic-cyber-verification-three-tiers/"
+          }
+        ]
+      },
+      "reason": "The entry said that only Project Glasswing partners had access. Access has since widened.",
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
     },
     {
       "id": "58ddd016441369d9",
@@ -2217,7 +2283,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-10-19T22:02:18.685Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -2232,7 +2298,7 @@
             "critical"
           ],
           "sz": 14,
-          "def": "A framework in which external organizations — independent of equity or operational ties to an AI lab — are given structured access to models, training information, and safeguards in order to assess risk and publish findings. Anthropic's implementation describes a tiered access model (narrowly scoped investigations → broader publication rights → employee-like access) drawing analogy to bank examination regimes. Distinct from internal red-teaming or audit functions in that evaluators retain independent publication rights and can characterize redactions publicly.",
+          "def": "Testing of an AI model by people outside the lab that built it, with enough access to assess its risks and some freedom to publish what they find. How much access they get, and what the lab can redact, varies by arrangement. Anthropic's version has three tiers, and the top one gives evaluators employee-like access.",
           "rels": [
             "red-teaming",
             "ai-red-teaming",
@@ -2247,18 +2313,21 @@
             {
               "n": 1,
               "src": "Anthropic Newsroom",
-              "q": "Anthropic update on independent evaluators Anthropic Newsroom"
+              "q": "An update on independent evaluators",
+              "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
             },
             {
               "n": 2,
-              "src": "AI Snake Oil, Mon, 19 Oct 2026 20:11:55 GMT",
-              "q": "Emerging trends in AI agent evaluation AI Snake Oil"
+              "src": "AI Snake Oil, 19 Oct 2026",
+              "q": "Emerging trends in AI agent evaluation",
+              "url": "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent"
             }
           ],
-          "fullName": "Independent Model Evaluation (Third-Party Frontier AI Assessment)"
+          "fullName": "Independent Model Evaluation (Third-Party Frontier AI Assessment)",
+          "originalDef": "A framework in which external organizations — independent of equity or operational ties to an AI lab — are given structured access to models, training information, and safeguards in order to assess risk and publish findings. Anthropic's implementation describes a tiered access model (narrowly scoped investigations → broader publication rights → employee-like access) drawing analogy to bank examination regimes. Distinct from internal red-teaming or audit functions in that evaluators retain independent publication rights and can characterize redactions publicly."
         }
       },
-      "reason": "2 sources, 2 independent (anthropic.com + normaltech.ai), 3d on longlist. Trusted: normaltech.ai.",
+      "reason": "The first version mostly described Anthropic's own programme, so the definition now covers the general practice.",
       "runId": "80e87b3a-a518-47d7-9bc2-3284a25de8d4",
       "review": {
         "verdict": "flag",
@@ -2287,7 +2356,10 @@
       "tier": "nicole",
       "tierReason": "contested cluster (§10: frontier model)",
       "digestId": "D-20261019-4e5b",
-      "digestN": 2
+      "digestN": 2,
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
     },
     {
       "id": "4e844bec05e4b1d7",
@@ -2601,7 +2673,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-10-23T21:02:00.652Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -2616,7 +2688,7 @@
             "companies"
           ],
           "sz": 14,
-          "def": "OpenAI's flagship model released in the GPT-6 family, marketed as their most capable and aligned model to date. Benchmarked at near-saturation on ARC-AGI-3 (99.9%), FrontierMath Tier 4 (98%), and ExploitBench (100%), and positioned as state-of-the-art for computer use, software engineering, and professional work. Part of the GPT-6 family alongside GPT-6 Sol and GPT-6 Luna.",
+          "def": "OpenAI's flagship model when it launched on 3 September 2026. The smaller, cheaper GPT-6 Sol and Luna followed on 22 September. Later Astra releases have replaced it, most recently GPT-6.3 Astra in December 2026.",
           "rels": [
             "openai-co",
             "computer-use",
@@ -2629,20 +2701,29 @@
           "refs": [
             {
               "n": 1,
-              "src": "OpenAI Research",
-              "q": "GPT-6 Astra: A new generation of intelligence OpenAI Research"
+              "src": "The Next Web, 29 Sep 2026",
+              "q": "OpenAI releases GPT-6.1 Sol at a fifth of GPT-6 Astra's token prices",
+              "url": "https://thenextweb.com/news/openai-gpt-6-1-sol-price-astra-devday"
             },
             {
               "n": 2,
-              "src": "Hugging Face Blog, Thu, 22 Oct 2026 22:24:34 GMT",
-              "q": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox Hugging Face Blog"
+              "src": "TechCrunch, 22 Sep 2026",
+              "q": "OpenAI launches GPT-6 Sol and Luna",
+              "url": "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/"
+            },
+            {
+              "n": 3,
+              "src": "SiliconANGLE, 11 Dec 2026",
+              "q": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+              "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
             }
           ],
           "fullName": "GPT-6 Astra (OpenAI)",
-          "nodeType": "product"
+          "nodeType": "product",
+          "originalDef": "OpenAI's flagship model released in the GPT-6 family, marketed as their most capable and aligned model to date. Benchmarked at near-saturation on ARC-AGI-3 (99.9%), FrontierMath Tier 4 (98%), and ExploitBench (100%), and positioned as state-of-the-art for computer use, software engineering, and professional work. Part of the GPT-6 family alongside GPT-6 Sol and GPT-6 Luna."
         }
       },
-      "reason": "2 sources, 2 independent (openai.com + huggingface.co), 7d on longlist.",
+      "reason": "The first version called it OpenAI's flagship and repeated launch benchmarks. It now records the launch and what replaced it.",
       "runId": "ebbfa500-1932-48d3-86c9-8605bf25e614",
       "review": {
         "verdict": "flag",
@@ -2673,7 +2754,10 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, too promotional, contested framing missing, factual error",
       "digestId": "D-20261023-2dce",
-      "digestN": 1
+      "digestN": 1,
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
     },
     {
       "id": "0337f2966018b5e0",
@@ -3394,7 +3478,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-08T06:00:12.963Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3409,7 +3493,7 @@
             "companies"
           ],
           "sz": 14,
-          "def": "Google DeepMind's frontier model released October 2026, positioned as a significant advance over Gemini 4 Argon particularly in cybersecurity, coding, and agentic tasks. Leads the Artificial Analysis Intelligence Index (v5.0) benchmark and holds top position on SEC-bench Pro and ExploitGym. Initially restricted to a select group of cybersecurity defence companies via the Fairwind Program, priced at $2 per million input tokens and $10 per million output tokens.",
+          "def": "A Gemini 4 model that Google calls its strongest, aimed at harder work such as complex multi-step coding and open-ended scientific research. It went first to selected cybersecurity defenders in October 2026, then to paying developers, enterprises and Google AI Ultra subscribers from 10 November.",
           "rels": [
             "gemini",
             "gemini-4-argon",
@@ -3423,20 +3507,23 @@
           "refs": [
             {
               "n": 1,
-              "src": "The Verge — AI, 2026-10-28T16:03:00-04:00",
-              "q": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity The Verge — AI"
+              "src": "Let's Data Science, Nov 2026",
+              "q": "Google rolls out Gemini 4 Carbon to general public",
+              "url": "https://letsdatascience.com/news/google-rolls-out-gemini-4-carbon-to-general-public-9b41bcb4"
             },
             {
               "n": 2,
-              "src": "Google AI Blog, Thu, 03 Dec 2026 17:00:00 +0000",
-              "q": "The latest AI news we announced in November 2026 Google AI Blog"
+              "src": "Google AI Blog, 3 Dec 2026",
+              "q": "The latest AI news we announced in November 2026",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
             }
           ],
           "fullName": "Gemini 4 Carbon (Google DeepMind)",
-          "nodeType": "product"
+          "nodeType": "product",
+          "originalDef": "Google DeepMind's frontier model released October 2026, positioned as a significant advance over Gemini 4 Argon particularly in cybersecurity, coding, and agentic tasks. Leads the Artificial Analysis Intelligence Index (v5.0) benchmark and holds top position on SEC-bench Pro and ExploitGym. Initially restricted to a select group of cybersecurity defence companies via the Fairwind Program, priced at $2 per million input tokens and $10 per million output tokens."
         }
       },
-      "reason": "2 sources, 2 independent (theverge.com + blog.google), 40d on longlist.",
+      "reason": "The price and access details in the first version were out of date, so they were replaced.",
       "runId": "339bcda1-e13e-4618-92f8-cfcc01077c54",
       "review": {
         "verdict": "flag",
@@ -3465,14 +3552,17 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, stale or dated",
       "digestId": "D-20261208-7675",
-      "digestN": 1
+      "digestN": 1,
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
     },
     {
       "id": "e3e4a7b8498bd228",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-08T06:00:12.963Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3487,7 +3577,7 @@
             "landscape"
           ],
           "sz": 14,
-          "def": "The spread and adoption of AI capabilities across organizations and society — as distinct from AI development. Palantir CTO Shyam Sankar uses the term to argue that the AI industry is insufficiently focused on diffusion relative to model-building: the bottleneck to AI value is not capability but organizational uptake, workflow integration, and cultural change. The framing positions diffusion as a first-class engineering and strategy problem, not a downstream sales or marketing question.",
+          "def": "How quickly and how widely AI spreads through organisations and society, as distinct from how capable the models become. The idea is central to the AI as Normal Technology argument, which holds that AI's impact follows the pace of adoption, as it did with earlier general-purpose technologies.",
           "rels": [
             "forward-deployed-engineer",
             "agentic-era",
@@ -3497,19 +3587,22 @@
           "refs": [
             {
               "n": 1,
-              "src": "Stratechery, Thu, 29 Oct 2026 10:00:00 +0000",
-              "q": "An Interview with Palantir CTO Shyam Sankar About the AI Religious War Stratechery"
+              "src": "Knight First Amendment Institute",
+              "q": "AI as Normal Technology",
+              "url": "https://knightcolumbia.org/research/ai-as-normal-technology"
             },
             {
               "n": 2,
-              "src": "AI Snake Oil, Tue, 10 Nov 2026 18:37:42 GMT",
-              "q": "The missing quadrant in responses to AI AI Snake Oil"
+              "src": "AI Snake Oil, 10 Nov 2026",
+              "q": "The missing quadrant in responses to AI",
+              "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses"
             }
           ],
-          "fullName": "AI Diffusion (Deployment-Side AI Adoption)"
+          "fullName": "AI Diffusion (Deployment-Side AI Adoption)",
+          "originalDef": "The spread and adoption of AI capabilities across organizations and society — as distinct from AI development. Palantir CTO Shyam Sankar uses the term to argue that the AI industry is insufficiently focused on diffusion relative to model-building: the bottleneck to AI value is not capability but organizational uptake, workflow integration, and cultural change. The framing positions diffusion as a first-class engineering and strategy problem, not a downstream sales or marketing question."
         }
       },
-      "reason": "2 sources, 2 independent (stratechery.com + normaltech.ai), 39d on longlist. Trusted: stratechery.com, normaltech.ai.",
+      "reason": "The first version leaned on one executive's use of the term. It now gives the general meaning.",
       "runId": "339bcda1-e13e-4618-92f8-cfcc01077c54",
       "review": {
         "verdict": "flag",
@@ -3538,7 +3631,10 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, other",
       "digestId": "D-20261208-7675",
-      "digestN": 2
+      "digestN": 2,
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
     },
     {
       "id": "4964b848f88793b8",
@@ -3869,7 +3965,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-10T08:51:56.861Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3884,7 +3980,7 @@
             "technical"
           ],
           "sz": 16,
-          "def": "A foundation model trained on satellite or earth observation data (radar, multispectral imagery, time-series) to produce general-purpose representations of the physical world. OlmoEarth is the primary example: a vision transformer pre-trained on Sentinel-1, Sentinel-2, and Landsat time series that generates per-pixel embeddings reusable across downstream tasks (crop mapping, land cover, change detection) without per-task retraining. Distinct from general-purpose visual foundation models in its domain specificity and the geophysical meaning of its embedding space.",
+          "def": "A foundation model trained on satellite and other Earth observation data. It can be adapted to tasks such as crop mapping, land use and disaster response with far fewer labelled images than a model built from scratch. Examples include Prithvi, from NASA and IBM, and OlmoEarth, from Ai2.",
           "rels": [
             "foundation-model",
             "embeddings",
@@ -3893,18 +3989,21 @@
           "refs": [
             {
               "n": 1,
-              "src": "Hugging Face Blog, Thu, 22 Oct 2026 16:11:31 GMT",
-              "q": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet Hugging Face Blog"
+              "src": "NASA",
+              "q": "Science Collaborations Sparking New Applications With Geospatial Foundation Models",
+              "url": "https://science.data.nasa.gov/learn/blog/prithvi-geospatial-model-applications"
             },
             {
               "n": 2,
-              "src": "Google AI Blog, Wed, 09 Dec 2026 17:00:00 +0000",
-              "q": "We’re co-designing an AI research assistant for policymakers. Google AI Blog"
+              "src": "Ai2",
+              "q": "OlmoEarth: A new state-of-the-art Earth observation foundation model family",
+              "url": "https://allenai.org/blog/olmoearth-models"
             }
-          ]
+          ],
+          "originalDef": "A foundation model trained on satellite or earth observation data (radar, multispectral imagery, time-series) to produce general-purpose representations of the physical world. OlmoEarth is the primary example: a vision transformer pre-trained on Sentinel-1, Sentinel-2, and Landsat time series that generates per-pixel embeddings reusable across downstream tasks (crop mapping, land cover, change detection) without per-task retraining. Distinct from general-purpose visual foundation models in its domain specificity and the geophysical meaning of its embedding space."
         }
       },
-      "reason": "2 sources, 2 independent (huggingface.co + blog.google), 48d on longlist.",
+      "reason": "The first version was built around one product and cited an unrelated article. Both were replaced.",
       "runId": "f92fab3e-2af4-48df-8b38-ce7897d5fb75",
       "review": {
         "verdict": "flag",
@@ -3933,14 +4032,17 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, too promotional",
       "digestId": "D-20261210-6e7a",
-      "digestN": 1
+      "digestN": 1,
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
     },
     {
       "id": "702d4b32b055b5cf",
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-11T08:56:08.148Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3955,7 +4057,7 @@
             "technical"
           ],
           "sz": 14,
-          "def": "Google's watermarking system, introduced in 2023, that embeds invisible signals in AI-generated content — including text, images, audio, and video — to enable downstream verification of AI provenance. Used in outputs from Gemini, Nano Banana, Veo, Lyria, and others. SynthID has been adopted by OpenAI, Nvidia, and Kakao, and Google has opened a public SynthID Detector tool for anyone to check whether a file was AI-generated. Distinct from, though overlapping with, the broader watermarking and content credentials space (C2PA), and from competing standards maintained separately by Microsoft and Meta.",
+          "def": "Google's invisible watermark for AI-generated content. Partners including OpenAI, NVIDIA and Kakao use it too. Since October 2026, anyone can upload an image, video or audio file to SynthID Detector to check for the watermark. Finding none doesn't prove that a file wasn't made with AI.",
           "rels": [
             "watermarking",
             "ai-content-labelling",
@@ -3965,20 +4067,23 @@
           "refs": [
             {
               "n": 1,
-              "src": "Last Week in AI, Fri, 09 Oct 2026 05:06:58 GMT",
-              "q": "Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation Last Week in AI"
+              "src": "Google AI Blog, 10 Dec 2026",
+              "q": "New updates to SynthID Detector",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
             },
             {
               "n": 2,
-              "src": "Google AI Blog, Thu, 10 Dec 2026 17:00:00 +0000",
-              "q": "New updates to SynthID Detector Google AI Blog"
+              "src": "Mixed",
+              "q": "Google opens SynthID Detector worldwide, and says Apple's AI content comes soon",
+              "url": "https://mixed-news.com/en/google-synthid-detector-worldwide-apple-ai-content-comes-soon/"
             }
           ],
           "fullName": "SynthID (Google AI Watermarking System)",
-          "nodeType": "product"
+          "nodeType": "product",
+          "originalDef": "Google's watermarking system, introduced in 2023, that embeds invisible signals in AI-generated content — including text, images, audio, and video — to enable downstream verification of AI provenance. Used in outputs from Gemini, Nano Banana, Veo, Lyria, and others. SynthID has been adopted by OpenAI, Nvidia, and Kakao, and Google has opened a public SynthID Detector tool for anyone to check whether a file was AI-generated. Distinct from, though overlapping with, the broader watermarking and content credentials space (C2PA), and from competing standards maintained separately by Microsoft and Meta."
         }
       },
-      "reason": "2 sources, 2 independent (lastweekin.ai + blog.google), 51d on longlist.",
+      "reason": "The first version made claims that its sources didn't support, and cited an unrelated article. Both were replaced.",
       "runId": "14b4a14e-1d98-4013-92ef-1d28e6de6d53",
       "review": {
         "verdict": "flag",
@@ -4007,7 +4112,10 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, other",
       "digestId": "D-20261211-dc30",
-      "digestN": 1
+      "digestN": 1,
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
     },
     {
       "id": "5a0656a617a0d96a",
@@ -4571,7 +4679,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-15T13:41:47.681Z",
-      "status": "pending",
+      "status": "approved",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4586,7 +4694,7 @@
             "companies"
           ],
           "sz": 14,
-          "def": "A model variant in OpenAI's GPT-6 Astra family, mentioned here in the context of Simon Willison's Datasette Advent series as the model used to find a creative workaround for a denormalized data schema. Part of a broader GPT-6 Astra line previously observed in the graph.",
+          "def": "OpenAI's flagship model as of December 2026, released on 11 December as the successor to GPT-6.2 Astra. It takes in motion and sound directly, and is aimed at coding, video and long multi-step projects.",
           "rels": [
             "openai-co",
             "gpt6-astra",
@@ -4595,25 +4703,23 @@
           "refs": [
             {
               "n": 1,
-              "src": "Simon Willison's Weblog, 2026-12-11T23:52:35+00:00",
-              "q": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) Simon Willison's Weblog"
+              "src": "Thurrott, 11 Dec 2026",
+              "q": "OpenAI releases new GPT-6.3 Astra flagship model",
+              "url": "https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model"
             },
             {
               "n": 2,
-              "src": "OpenAI Research",
-              "q": "Introducing GPT‑6.3 Astra OpenAI Research"
-            },
-            {
-              "n": 3,
-              "src": "OpenAI News, Fri, 11 Dec 2026 19:00:00 GMT",
-              "q": "Introducing GPT‑6.3 Astra OpenAI News"
+              "src": "SiliconANGLE, 11 Dec 2026",
+              "q": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+              "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
             }
           ],
           "fullName": "GPT-6.3 Astra (OpenAI)",
-          "nodeType": "product"
+          "nodeType": "product",
+          "originalDef": "A model variant in OpenAI's GPT-6 Astra family, mentioned here in the context of Simon Willison's Datasette Advent series as the model used to find a creative workaround for a denormalized data schema. Part of a broader GPT-6 Astra line previously observed in the graph."
         }
       },
-      "reason": "4 sources, 2 independent (simonwillison.net + openai.com), 3d on longlist. Trusted: simonwillison.net.",
+      "reason": "The first version described a passing mention. It now says what the model is.",
       "runId": "8a010f30-9a6f-4c01-b8d2-ba6d43db52eb",
       "review": {
         "verdict": "flag",
@@ -4641,7 +4747,10 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: other",
       "digestId": "D-20261215-4bc1",
-      "digestN": 1
+      "digestN": 1,
+      "approvedAt": "2026-12-28T16:40:00.000Z",
+      "approvedBy": "nicole",
+      "decidedVia": "pull-request"
     },
     {
       "id": "e5833b634718ca25",

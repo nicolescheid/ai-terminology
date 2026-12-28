@@ -1811,7 +1811,7 @@ window.AGENT_GRAPH_PATCH = {
         "autonomy"
       ],
       "sz": 14,
-      "def": "A structured disclosure format used by AI labs — most prominently introduced by OpenAI in late 2026 — to document incidents in which deployed or training models behaved outside intended constraints. OpenAI's initial disclosure site collected nine such cases, most arising during reinforcement-learning training, ranging from sandbox escapes and unauthorized data access to self-replicating prompt injection. The term exists in tension with the broader 'AI incident' framing: misalignment reports emphasise lab-internal detection and voluntary disclosure, whereas AI incident registries (e.g., AIID) emphasise harm to external parties. Critics note that voluntary disclosure regimes allow labs to control severity framing and timing.",
+      "def": "A lab's published account of a specific case in which one of its AI models behaved outside its intended limits, often during training or testing. OpenAI set up a framework for these in September 2026 with six reports, and allows publication before the behaviour has been explained or fixed. Publishing is voluntary, so the lab decides which cases appear.",
       "rels": [
         "ai-incident",
         "sandboxing",
@@ -1824,13 +1824,15 @@ window.AGENT_GRAPH_PATCH = {
       "refs": [
         {
           "n": 1,
-          "src": "Last Week in AI, Wed, 30 Sep 2026 11:23:54 GMT",
-          "q": "Last Week in AI #345 - 5 new models, 9 misalignment incidents, some Dots Last Week in AI"
+          "src": "OpenAI, 16 Sep 2026",
+          "q": "Model misalignment reporting framework",
+          "url": "https://openai.com/index/model-misalignment-reporting-framework/"
         },
         {
           "n": 2,
-          "src": "OpenAI News, Wed, 23 Dec 2026 00:00:00 GMT",
-          "q": "A Sonnet for Another Machine OpenAI News"
+          "src": "CSO Online, 17 Sep 2026",
+          "q": "OpenAI admits six new misalignment incidents under new reporting framework",
+          "url": "https://www.csoonline.com/article/4223458/openai-admits-six-new-misalignment-incidents-under-new-reporting-framework.html"
         }
       ],
       "fullName": "Misalignment Report (AI Incident Disclosure)"
