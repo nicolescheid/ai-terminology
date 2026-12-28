@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-27T21:53:26.005Z",
-  "reviewCursor": 404,
+  "lastRunAt": "2026-12-28T15:42:11.826Z",
+  "reviewCursor": 414,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -2077,6 +2077,42 @@
       "title": "Updating Claude’s constitution",
       "publishedAt": null,
       "seenAt": "2026-12-27T21:53:26.005Z"
+    },
+    "aeb6ccc70b9b6bc6": {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "seenAt": "2026-12-28T15:42:11.826Z"
+    },
+    "7bf8937b38a7eda9": {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "seenAt": "2026-12-28T15:42:11.826Z"
+    },
+    "270dfadaef7e7a14": {
+      "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "title": "2026.51: Widgets and Workbenches",
+      "publishedAt": "Fri, 18 Dec 2026 18:00:00 +0000",
+      "seenAt": "2026-12-28T15:42:11.826Z"
+    },
+    "2bce7c1a02278a90": {
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-28T15:42:11.826Z"
+    },
+    "15b7a4e9afcab762": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "publishedAt": "2026-12-28T10:13:10-05:00",
+      "seenAt": "2026-12-28T15:42:11.826Z"
+    },
+    "c131aa7ec72dd660": {
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings",
+      "publishedAt": "2026-12-27T11:54:04+00:00",
+      "seenAt": "2026-12-28T15:42:11.826Z"
     }
   },
   "nodeReviews": {
@@ -2961,24 +2997,24 @@
       "reason": "No source material addresses structured output. The existing definition is accurate."
     },
     "system-prompt": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
       "status": "keep",
-      "reason": "No source material addresses system prompts. Definition remains accurate and well-formed."
+      "reason": "No source excerpt addresses system prompts or related instruction-following mechanics. The current definition remains accurate."
     },
     "systems-thinking": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
       "status": "keep",
-      "reason": "No source material addresses systems thinking. Definition remains accurate."
+      "reason": "No source excerpt addresses systems thinking as a concept. The current definition remains accurate."
     },
     "task": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
       "status": "keep",
-      "reason": "No source material addresses the concept of AI tasks. Definition remains accurate."
+      "reason": "No source excerpt materially updates the definition of task as a discrete unit of work in agentic AI contexts. The current definition remains accurate."
     },
     "task-decomposition": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
       "status": "keep",
-      "reason": "No source material addresses task decomposition. Definition remains accurate."
+      "reason": "No source excerpt addresses task decomposition as a technical concept. The current definition remains accurate."
     },
     "the-ai": {
       "lastReviewedAt": "2026-05-16T19:02:56.992Z",
@@ -3849,6 +3885,36 @@
       "lastReviewedAt": "2026-12-27T21:53:26.005Z",
       "status": "keep",
       "reason": "No source material addresses Reid Hoffman's superagency concept. The existing definition is accurate."
+    },
+    "superintelligence": {
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
+      "status": "keep",
+      "reason": "No source excerpt addresses superintelligence, its definitions, or any new policy or research developments that would require changing the current definition."
+    },
+    "sycophancy": {
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
+      "status": "keep",
+      "reason": "No source excerpt discusses sycophancy or related model behavior issues. The existing definition accurately captures the phenomenon and its notable GPT-4o incident."
+    },
+    "synthetic-data": {
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
+      "status": "keep",
+      "reason": "No source excerpt addresses synthetic data generation or model collapse. The current definition remains accurate."
+    },
+    "system-card": {
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
+      "status": "keep",
+      "reason": "No source excerpt discusses system cards or model documentation practices. The current definition remains accurate."
+    },
+    "systemic-risk": {
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
+      "status": "keep",
+      "reason": "No source excerpt addresses the EU AI Act's systemic risk tier or compute-based thresholds. The current definition remains accurate."
+    },
+    "temperature": {
+      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
+      "status": "keep",
+      "reason": "No source excerpt addresses temperature as a sampling parameter. The current definition remains accurate."
     }
   }
 }

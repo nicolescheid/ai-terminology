@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T15:41:19.270Z",
-    "pendingCount": 7,
-    "approvedCount": 2,
-    "appliedCount": 57,
+    "generatedAt": "2026-12-28T15:44:25.747Z",
+    "pendingCount": 9,
+    "approvedCount": 0,
+    "appliedCount": 59,
     "rejectedCount": 11,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
   },
@@ -2993,7 +2993,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-10-27T23:25:15.781Z",
-      "status": "approved",
+      "status": "applied",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -3065,7 +3065,8 @@
       "digestN": 1,
       "approvedAt": "2026-12-28T15:38:37.129Z",
       "approvedBy": "nicole",
-      "decidedVia": "email-reply"
+      "decidedVia": "email-reply",
+      "appliedAt": "2026-12-28T15:44:25.747Z"
     },
     {
       "id": "8a3a15bbb1c44e4d",
@@ -4647,7 +4648,7 @@
       "action": "promote_to_graph",
       "gate": "propose",
       "proposedAt": "2026-12-27T21:55:44.466Z",
-      "status": "approved",
+      "status": "applied",
       "source": "promote-eligibility-scan",
       "target": {
         "kind": "longlist_entry",
@@ -4719,7 +4720,8 @@
       "digestN": 1,
       "approvedAt": "2026-12-28T15:40:40.971Z",
       "approvedBy": "nicole",
-      "decidedVia": "email-link"
+      "decidedVia": "email-link",
+      "appliedAt": "2026-12-28T15:44:25.747Z"
     },
     {
       "id": "81497a3126b8d81b",
@@ -4881,6 +4883,155 @@
       "rejectedBy": "nicole",
       "decidedVia": "email-reply",
       "rejectionReason": "Neither source uses the term, and llm-steganography covers it."
+    },
+    {
+      "id": "236c608dc9f76742",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-28T15:44:12.852Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "vals-index"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "vals-index",
+          "label": "Vals Index",
+          "clusters": [
+            "models",
+            "business"
+          ],
+          "sz": 14,
+          "def": "A benchmark index measuring large language model performance across critical economic sectors including finance, coding, legal, and tax work. Introduced as a cross-domain capability ranking distinguishing frontier models by their practical professional utility rather than academic task performance alone. Google claims Gemini 4 Argon ranks #1 on this index at launch.",
+          "rels": [
+            "evals",
+            "frontier-model",
+            "benchmark-gaming",
+            "llm"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "Google AI Blog, Tue, 13 Oct 2026 16:00:00 +0000",
+              "q": "Gemini 4 Argon: Built to solve your hardest problems Google AI Blog"
+            },
+            {
+              "n": 2,
+              "src": "OpenAI News, Tue, 22 Dec 2026 19:00:00 GMT",
+              "q": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra OpenAI News"
+            }
+          ],
+          "fullName": "Vals Index (Frontier Model Economic Sector Benchmark)"
+        }
+      },
+      "reason": "2 sources, 2 independent (blog.google + openai.com), 72d on longlist.",
+      "runId": "4b3a9307-cbfb-4d43-bbba-993f5cd4ab36",
+      "review": {
+        "verdict": "flag",
+        "summary": "Only the Google excerpt uses 'Vals Index'; the visible OpenAI excerpt never mentions it (it cites an internal investment-banking eval), so there is just one supporting source. The definition also adds an unsupported 'introduced as…professional utility rather than academic' framing and a launch-day Gemini #1 claim that is vendor-promotional and will date quickly.",
+        "sources_support": "partially_supports",
+        "duplicate_of": "",
+        "nearest_node_id": "gemini-4-argon",
+        "nearest_relation": "related (model claimed #1 on index)",
+        "is_fad": false,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "sources_do_not_support",
+          "too_promotional",
+          "stale_or_dated"
+        ],
+        "nearest": {
+          "id": "gemini-4-argon",
+          "label": "Gemini 4 Argon",
+          "relation": "related (model claimed #1 on index)"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-28T15:44:18.315Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "contested cluster (§10: frontier model)",
+      "digestId": "D-20261228-5f82",
+      "digestN": 1
+    },
+    {
+      "id": "4dc1404b9fc798ce",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-28T15:44:12.852Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "claude-fable-52"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "claude-fable-52",
+          "label": "Claude Fable 5.2",
+          "clusters": [
+            "models",
+            "companies"
+          ],
+          "sz": 14,
+          "def": "An Anthropic flagship model referenced in competitive benchmarking against GPT-6.3 Astra on Terminal-Bench 4.1. Noted by Artificial Analysis as scoring approximately one point ahead of GPT-6.3 Astra Max, but at a substantially higher token cost — approximately 230,000 more output tokens per task. Successor to Claude Fable 5.1.",
+          "rels": [
+            "claude-fable-51",
+            "anthropic-co",
+            "frontier-model",
+            "benchmark-gaming",
+            "tokenmaxxing"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "Simon Willison's Weblog, 2026-12-11T22:30:41+00:00",
+              "q": "GPT-6.3 Astra Simon Willison's Weblog"
+            },
+            {
+              "n": 2,
+              "src": "OpenAI News, Tue, 22 Dec 2026 19:00:00 GMT",
+              "q": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra OpenAI News"
+            }
+          ],
+          "fullName": "Claude Fable 5.2 (Anthropic)",
+          "nodeType": "product"
+        }
+      },
+      "reason": "2 sources, 2 independent (simonwillison.net + openai.com), 15d on longlist. Trusted: simonwillison.net.",
+      "runId": "4b3a9307-cbfb-4d43-bbba-993f5cd4ab36",
+      "review": {
+        "verdict": "flag",
+        "summary": "Both sources mention Claude Fable 5.2, but 'successor to Claude Fable 5.1' and 'flagship' appear in neither, and the one-point lead belongs to Fable 5.2 Max, not the base model. The definition is also built entirely from an OpenAI launch's benchmark numbers, which will date quickly and describe the model only through a competitor's lens.",
+        "sources_support": "partially_supports",
+        "duplicate_of": "",
+        "nearest_node_id": "claude",
+        "nearest_relation": "specific model within family",
+        "is_fad": false,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "sources_do_not_support",
+          "stale_or_dated"
+        ],
+        "nearest": {
+          "id": "claude",
+          "label": "Claude",
+          "relation": "specific model within family"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-28T15:44:25.697Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: sources do not support, stale or dated",
+      "digestId": "D-20261228-5f82",
+      "digestN": 2
     }
   ],
   "usedLinks": {

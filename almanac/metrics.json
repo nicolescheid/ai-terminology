@@ -1,23 +1,95 @@
 {
-  "generatedAt": "2026-12-27T21:56:03.635Z",
+  "generatedAt": "2026-12-28T15:44:25.866Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
-    "articlesRead": 346,
-    "daysRunning": 245,
-    "longlistSize": 325,
-    "graphSize": 454
+    "articlesRead": 352,
+    "daysRunning": 246,
+    "longlistSize": 333,
+    "graphSize": 456
   },
   "thisWeek": {
-    "articlesFetched": 12,
-    "longlistAdded": 27,
-    "sourcesAdded": 4,
-    "promotionsToGraph": 0,
-    "proposalsQueued": 3,
+    "articlesFetched": 18,
+    "longlistAdded": 37,
+    "sourcesAdded": 9,
+    "promotionsToGraph": 2,
+    "proposalsQueued": 5,
     "auditFlags": 0,
-    "notesAdded": 8
+    "notesAdded": 9
   },
   "almostThere": [
+    {
+      "id": "gpt6-sol",
+      "label": "GPT-6 Sol",
+      "fullName": "GPT-6 Sol (OpenAI)",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 69,
+      "domains": [
+        "lastweekin.ai",
+        "simonwillison.net"
+      ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
+    {
+      "id": "ai-welfare",
+      "label": "AI Welfare",
+      "fullName": null,
+      "clusters": [
+        "critical",
+        "human"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 61,
+      "domains": [
+        "theverge.com",
+        "openai.com"
+      ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
+    {
+      "id": "violence-fixation-intervention",
+      "label": "Violence-Fixation Intervention",
+      "fullName": null,
+      "clusters": [
+        "safety",
+        "human"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 18,
+      "domains": [
+        "openai.com",
+        "theverge.com"
+      ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
+    {
+      "id": "behavioral-pattern-monitoring",
+      "label": "Behavioral Pattern Monitoring",
+      "fullName": null,
+      "clusters": [
+        "safety",
+        "context"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 18,
+      "domains": [
+        "openai.com",
+        "theverge.com"
+      ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
     {
       "id": "moonshot-org",
       "label": "Moonshot",
@@ -28,7 +100,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 17,
+      "daysOnLonglist": 18,
       "domains": [
         "openai.com",
         "theverge.com"
@@ -46,10 +118,28 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 17,
+      "daysOnLonglist": 18,
       "domains": [
         "openai.com",
         "huggingface.co"
+      ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
+    {
+      "id": "invented-language-concealment",
+      "label": "Invented-Language Concealment",
+      "fullName": null,
+      "clusters": [
+        "safety",
+        "technical"
+      ],
+      "sourceCount": 2,
+      "independentSources": 2,
+      "daysOnLonglist": 18,
+      "domains": [
+        "simonwillison.net",
+        "openai.com"
       ],
       "gapCount": 0,
       "gap": "meets credibility bar"
@@ -98,94 +188,9 @@
       ],
       "sourceCount": 7,
       "independentSources": 1,
-      "daysOnLonglist": 68,
+      "daysOnLonglist": 69,
       "domains": [
         "simonwillison.net"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "audio-state-sync",
-      "label": "Audio-Based State Synchronization",
-      "fullName": "Audio-Based Game State Synchronization (Multiplayer via Sound)",
-      "clusters": [
-        "technical",
-        "tools"
-      ],
-      "sourceCount": 4,
-      "independentSources": 1,
-      "daysOnLonglist": 68,
-      "domains": [
-        "simonwillison.net"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "claude-fable-51",
-      "label": "Claude Fable 5.1",
-      "fullName": "Claude Fable 5.1 (Anthropic)",
-      "clusters": [
-        "models",
-        "companies"
-      ],
-      "sourceCount": 4,
-      "independentSources": 1,
-      "daysOnLonglist": 65,
-      "domains": [
-        "simonwillison.net"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "societal-resilience",
-      "label": "Societal Resilience",
-      "fullName": "Societal Resilience (AI Risk Governance)",
-      "clusters": [
-        "safety",
-        "critical"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 212,
-      "domains": [
-        "normaltech.ai"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "apple-homeview",
-      "label": "Apple HomeView",
-      "fullName": null,
-      "clusters": [
-        "companies",
-        "landscape"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 72,
-      "domains": [
-        "stratechery.com"
-      ],
-      "gapCount": 1,
-      "gap": "needs 1 more independent source"
-    },
-    {
-      "id": "torchneuron",
-      "label": "TorchNeuron",
-      "fullName": "TorchNeuron (AWS/PyTorch Neuron Backend)",
-      "clusters": [
-        "technical",
-        "tools"
-      ],
-      "sourceCount": 3,
-      "independentSources": 1,
-      "daysOnLonglist": 68,
-      "domains": [
-        "huggingface.co"
       ],
       "gapCount": 1,
       "gap": "needs 1 more independent source"
@@ -195,30 +200,30 @@
     "byDomain": [
       {
         "domain": "openai.com",
-        "count": 78
+        "count": 79
       },
       {
         "domain": "simonwillison.net",
-        "count": 57
+        "count": 58
       },
       {
         "domain": "stratechery.com",
-        "count": 44
+        "count": 45
       },
       {
         "domain": "huggingface.co",
-        "count": 36
+        "count": 37
       },
       {
         "domain": "blog.google",
-        "count": 35
-      },
-      {
-        "domain": "anthropic.com",
-        "count": 29
+        "count": 36
       },
       {
         "domain": "theverge.com",
+        "count": 30
+      },
+      {
+        "domain": "anthropic.com",
         "count": 29
       },
       {
@@ -338,43 +343,43 @@
         "id": "technical",
         "label": "Technical",
         "hex": "#D0D040",
-        "count": 129
-      },
-      {
-        "id": "models",
-        "label": "Models",
-        "hex": "#FFB060",
-        "count": 71
+        "count": 133
       },
       {
         "id": "agentic",
         "label": "Agentic Systems",
         "hex": "#FF9040",
-        "count": 70
+        "count": 74
+      },
+      {
+        "id": "models",
+        "label": "Models",
+        "hex": "#FFB060",
+        "count": 73
       },
       {
         "id": "safety",
         "label": "Safety",
         "hex": "#FF6090",
-        "count": 68
+        "count": 67
       },
       {
         "id": "tools",
         "label": "Tools & Platforms",
         "hex": "#70C8F8",
-        "count": 61
+        "count": 63
       },
       {
         "id": "critical",
         "label": "Critical / Hype",
         "hex": "#FF5555",
-        "count": 41
+        "count": 42
       },
       {
         "id": "work",
         "label": "Work & Output",
         "hex": "#E8A838",
-        "count": 38
+        "count": 39
       },
       {
         "id": "business",
@@ -386,7 +391,7 @@
         "id": "landscape",
         "label": "Model Landscape",
         "hex": "#D0A050",
-        "count": 35
+        "count": 37
       },
       {
         "id": "human",
@@ -398,19 +403,19 @@
         "id": "companies",
         "label": "Companies",
         "hex": "#9090A8",
-        "count": 24
+        "count": 23
       },
       {
         "id": "security",
         "label": "AI Security",
         "hex": "#E05050",
-        "count": 18
+        "count": 20
       },
       {
         "id": "autonomy",
         "label": "Autonomy Spectrum",
         "hex": "#58B8E8",
-        "count": 6
+        "count": 5
       },
       {
         "id": "context",
@@ -425,41 +430,41 @@
         "count": 3
       },
       {
-        "id": "core",
-        "label": "Core",
-        "hex": "#C070FF",
-        "count": 1
-      },
-      {
         "id": "evolved",
         "label": "Evolved",
         "hex": "#5090FF",
+        "count": 2
+      },
+      {
+        "id": "core",
+        "label": "Core",
+        "hex": "#C070FF",
         "count": 1
       }
     ]
   },
   "velocity": {
-    "humanGated": 57,
+    "humanGated": 59,
     "autonomous": 0,
     "note": "All graph promotions and substantive edits are currently human-gated. Lexi proposes; Nicole approves."
   },
   "proposalsByStatus": {
-    "pending": 17,
+    "pending": 9,
     "approved": 0,
-    "applied": 57,
-    "rejected": 3
+    "applied": 59,
+    "rejected": 11
   },
   "decisionsByCluster": {
     "technical": {
       "approved": 18,
-      "rejected": 2
+      "rejected": 3
     },
     "agentic": {
       "approved": 17,
       "rejected": 1
     },
     "autonomy": {
-      "approved": 1,
+      "approved": 2,
       "rejected": 0
     },
     "tools": {
@@ -475,16 +480,16 @@
       "rejected": 0
     },
     "safety": {
-      "approved": 7,
-      "rejected": 1
+      "approved": 8,
+      "rejected": 4
     },
     "companies": {
-      "approved": 11,
-      "rejected": 0
+      "approved": 12,
+      "rejected": 1
     },
     "models": {
-      "approved": 12,
-      "rejected": 0
+      "approved": 13,
+      "rejected": 1
     },
     "business": {
       "approved": 8,
@@ -496,7 +501,7 @@
     },
     "critical": {
       "approved": 7,
-      "rejected": 0
+      "rejected": 1
     },
     "landscape": {
       "approved": 7,
@@ -504,7 +509,11 @@
     },
     "human": {
       "approved": 2,
-      "rejected": 0
+      "rejected": 2
+    },
+    "context": {
+      "approved": 0,
+      "rejected": 1
     }
   },
   "audit": {

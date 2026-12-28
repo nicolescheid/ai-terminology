@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T21:53:26.005Z",
-    "unreadCount": 70,
-    "totalCount": 70,
+    "generatedAt": "2026-12-28T15:42:11.826Z",
+    "unreadCount": 71,
+    "totalCount": 71,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -1216,6 +1216,23 @@
       ],
       "novelTermsInArticle": 4,
       "flaggedAt": "2026-12-27T21:53:26.005Z",
+      "status": "unread"
+    },
+    {
+      "id": "2bce7c1a02278a90",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "Hugging Face blog post describing the Qwen4-35B-A3B-pi-adapted harness adapter: a LoRA trained with GRPO across multiple reasoning effort levels for agentic coding benchmarks. The post surveys multi-effort RL training techniques (MOPD, CISPO, GSPO, ORBIT) and token-efficiency reward designs from across the literature (Nibbling, MiniMax-M4, DeepSeek-V4.1-Flash, Kimi K3, Nemotron, etc.), making it a dense technical survey of post-training scaling for effort-aware reasoning models.",
+      "priority": 2,
+      "reason": "A rare piece that is simultaneously a primary technical report and a dense comparative survey: it maps the design space of effort-aware RL training across at least eight independent systems, naming the reward shaping, distillation, and effort-conditioning choices each makes. Worth reading for anyone tracking how post-training pipelines are evolving toward multi-effort reasoning models.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "novelTermsInArticle": 4,
+      "flaggedAt": "2026-12-28T15:42:11.826Z",
       "status": "unread"
     }
   ]

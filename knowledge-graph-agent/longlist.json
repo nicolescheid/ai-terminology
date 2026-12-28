@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T21:53:26.005Z",
-    "entryCount": 423,
+    "generatedAt": "2026-12-28T15:42:11.826Z",
+    "entryCount": 433,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -1543,12 +1543,20 @@
           "sourceLabel": "Stratechery",
           "publishedAt": "Mon, 26 Oct 2026 10:00:00 +0000",
           "firstSeen": "2026-10-26T22:18:30.604Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "domain": "blog.google",
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
         }
       ],
-      "sourceCount": 5,
+      "sourceCount": 6,
       "independentSourceCount": 5,
       "dateFirstSeen": "2026-05-09T07:44:17.196Z",
-      "dateLastSeen": "2026-10-26T22:18:30.604Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
       "sz": 14,
       "fullName": "AI Mode (Google Search)",
       "nodeType": "product",
@@ -6120,7 +6128,10 @@
       "sz": 14,
       "fullName": "GPT-6.1 Sol (OpenAI)",
       "nodeType": "product",
-      "proposalReason": "New named model in the GPT-6 family; worth tracking as a distinct product node alongside the broader GPT-6 tier."
+      "proposalReason": "New named model in the GPT-6 family; worth tracking as a distinct product node alongside the broader GPT-6 tier.",
+      "status": "promoted",
+      "promotedAt": "2026-12-28T15:44:25.747Z",
+      "promotedToGraphNodeId": "gpt61-sol"
     },
     {
       "id": "automationbench",
@@ -6343,12 +6354,20 @@
           "sourceLabel": "Google AI Blog",
           "publishedAt": "Tue, 13 Oct 2026 16:00:00 +0000",
           "firstSeen": "2026-10-16T20:31:05.113Z"
+        },
+        {
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "domain": "openai.com",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-10-16T20:31:05.113Z",
-      "dateLastSeen": "2026-10-16T20:31:05.113Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
       "sz": 14,
       "fullName": "Vals Index (Frontier Model Economic Sector Benchmark)",
       "proposalReason": "A new named benchmark index with cross-sector economic framing — worth tracking as a potential rival to MMLU-style benchmarks for enterprise positioning."
@@ -7231,7 +7250,10 @@
       "dateLastSeen": "2026-12-27T21:53:26.005Z",
       "sz": 14,
       "fullName": "Misalignment Report (AI Incident Disclosure)",
-      "proposalReason": "A new formalized disclosure category from a major lab is worth tracking — it will shape how the industry accounts for model misbehavior going forward."
+      "proposalReason": "A new formalized disclosure category from a major lab is worth tracking — it will shape how the industry accounts for model misbehavior going forward.",
+      "status": "promoted",
+      "promotedAt": "2026-12-28T15:44:25.747Z",
+      "promotedToGraphNodeId": "misalignment-report"
     },
     {
       "id": "scope-authorization-failure",
@@ -14464,12 +14486,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-11T22:30:41+00:00",
           "firstSeen": "2026-12-13T08:56:55.884Z"
+        },
+        {
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "domain": "openai.com",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
         }
       ],
-      "sourceCount": 4,
+      "sourceCount": 5,
       "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-12T09:10:06.151Z",
-      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
       "sz": 14,
       "fullName": "GPT-6.3 Astra (OpenAI)",
       "nodeType": "product",
@@ -14656,12 +14686,20 @@
           "sourceLabel": "Google AI Blog",
           "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
           "firstSeen": "2026-12-13T07:19:15.326Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "domain": "blog.google",
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-13T07:19:15.326Z",
-      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
       "sz": 14,
       "fullName": "Gemini 4 Live (Google DeepMind)",
       "nodeType": "product",
@@ -15242,12 +15280,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-11T22:30:41+00:00",
           "firstSeen": "2026-12-13T08:56:55.884Z"
+        },
+        {
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "domain": "openai.com",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-13T08:56:55.884Z",
-      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
       "sz": 14,
       "fullName": "Claude Fable 5.2 (Anthropic)",
       "nodeType": "product",
@@ -16214,6 +16260,339 @@
       "sz": 14,
       "fullName": "Multi-Agent Collaboration Norms (Claude's Constitution v2)",
       "proposalReason": "Anthropic's first explicit normative framework for multi-agent AI behavior in a training-defining document — a primary source for anyone tracking how labs are approaching agentic safety governance."
+    },
+    {
+      "id": "skydive-openai",
+      "label": "Skydive",
+      "workingDef": "OpenAI's voice-activated computer-use interface, described in this article as 'impressive but less important than it seems' — a product enabling voice-driven agentic interaction with computers. First sighted here as a named product release; distinct from the existing computer-use capability node.",
+      "clusters": [
+        "tools",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "computer-use",
+        "voice-ai",
+        "agentic-era"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+          "domain": "stratechery.com",
+          "title": "2026.51: Widgets and Workbenches",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 18 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "Skydive (OpenAI)",
+      "nodeType": "product",
+      "proposalReason": "NEW product entry — Skydive appears as a distinct named OpenAI product launch worth tracking."
+    },
+    {
+      "id": "claude-widgets",
+      "label": "Claude Widgets",
+      "workingDef": "Anthropic's on-demand, customized, and interactive widgets for iOS and macOS Home Screens, released alongside Claude. Described by Thompson as strategically more impressive than Skydive and 'an embarrassment for Apple.' Represents a device-surface expansion play distinct from Claude's conversational or coding interfaces.",
+      "clusters": [
+        "tools",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "claude",
+        "micro-app",
+        "agentic-era",
+        "computer-use"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+          "domain": "stratechery.com",
+          "title": "2026.51: Widgets and Workbenches",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 18 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "Claude Widgets (Anthropic)",
+      "nodeType": "product",
+      "proposalReason": "NEW product entry — Claude Widgets is a named Anthropic release with strategic significance in the 'one AI, many devices' paradigm shift Thompson frames."
+    },
+    {
+      "id": "one-ai-many-devices",
+      "label": "One AI, Many Devices",
+      "workingDef": "Ben Thompson's framing of an emerging computing paradigm in which a single personal AI is the constant — omnipresent across all of a user's devices — rather than a single device (the phone) being the constant with many apps. Contrasted with the prior 'one device, many apps' paradigm. A periodization claim that parallels but extends the agentic-era framing to the hardware/surface layer.",
+      "clusters": [
+        "agentic",
+        "evolved"
+      ],
+      "suggestedRels": [
+        "agentic-era",
+        "ambient-agents",
+        "agentic-web",
+        "personal-software"
+      ],
+      "sources": [
+        {
+          "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+          "domain": "stratechery.com",
+          "title": "2026.51: Widgets and Workbenches",
+          "sourceLabel": "Stratechery",
+          "publishedAt": "Fri, 18 Dec 2026 18:00:00 +0000",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "One AI, Many Devices (Computing Paradigm)",
+      "proposalReason": "NEW concept entry — a potentially durable framing of a paradigm shift worth tracking as it accumulates additional sources."
+    },
+    {
+      "id": "multi-teacher-opd",
+      "label": "Multi-Teacher On-Policy Distillation",
+      "workingDef": "A post-training technique in which a student model learns from multiple specialist teacher models — typically one per domain or reasoning effort level — via on-policy distillation rather than behavioural cloning from a fixed dataset. Used in systems such as Nibbling/Inkling, MiniMax-M4, Kimi K3, DeepSeek-V4.1-Flash, and ORBIT to combine the strengths of effort-specialist teachers while training a single model that spans multiple effort levels. Distinct from standard knowledge distillation in that the student generates its own rollouts, and from single-teacher OPD in that teacher weighting and routing must handle heterogeneous effort or domain signals.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "suggestedRels": [
+        "distillation",
+        "on-policy-distillation",
+        "grpo",
+        "post-training-scaling",
+        "effort-control"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "domain": "huggingface.co",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "Multi-Teacher On-Policy Distillation (MOPD)",
+      "proposalReason": "Emerges as a recurring ingredient across at least five independent systems described in this survey, suggesting it is consolidating as a named pattern in post-training pipelines."
+    },
+    {
+      "id": "effort-level-rl-training",
+      "label": "Effort-Level RL Training",
+      "workingDef": "A family of reinforcement learning training regimes that explicitly conditions a model's policy on a discrete or scalar 'reasoning effort' level — such as low / high / xhigh or a scalar budget b ∈ [1,100] — during RL rollouts. The effort signal may appear as a prompt tag, a system-prompt sentence, or a scalar value in the chat template. Approaches include joint training across all levels simultaneously (MiniMax-M4, DeepSeek-V4.1-Flash), sequential specialist training followed by weight averaging (ORBIT), and harness adapter fine-tuning targeting a single level (Hugging Face Qwen4 work). The core challenge — that gains at one effort level may not transfer to others — is a primary motivation for the design variation seen across systems.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "suggestedRels": [
+        "grpo",
+        "rlvr",
+        "effort-control",
+        "adjustable-reasoning-effort",
+        "post-training-scaling",
+        "test-time-compute-scaling"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "domain": "huggingface.co",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "Effort-Level RL Training (Multi-Effort Reinforcement Learning)",
+      "proposalReason": "Directly named and surveyed as the central technical problem of the post; multiple independent systems address it with diverging architectures, suggesting the term names a real research cluster."
+    },
+    {
+      "id": "token-efficiency-reward",
+      "label": "Token Efficiency Reward",
+      "workingDef": "A reward shaping technique used in post-training RL for reasoning models in which the reward function penalises excess output tokens, tool calls, or compute — typically as a function of the effort level targeted. Implementations vary widely: capped linear token penalties with exponential decay (DeepSeek-V4.1-Flash), cost functions that count output tokens, fractional input tokens, and tool time (Nibbling), threshold-triggered penalties above quantiles (MiniMax-M4), and binary rewards with progressively shorter token limits per effort tier (ORBIT). The goal is to train models to 'think like high, spend like low' — matching accuracy at a given effort while reducing token expenditure. Closely related to effort-level RL training but specifically denotes the reward-side design choices.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "grpo",
+        "rlvr",
+        "effort-control",
+        "adjustable-reasoning-effort",
+        "cost",
+        "token",
+        "post-training-scaling"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "domain": "huggingface.co",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "Token Efficiency Reward (Effort-Aware RL Reward Shaping)",
+      "proposalReason": "Surfaced as a distinct design axis across all surveyed systems; the variety of implementations suggests it is an active research frontier worth tracking."
+    },
+    {
+      "id": "harness-adapter",
+      "label": "Harness Adapter",
+      "workingDef": "A small set of model weights — typically trained with LoRA — that is fine-tuned specifically within a named agent harness environment rather than on generic instruction data. Because the adapter is trained inside the harness's prompt templates, tool call formats, and system prompt conventions, it can reduce token usage and tool calls per solved task while improving benchmark scores on harness-specific evaluations. Distinct from generic fine-tuning in that the training distribution is tightly coupled to a particular software scaffold (e.g., the Pi coding agent); consequently, harness adapters may not transfer across harnesses or reasoning effort levels without additional training. The Hugging Face community has begun cataloguing these under a 'harness-adapter' tag on the Hub.",
+      "clusters": [
+        "agentic",
+        "technical"
+      ],
+      "suggestedRels": [
+        "agentic-harness",
+        "harness",
+        "lora",
+        "fine-tuning",
+        "scaffold",
+        "grpo",
+        "agentic-engineering",
+        "coding-agent"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "domain": "huggingface.co",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "Harness Adapter (LoRA Adapter for Agent Harness)",
+      "proposalReason": "A novel product category emerging from the community around agent harnesses; distinct enough from generic LoRA fine-tuning to warrant tracking as the ecosystem matures."
+    },
+    {
+      "id": "export-controls-modernization-act",
+      "label": "Export Controls Modernization Act",
+      "workingDef": "US legislation passed unanimously by Congress in 2026 that bans the sale of Nvidia's most advanced Blackwell chips to China, requires AI companies to implement chip location-verification mechanisms before exporting, mandates Congressional notification when AI chip sales to China are approved, pushes allies to adopt similar controls, and imposes higher penalties for violations. Emerged from concerns about AI chip smuggling and the broader US-China competition over advanced AI hardware.",
+      "clusters": [
+        "landscape",
+        "security"
+      ],
+      "suggestedRels": [
+        "nvidia-co",
+        "ai-training-chip",
+        "ai-accelerator",
+        "compute-threshold",
+        "sovereign-ai"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "domain": "theverge.com",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-28T10:13:10-05:00",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "Export Controls Modernization Act of 2026",
+      "proposalReason": "A new named legislative instrument governing AI chip exports with specific technical requirements (location-verification, allied coordination). Worth tracking as it operationalises compute governance at the trade-law level."
+    },
+    {
+      "id": "chip-location-verification",
+      "label": "Chip Location Verification",
+      "workingDef": "A technical compliance mechanism, referenced in the Export Controls Modernization Act of 2026 and voluntarily adopted by Nvidia for non-US neocloud customers, that verifies the physical location of AI accelerator chips to prevent post-export diversion to restricted parties. Represents an emerging intersection of hardware security and export-control enforcement in the AI supply chain.",
+      "clusters": [
+        "security",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "nvidia-co",
+        "ai-accelerator",
+        "neocloud",
+        "data-residency",
+        "compute-threshold"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "domain": "theverge.com",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-28T10:13:10-05:00",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "fullName": "AI Chip Location Verification (Export Compliance)",
+      "proposalReason": "A specific technical mechanism at the intersection of hardware security and export control — distinct from compute thresholds and data residency, and likely to recur as AI chip governance matures."
+    },
+    {
+      "id": "ai-labor-reconfiguration",
+      "label": "Labor Reconfiguration (AI)",
+      "workingDef": "The anticipated restructuring of labor markets and working conditions driven by AI and large language model deployment, particularly in knowledge-work and software development communities. Ronacher's essay, as referenced here, frames this as a 'complete reconfiguration of labor' and ties it to open source community stakes — distinct from narrower AI layoffs framing in that it foregrounds the structural/values dimension alongside the economic one.",
+      "clusters": [
+        "work",
+        "critical"
+      ],
+      "suggestedRels": [
+        "ai-layoffs",
+        "ai-exposure",
+        "canaries-in-the-coal-mine",
+        "digital-labor",
+        "agentic-engineering"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "domain": "simonwillison.net",
+          "title": "Endings and Beginnings",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-27T11:54:04+00:00",
+          "firstSeen": "2026-12-28T15:42:11.826Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "sz": 14,
+      "proposalReason": "The article surfaces a values-laden framing of AI's labor impact specifically within open source and developer communities — worth tracking as a distinct framing from generic job displacement discourse."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T21:53:26.005Z",
-    "unreadCount": 4,
-    "totalCount": 464,
+    "generatedAt": "2026-12-28T15:42:11.826Z",
+    "unreadCount": 5,
+    "totalCount": 465,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -12164,6 +12164,26 @@
         "source": "definition-review"
       },
       "suggestedAction": "Approve or reject the oldest pending proposals so Lexi can resume queueing new ones."
+    },
+    {
+      "id": "c7d9b125dd132cc1",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2026-12-28T15:42:11.826Z",
+      "runId": "1565348a-442e-4c79-87bf-d1847f568b97",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'Effort-Level RL Training'",
+      "details": "The term 'Effort-Level RL Training' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "effort-level-rl-training",
+        "label": "Effort-Level RL Training",
+        "fullName": "Effort-Level RL Training (Multi-Effort Reinforcement Learning)",
+        "matchedContestedTerm": "responsible AI",
+        "workingDef": "A family of reinforcement learning training regimes that explicitly conditions a model's policy on a discrete or scalar 'reasoning effort' level — such as low / high / xhigh or a scalar budget b ∈ [1,100] — during RL rollouts. The effort signal may appear as a prompt tag, a system-prompt sentence, or a scalar value in the chat template. Approaches include joint training across all levels simultaneously (MiniMax-M4, DeepSeek-V4.1-Flash), sequential specialist training followed by weight averaging (ORBIT), and harness adapter fine-tuning targeting a single level (Hugging Face Qwen4 work). The core challenge — that gains at one effort level may not transfer to others — is a primary motivation for the design variation seen across systems.",
+        "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "sourceLabel": "Hugging Face Blog"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
     }
   ],
   "usedLinks": {

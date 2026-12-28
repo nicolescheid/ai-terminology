@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T21:56:03.546Z",
-    "count": 19,
+    "generatedAt": "2026-12-28T15:44:25.809Z",
+    "count": 20,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -1678,6 +1678,91 @@
         }
       ],
       "subject": "3 items to review [Lexi D-20261227-2ec1]"
+    },
+    {
+      "id": "D-20261228-5f82",
+      "createdAt": "2026-12-28T15:44:25.809Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2026-12-31T15:44:25.809Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "236c608dc9f76742",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Vals Index",
+          "termId": "vals-index",
+          "definition": "A benchmark index measuring large language model performance across critical economic sectors including finance, coding, legal, and tax work. Introduced as a cross-domain capability ranking distinguishing frontier models by their practical professional utility rather than academic task performance alone. Google claims Gemini 4 Argon ranks #1 on this index at launch.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Google AI Blog: Gemini 4 Argon: Built to solve your hardest problems",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+            },
+            {
+              "label": "OpenAI News: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates"
+            }
+          ],
+          "nearest": {
+            "id": "gemini-4-argon",
+            "label": "Gemini 4 Argon",
+            "relation": "related (model claimed #1 on index)"
+          },
+          "rationale": "2 sources, 2 independent (blog.google + openai.com), 72d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Only the Google excerpt uses 'Vals Index'; the visible OpenAI excerpt never mentions it (it cites an internal investment-banking eval), so there is just one supporting source. The definition also adds an unsupported 'introduced as…professional utility rather than academic' framing and a launch-day Gemini #1 claim that is vendor-promotional and will date quickly.",
+            "flags": [
+              "sources_do_not_support",
+              "too_promotional",
+              "stale_or_dated"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "contested cluster (§10: frontier model)"
+        },
+        {
+          "n": 2,
+          "proposalId": "4dc1404b9fc798ce",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Claude Fable 5.2",
+          "termId": "claude-fable-52",
+          "definition": "An Anthropic flagship model referenced in competitive benchmarking against GPT-6.3 Astra on Terminal-Bench 4.1. Noted by Artificial Analysis as scoring approximately one point ahead of GPT-6.3 Astra Max, but at a substantially higher token cost — approximately 230,000 more output tokens per task. Successor to Claude Fable 5.1.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Simon Willison's Weblog: GPT-6.3 Astra",
+              "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+            },
+            {
+              "label": "OpenAI News: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates"
+            }
+          ],
+          "nearest": {
+            "id": "claude",
+            "label": "Claude",
+            "relation": "specific model within family"
+          },
+          "rationale": "2 sources, 2 independent (simonwillison.net + openai.com), 15d on longlist. Trusted: simonwillison.net.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Both sources mention Claude Fable 5.2, but 'successor to Claude Fable 5.1' and 'flagship' appear in neither, and the one-point lead belongs to Fable 5.2 Max, not the base model. The definition is also built entirely from an OpenAI launch's benchmark numbers, which will date quickly and describe the model only through a competitor's lens.",
+            "flags": [
+              "sources_do_not_support",
+              "stale_or_dated"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, stale or dated"
+        }
+      ],
+      "waitingEarlier": 7,
+      "thread": []
     }
   ]
 }
