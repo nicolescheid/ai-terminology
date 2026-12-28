@@ -1652,7 +1652,31 @@
         }
       ],
       "waitingEarlier": 14,
-      "thread": [],
+      "thread": [
+        {
+          "at": "2026-12-28T15:38:40.150Z",
+          "from": "nicole",
+          "messageId": "<CAC0tK56wQniTawAy_+b8AOeAg0mgA-z8vnE16DGxwVG_6HMLhA@mail.gmail.com>",
+          "text": "Hi Lexi,\n\nPlease approve one pending proposal, reject seven and record one as an\nalias. The ids are proposal ids.\n\nApprove as written:\n• 396befe13b8a12b4 (GPT-6.1 Sol)\n\nReject:\n• 46079002512c872c (Anthropic edit): out of date, and the sources aren't\nabout Anthropic.\n• 4d0a6dd10ab0b912 (Claude edit): out of date, and the sources are\nunrelated.\n• 54ab276f254e0dc2 (Claude Mythos edit): the sources are unrelated.\n• 0337f2966018b5e0 (GPT-6 Sol): replaced by GPT-6.1 Sol within a week.\n• 9dd4ac63f309a3e6 (Violence-Fixation Intervention): neither source uses\nthe term.\n• ba785e42cf8f7969 (Behavioral Pattern Monitoring): neither source uses the\nterm.\n• a7257ed407c5c761 (Invented-Language Concealment): neither source uses the\nterm, and llm-steganography covers it.\n\nRecord as an alias of the existing node model-welfare:\n• 81497a3126b8d81b (AI Welfare)\n\nLeave all other pending proposals as they are for now.\n\nNic"
+        },
+        {
+          "at": "2026-12-28T15:38:40.150Z",
+          "from": "lexi",
+          "messageId": "<1YDik4dMtAn5c5pr7dkL1jmJae1NK9wWWOM2@ai-terminology.com>",
+          "text": "Hi Nic,\n\nI've made all nine changes:\n\n- 396befe13b8a12b4 (GPT-6.1 Sol): approved as written.\n- 46079002512c872c (Anthropic edit): rejected. Reason: out of date, and the sources aren't about Anthropic.\n- 4d0a6dd10ab0b912 (Claude edit): rejected. Reason: out of date, and the sources are unrelated.\n- 54ab276f254e0dc2 (Claude Mythos edit): rejected. Reason: the sources are unrelated.\n- 0337f2966018b5e0 (GPT-6 Sol): rejected. Reason: replaced by GPT-6.1 Sol within a week.\n- 9dd4ac63f309a3e6 (Violence-Fixation Intervention): rejected. It was on hold. Reason: neither source uses the term.\n- ba785e42cf8f7969 (Behavioral Pattern Monitoring): rejected. It was on hold. Reason: neither source uses the term.\n- a7257ed407c5c761 (digest item 3, Invented-Language Concealment): rejected. Reason: neither source uses the term, and llm-steganography covers it.\n- 81497a3126b8d81b (digest item 2, AI Welfare): recorded as an alias of model-welfare and its promotion rejected. I checked the graph first, and the model-welfare node exists under that id.\n\nNothing else has changed. Digest item 1 (Misalignment Report) is still pending, not on hold. Because it's in a contested cluster, it waits for your decision and won't apply automatically on the 30th. These are also still pending: 76e8368823665e33 (Independent Model Evaluation), 134fa72d979276b8 (GPT-6 Astra), 672a40276a59d2bc (Gemini 4 Carbon), e3e4a7b8498bd228 (AI Diffusion), 3d10603fe7e66130 (Geospatial Foundation Model), 702d4b32b055b5cf (SynthID) and 004d038031eb980d (GPT-6.3 Astra).\n\nLexi\n\n(Approvals are applying now; live within a few minutes.)",
+          "ops": [
+            "decide",
+            "decide",
+            "decide",
+            "decide",
+            "decide",
+            "decide",
+            "decide",
+            "decide",
+            "alias"
+          ]
+        }
+      ],
       "subject": "3 items to review [Lexi D-20261227-2ec1]"
     }
   ]
