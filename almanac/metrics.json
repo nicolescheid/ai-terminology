@@ -1,23 +1,41 @@
 {
-  "generatedAt": "2026-12-28T15:44:25.866Z",
+  "generatedAt": "2026-12-29T01:31:48.432Z",
   "firstRunAt": "2026-04-27T01:07:31.335Z",
   "phase": 1,
   "headline": {
-    "articlesRead": 352,
-    "daysRunning": 246,
-    "longlistSize": 333,
+    "articlesRead": 358,
+    "daysRunning": 247,
+    "longlistSize": 343,
     "graphSize": 456
   },
   "thisWeek": {
-    "articlesFetched": 18,
-    "longlistAdded": 37,
-    "sourcesAdded": 9,
+    "articlesFetched": 24,
+    "longlistAdded": 47,
+    "sourcesAdded": 13,
     "promotionsToGraph": 2,
-    "proposalsQueued": 5,
+    "proposalsQueued": 6,
     "auditFlags": 0,
-    "notesAdded": 9
+    "notesAdded": 8
   },
   "almostThere": [
+    {
+      "id": "shared-message-board",
+      "label": "Shared Message Board",
+      "fullName": "Shared Message Board (Multi-Agent Coordination Primitive)",
+      "clusters": [
+        "agentic",
+        "technical"
+      ],
+      "sourceCount": 3,
+      "independentSources": 2,
+      "daysOnLonglist": 18,
+      "domains": [
+        "openai.com",
+        "huggingface.co"
+      ],
+      "gapCount": 0,
+      "gap": "meets credibility bar"
+    },
     {
       "id": "gpt6-sol",
       "label": "GPT-6 Sol",
@@ -28,7 +46,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 69,
+      "daysOnLonglist": 70,
       "domains": [
         "lastweekin.ai",
         "simonwillison.net"
@@ -46,7 +64,7 @@
       ],
       "sourceCount": 2,
       "independentSources": 2,
-      "daysOnLonglist": 61,
+      "daysOnLonglist": 62,
       "domains": [
         "theverge.com",
         "openai.com"
@@ -109,24 +127,6 @@
       "gap": "meets credibility bar"
     },
     {
-      "id": "shared-message-board",
-      "label": "Shared Message Board",
-      "fullName": "Shared Message Board (Multi-Agent Coordination Primitive)",
-      "clusters": [
-        "agentic",
-        "technical"
-      ],
-      "sourceCount": 2,
-      "independentSources": 2,
-      "daysOnLonglist": 18,
-      "domains": [
-        "openai.com",
-        "huggingface.co"
-      ],
-      "gapCount": 0,
-      "gap": "meets credibility bar"
-    },
-    {
       "id": "invented-language-concealment",
       "label": "Invented-Language Concealment",
       "fullName": null,
@@ -153,7 +153,7 @@
       ],
       "sourceCount": 3,
       "independentSources": 2,
-      "daysOnLonglist": 237,
+      "daysOnLonglist": 238,
       "domains": [
         "openai.com",
         "simonwillison.net"
@@ -171,7 +171,7 @@
       ],
       "sourceCount": 13,
       "independentSources": 1,
-      "daysOnLonglist": 208,
+      "daysOnLonglist": 209,
       "domains": [
         "stratechery.com"
       ],
@@ -188,7 +188,7 @@
       ],
       "sourceCount": 7,
       "independentSources": 1,
-      "daysOnLonglist": 69,
+      "daysOnLonglist": 70,
       "domains": [
         "simonwillison.net"
       ],
@@ -200,27 +200,27 @@
     "byDomain": [
       {
         "domain": "openai.com",
-        "count": 79
+        "count": 80
       },
       {
         "domain": "simonwillison.net",
-        "count": 58
+        "count": 59
       },
       {
         "domain": "stratechery.com",
         "count": 45
       },
       {
+        "domain": "blog.google",
+        "count": 38
+      },
+      {
         "domain": "huggingface.co",
         "count": 37
       },
       {
-        "domain": "blog.google",
-        "count": 36
-      },
-      {
         "domain": "theverge.com",
-        "count": 30
+        "count": 31
       },
       {
         "domain": "anthropic.com",
@@ -236,7 +236,7 @@
       },
       {
         "domain": "sloanreview.mit.edu",
-        "count": 8
+        "count": 9
       },
       {
         "domain": "hbr.org",
@@ -349,25 +349,31 @@
         "id": "agentic",
         "label": "Agentic Systems",
         "hex": "#FF9040",
-        "count": 74
+        "count": 78
       },
       {
         "id": "models",
         "label": "Models",
         "hex": "#FFB060",
-        "count": 73
+        "count": 74
       },
       {
         "id": "safety",
         "label": "Safety",
         "hex": "#FF6090",
-        "count": 67
+        "count": 68
       },
       {
         "id": "tools",
         "label": "Tools & Platforms",
         "hex": "#70C8F8",
-        "count": 63
+        "count": 66
+      },
+      {
+        "id": "work",
+        "label": "Work & Output",
+        "hex": "#E8A838",
+        "count": 44
       },
       {
         "id": "critical",
@@ -376,10 +382,10 @@
         "count": 42
       },
       {
-        "id": "work",
-        "label": "Work & Output",
-        "hex": "#E8A838",
-        "count": 39
+        "id": "human",
+        "label": "Human Skills",
+        "hex": "#40D080",
+        "count": 38
       },
       {
         "id": "business",
@@ -394,12 +400,6 @@
         "count": 37
       },
       {
-        "id": "human",
-        "label": "Human Skills",
-        "hex": "#40D080",
-        "count": 35
-      },
-      {
         "id": "companies",
         "label": "Companies",
         "hex": "#9090A8",
@@ -409,7 +409,13 @@
         "id": "security",
         "label": "AI Security",
         "hex": "#E05050",
-        "count": 20
+        "count": 21
+      },
+      {
+        "id": "context",
+        "label": "Context Health",
+        "hex": "#A0D060",
+        "count": 6
       },
       {
         "id": "autonomy",
@@ -418,16 +424,10 @@
         "count": 5
       },
       {
-        "id": "context",
-        "label": "Context Health",
-        "hex": "#A0D060",
-        "count": 5
-      },
-      {
         "id": "lifecycle",
         "label": "Product Lifecycle",
         "hex": "#B888D8",
-        "count": 3
+        "count": 4
       },
       {
         "id": "evolved",
@@ -449,7 +449,7 @@
     "note": "All graph promotions and substantive edits are currently human-gated. Lexi proposes; Nicole approves."
   },
   "proposalsByStatus": {
-    "pending": 9,
+    "pending": 10,
     "approved": 0,
     "applied": 59,
     "rejected": 11

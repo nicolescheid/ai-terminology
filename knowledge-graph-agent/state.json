@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-28T15:42:11.826Z",
-  "reviewCursor": 414,
+  "lastRunAt": "2026-12-29T01:29:42.784Z",
+  "reviewCursor": 424,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -2113,6 +2113,42 @@
       "title": "Endings and Beginnings",
       "publishedAt": "2026-12-27T11:54:04+00:00",
       "seenAt": "2026-12-28T15:42:11.826Z"
+    },
+    "c0efd3bb69fc754a": {
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "seenAt": "2026-12-29T01:29:42.784Z"
+    },
+    "4489be778a72fadf": {
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "publishedAt": "Mon, 28 Dec 2026 16:00:00 +0000",
+      "seenAt": "2026-12-29T01:29:42.784Z"
+    },
+    "5ae9fa1e95250ba0": {
+      "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
+      "title": "The Trouble With Continuous Personal Growth | Lynda Gratton ",
+      "publishedAt": "Mon, 23 Nov 2026 12:00:07 +0000",
+      "seenAt": "2026-12-29T01:29:42.784Z"
+    },
+    "2311d667b1478598": {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "seenAt": "2026-12-29T01:29:42.784Z"
+    },
+    "a996544897333d40": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "title": "I’m ready to hand my inbox over to AI",
+      "publishedAt": "2026-12-28T08:00:00-05:00",
+      "seenAt": "2026-12-29T01:29:42.784Z"
+    },
+    "1f42131e05e11d36": {
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "publishedAt": "2026-12-27T10:05:56+00:00",
+      "seenAt": "2026-12-29T01:29:42.784Z"
     }
   },
   "nodeReviews": {
@@ -3012,17 +3048,17 @@
       "reason": "No source excerpt materially updates the definition of task as a discrete unit of work in agentic AI contexts. The current definition remains accurate."
     },
     "task-decomposition": {
-      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
       "status": "keep",
-      "reason": "No source excerpt addresses task decomposition as a technical concept. The current definition remains accurate."
+      "reason": "No source excerpt addresses task decomposition in a way that adds to or contradicts the existing definition."
     },
     "the-ai": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
       "status": "keep",
       "reason": "No source material addresses this concept. Definition remains accurate."
     },
     "token": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
       "status": "keep",
       "reason": "No source material addresses tokens. Definition remains accurate."
     },
@@ -3912,9 +3948,39 @@
       "reason": "No source excerpt addresses the EU AI Act's systemic risk tier or compute-based thresholds. The current definition remains accurate."
     },
     "temperature": {
-      "lastReviewedAt": "2026-12-28T15:42:11.826Z",
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
       "status": "keep",
-      "reason": "No source excerpt addresses temperature as a sampling parameter. The current definition remains accurate."
+      "reason": "No source excerpt covers temperature as a sampling parameter. Definition remains accurate."
+    },
+    "test-time-compute-scaling": {
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
+      "status": "keep",
+      "reason": "No source material addresses test-time compute scaling. Definition remains accurate."
+    },
+    "test-time-training": {
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
+      "status": "keep",
+      "reason": "No source material addresses test-time training. Definition remains accurate."
+    },
+    "text-degeneration": {
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
+      "status": "keep",
+      "reason": "No source material addresses text degeneration. Definition remains accurate."
+    },
+    "text-to-game": {
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
+      "status": "insufficient_evidence",
+      "reason": "The definition references Google's Playground platform as an exemplar, but none of the provided source excerpts confirm or elaborate on this. The claim may be accurate but cannot be verified or updated from the supplied sources."
+    },
+    "tokenizer": {
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
+      "status": "keep",
+      "reason": "No source material addresses tokenizers or byte-level alternatives. Definition remains accurate."
+    },
+    "tokenmaxxing": {
+      "lastReviewedAt": "2026-12-29T01:29:42.784Z",
+      "status": "keep",
+      "reason": "No source material addresses tokenmaxxing. Definition remains accurate."
     }
   }
 }

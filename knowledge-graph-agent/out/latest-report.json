@@ -1,77 +1,75 @@
 {
-  "generatedAt": "2026-12-28T15:42:11.826Z",
+  "generatedAt": "2026-12-29T01:29:42.784Z",
   "model": "claude-sonnet-4-6",
   "sourcesConfigured": 15,
   "articlesConsidered": [
     {
-      "id": "aeb6ccc70b9b6bc6",
+      "id": "c0efd3bb69fc754a",
       "source": "OpenAI News",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT"
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT"
     },
     {
-      "id": "7bf8937b38a7eda9",
+      "id": "4489be778a72fadf",
       "source": "Google AI Blog",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000"
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "publishedAt": "Mon, 28 Dec 2026 16:00:00 +0000"
     },
     {
-      "id": "270dfadaef7e7a14",
-      "source": "Stratechery",
-      "title": "2026.51: Widgets and Workbenches",
-      "url": "https://stratechery.com/2026/widgets-and-workbenches/",
-      "publishedAt": "Fri, 18 Dec 2026 18:00:00 +0000"
+      "id": "5ae9fa1e95250ba0",
+      "source": "MIT Sloan Management Review",
+      "title": "The Trouble With Continuous Personal Growth | Lynda Gratton ",
+      "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
+      "publishedAt": "Mon, 23 Nov 2026 12:00:07 +0000"
     },
     {
-      "id": "2bce7c1a02278a90",
-      "source": "Hugging Face Blog",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT"
+      "id": "2311d667b1478598",
+      "source": "Google AI Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000"
     },
     {
-      "id": "15b7a4e9afcab762",
+      "id": "a996544897333d40",
       "source": "The Verge — AI",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "publishedAt": "2026-12-28T10:13:10-05:00"
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "publishedAt": "2026-12-28T08:00:00-05:00"
     },
     {
-      "id": "c131aa7ec72dd660",
+      "id": "1f42131e05e11d36",
       "source": "Simon Willison's Weblog",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "publishedAt": "2026-12-27T11:54:04+00:00"
+      "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "publishedAt": "2026-12-27T10:05:56+00:00"
     }
   ],
   "harvestedTerms": [
     {
       "article": {
-        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        "title": "An update on OpenAI’s approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update"
       },
-      "summary": "OpenAI announces an update to ChatGPT for Financial Services powered by GPT-6.3 Astra, featuring stronger financial reasoning, a new financial search index, Company Screeners, email-based analysis tools, and new financial data integrations including LSEG and Grata Intelligence. The article benchmarks the model against Claude Fable 5.2 and references external benchmarks including FrontierFinance and Vals AI Finance Agent v2.1.",
-      "longlistAdditions": [],
+      "summary": "OpenAI publishes a detailed update on its safety case framework — now mandatory for all inference research workloads — including a redacted safety case for a frontier RL training run, details on pausing large-agent fleet experiments, and governance structures including a Safety Advisory Group and Safety and Security Committee. The piece is a primary-source account of an emerging institutional safety practice.",
+      "longlistAdditions": [
+        {
+          "id": "control-room",
+          "label": "Control Room"
+        }
+      ],
       "longlistUpdates": [
         {
-          "id": "gpt63-astra",
-          "label": "GPT-6.3 Astra",
+          "id": "shared-message-board",
+          "label": "Shared Message Board",
           "sourceAdded": true,
-          "sourceCount": 5,
+          "sourceCount": 3,
           "independentSourceCount": 2
         },
         {
-          "id": "claude-fable-52",
-          "label": "Claude Fable 5.2",
-          "sourceAdded": true,
-          "sourceCount": 2,
-          "independentSourceCount": 2
-        },
-        {
-          "id": "vals-index",
-          "label": "Vals Index",
+          "id": "cot-grading-contamination",
+          "label": "CoT Grading Contamination",
           "sourceAdded": true,
           "sourceCount": 2,
           "independentSourceCount": 2
@@ -79,30 +77,87 @@
       ],
       "rejections": [
         {
-          "label": "Vertical AI",
+          "label": "Safety Case",
           "reason": "already in graph (label match)"
         }
       ],
-      "proposalsQueued": []
+      "proposalsQueued": [],
+      "mustReadFlagged": {
+        "priority": 1,
+        "reason": "A rare primary-source document from a frontier AI lab: OpenAI publishes its actual safety-case framework, a redacted frontier RL training run safety case, and an account of pausing 10,000-agent experiments mid-research. For anyone tracking how AI governance is being operationalized inside labs — not just promised — this is essential reading."
+      }
     },
     {
       "article": {
-        "title": "70 of our most helpful tips and prompts of 2026",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
       },
-      "summary": "Google's end-of-year roundup of 70 AI tips for 2026 showcases Gemini features across Search, Meet, Docs, Sheets, and more. It's a product listicle with no conceptual depth — primarily a marketing summary of existing product features. Minimal terminological novelty; a few longlist terms appear in passing.",
-      "longlistAdditions": [],
+      "summary": "A consumer-facing Google Search blog post for New Year's resolutions 2027, showcasing AI Mode features including Personal Intelligence, Canvas, and Search Live. Primarily a product/feature announcement with no substantive conceptual framing. Very low terminology yield.",
+      "longlistAdditions": [
+        {
+          "id": "personal-intelligence",
+          "label": "Personal Intelligence"
+        },
+        {
+          "id": "canvas-ai",
+          "label": "Canvas"
+        }
+      ],
       "longlistUpdates": [
         {
           "id": "ai-mode",
           "label": "AI Mode",
           "sourceAdded": true,
-          "sourceCount": 6,
+          "sourceCount": 7,
           "independentSourceCount": 5
         },
         {
-          "id": "gemini-4-live",
-          "label": "Gemini 4 Live",
+          "id": "search-live",
+          "label": "Search Live",
+          "sourceAdded": true,
+          "sourceCount": 2,
+          "independentSourceCount": 1
+        }
+      ],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "The Trouble With Continuous Personal Growth | Lynda Gratton ",
+        "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/"
+      },
+      "summary": "MIT Sloan Management Review article by Lynda Gratton on obstacles to continuous personal growth and career renewal, based on diagnostic data from 550 respondents. Touches on AI as a tool for 'Amplification' of human thinking and decision-making, but the article's core subject is career development and human adaptability, not AI specifically.",
+      "longlistAdditions": [
+        {
+          "id": "ai-amplification",
+          "label": "AI Amplification"
+        },
+        {
+          "id": "100-year-career",
+          "label": "100-Year Career"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      },
+      "summary": "Google's 2026 AI research year-in-review highlights frontier model advances across the Gemini family (Helium, Titanium, Robotics 2.5, Omni, Nano Banana 3, Lyria 4), open models (Gemma 4, EmbeddingGemma 2), and interactive world models (Genie 4), framing these collectively as breakthroughs of 'the agentic era.' The piece is primarily a corporate year-in-review — broad, promotional, and light on technical depth.",
+      "longlistAdditions": [
+        {
+          "id": "gemini-titanium",
+          "label": "Gemini Titanium"
+        }
+      ],
+      "longlistUpdates": [
+        {
+          "id": "genie-4",
+          "label": "Genie 4",
           "sourceAdded": true,
           "sourceCount": 2,
           "independentSourceCount": 1
@@ -110,11 +165,11 @@
       ],
       "rejections": [
         {
-          "label": "Gemini Omni",
+          "label": "Agentic Era",
           "reason": "already in graph (label match)"
         },
         {
-          "label": "Skills",
+          "label": "Fairwind Program",
           "reason": "already in graph (label match)"
         }
       ],
@@ -122,28 +177,24 @@
     },
     {
       "article": {
-        "title": "2026.51: Widgets and Workbenches",
-        "url": "https://stratechery.com/2026/widgets-and-workbenches/"
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
       },
-      "summary": "A Stratechery weekly digest covering several AI-related product and paradigm stories: OpenAI's Skydive (voice-activated computer use interface), Claude Widgets (on-demand interactive iOS/macOS home screen elements), Ben Thompson's 'one AI, many devices' framing, Andy Jassy on agentic commerce, and an OpenRouter intelligence-commoditization data point. The piece is primarily editorial and curatorial rather than analytically deep.",
+      "summary": "An opinion/experience piece from The Verge about Gmail's AI Inbox feature and the broader idea of delegating email management entirely to AI agents. The author describes using Gmail AI Inbox, OpenAI's Dot agent, and Meta's Muse agent for inbox management, and muses on a future where AI agents communicate with each other in email on our behalf. Light, consumer-facing piece with minimal new technical framing.",
       "longlistAdditions": [
         {
-          "id": "skydive-openai",
-          "label": "Skydive"
+          "id": "gmail-ai-inbox",
+          "label": "Gmail AI Inbox"
         },
         {
-          "id": "claude-widgets",
-          "label": "Claude Widgets"
-        },
-        {
-          "id": "one-ai-many-devices",
-          "label": "One AI, Many Devices"
+          "id": "agent-to-agent-email",
+          "label": "Agent-to-Agent Email"
         }
       ],
       "longlistUpdates": [],
       "rejections": [
         {
-          "label": "Agentic Commerce",
+          "label": "Muse",
           "reason": "already in graph (label match)"
         }
       ],
@@ -151,136 +202,75 @@
     },
     {
       "article": {
-        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+        "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
       },
-      "summary": "Hugging Face blog post describing the Qwen4-35B-A3B-pi-adapted harness adapter: a LoRA trained with GRPO across multiple reasoning effort levels for agentic coding benchmarks. The post surveys multi-effort RL training techniques (MOPD, CISPO, GSPO, ORBIT) and token-efficiency reward designs from across the literature (Nibbling, MiniMax-M4, DeepSeek-V4.1-Flash, Kimi K3, Nemotron, etc.), making it a dense technical survey of post-training scaling for effort-aware reasoning models.",
+      "summary": "Simon Willison shares a brief personal observation on Hacker News about how coding agents have changed his relationship to technical debt: tasks that once required developer time can now be delegated to an agent as a 'side quest,' dramatically lowering the threshold for addressing debt. The excerpt is a short comment, not a substantive article.",
       "longlistAdditions": [
         {
-          "id": "multi-teacher-opd",
-          "label": "Multi-Teacher On-Policy Distillation"
+          "id": "technical-debt-tolerance-shift",
+          "label": "Technical Debt Tolerance Shift"
         },
         {
-          "id": "effort-level-rl-training",
-          "label": "Effort-Level RL Training"
-        },
-        {
-          "id": "token-efficiency-reward",
-          "label": "Token Efficiency Reward"
-        },
-        {
-          "id": "harness-adapter",
-          "label": "Harness Adapter"
+          "id": "side-quest",
+          "label": "Side Quest"
         }
       ],
       "longlistUpdates": [],
       "rejections": [],
-      "proposalsQueued": [],
-      "mustReadFlagged": {
-        "priority": 2,
-        "reason": "A rare piece that is simultaneously a primary technical report and a dense comparative survey: it maps the design space of effort-aware RL training across at least eight independent systems, naming the reward shaping, distillation, and effort-conditioning choices each makes. Worth reading for anyone tracking how post-training pipelines are evolving toward multi-effort reasoning models."
-      }
-    },
-    {
-      "article": {
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-      },
-      "summary": "News report on Trump's decision to let the Export Controls Modernization Act of 2026 become law without his signature. The bill bans Nvidia Blackwell chip sales to China, requires location-verification mechanisms, and pressures allies to adopt similar controls. Sparse on AI terminology; heavy on US-China geopolitics and chip export policy.",
-      "longlistAdditions": [
-        {
-          "id": "export-controls-modernization-act",
-          "label": "Export Controls Modernization Act"
-        },
-        {
-          "id": "chip-location-verification",
-          "label": "Chip Location Verification"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Endings and Beginnings",
-        "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-      },
-      "summary": "Simon Willison links to Armin Ronacher's end-of-year reflection on agentic engineering, open source communities, and the labor/values stakes of AI development. The piece is primarily a pointer to Ronacher's essay with brief editorial commentary from Willison about the importance of skeptical voices engaging rather than opting out.",
-      "longlistAdditions": [
-        {
-          "id": "ai-labor-reconfiguration",
-          "label": "Labor Reconfiguration (AI)"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [
-        {
-          "label": "Agentic Engineering",
-          "reason": "already in graph (label match)"
-        },
-        {
-          "label": "Coding Agent",
-          "reason": "already in graph (label match)"
-        },
-        {
-          "label": "Open-Weight Models",
-          "reason": "already in graph (label match)"
-        }
-      ],
       "proposalsQueued": []
     }
   ],
   "definitionReviews": [
     {
-      "id": "superintelligence",
-      "status": "keep",
-      "reason": "No source excerpt addresses superintelligence, its definitions, or any new policy or research developments that would require changing the current definition."
-    },
-    {
-      "id": "sycophancy",
-      "status": "keep",
-      "reason": "No source excerpt discusses sycophancy or related model behavior issues. The existing definition accurately captures the phenomenon and its notable GPT-4o incident."
-    },
-    {
-      "id": "synthetic-data",
-      "status": "keep",
-      "reason": "No source excerpt addresses synthetic data generation or model collapse. The current definition remains accurate."
-    },
-    {
-      "id": "system-card",
-      "status": "keep",
-      "reason": "No source excerpt discusses system cards or model documentation practices. The current definition remains accurate."
-    },
-    {
-      "id": "system-prompt",
-      "status": "keep",
-      "reason": "No source excerpt addresses system prompts or related instruction-following mechanics. The current definition remains accurate."
-    },
-    {
-      "id": "systemic-risk",
-      "status": "keep",
-      "reason": "No source excerpt addresses the EU AI Act's systemic risk tier or compute-based thresholds. The current definition remains accurate."
-    },
-    {
-      "id": "systems-thinking",
-      "status": "keep",
-      "reason": "No source excerpt addresses systems thinking as a concept. The current definition remains accurate."
-    },
-    {
-      "id": "task",
-      "status": "keep",
-      "reason": "No source excerpt materially updates the definition of task as a discrete unit of work in agentic AI contexts. The current definition remains accurate."
-    },
-    {
       "id": "task-decomposition",
       "status": "keep",
-      "reason": "No source excerpt addresses task decomposition as a technical concept. The current definition remains accurate."
+      "reason": "No source excerpt addresses task decomposition in a way that adds to or contradicts the existing definition."
     },
     {
       "id": "temperature",
       "status": "keep",
-      "reason": "No source excerpt addresses temperature as a sampling parameter. The current definition remains accurate."
+      "reason": "No source excerpt covers temperature as a sampling parameter. Definition remains accurate."
+    },
+    {
+      "id": "test-time-compute-scaling",
+      "status": "keep",
+      "reason": "No source material addresses test-time compute scaling. Definition remains accurate."
+    },
+    {
+      "id": "test-time-training",
+      "status": "keep",
+      "reason": "No source material addresses test-time training. Definition remains accurate."
+    },
+    {
+      "id": "text-degeneration",
+      "status": "keep",
+      "reason": "No source material addresses text degeneration. Definition remains accurate."
+    },
+    {
+      "id": "text-to-game",
+      "status": "insufficient_evidence",
+      "reason": "The definition references Google's Playground platform as an exemplar, but none of the provided source excerpts confirm or elaborate on this. The claim may be accurate but cannot be verified or updated from the supplied sources."
+    },
+    {
+      "id": "the-ai",
+      "status": "keep",
+      "reason": "No source material addresses this concept. Definition remains accurate."
+    },
+    {
+      "id": "token",
+      "status": "keep",
+      "reason": "No source material addresses tokens. Definition remains accurate."
+    },
+    {
+      "id": "tokenizer",
+      "status": "keep",
+      "reason": "No source material addresses tokenizers or byte-level alternatives. Definition remains accurate."
+    },
+    {
+      "id": "tokenmaxxing",
+      "status": "keep",
+      "reason": "No source material addresses tokenmaxxing. Definition remains accurate."
     }
   ],
   "notes": []

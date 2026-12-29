@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T15:42:11.826Z",
-    "entryCount": 433,
+    "generatedAt": "2026-12-29T01:29:42.784Z",
+    "entryCount": 443,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -1551,12 +1551,20 @@
           "sourceLabel": "Google AI Blog",
           "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000",
           "firstSeen": "2026-12-28T15:42:11.826Z"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "domain": "blog.google",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Mon, 28 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
         }
       ],
-      "sourceCount": 6,
+      "sourceCount": 7,
       "independentSourceCount": 5,
       "dateFirstSeen": "2026-05-09T07:44:17.196Z",
-      "dateLastSeen": "2026-12-28T15:42:11.826Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
       "sz": 14,
       "fullName": "AI Mode (Google Search)",
       "nodeType": "product",
@@ -4668,12 +4676,20 @@
           "sourceLabel": "Last Week in AI",
           "publishedAt": "Wed, 20 May 2026 07:45:49 GMT",
           "firstSeen": "2026-05-31T19:15:39.230Z"
+        },
+        {
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "domain": "openai.com",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-05-31T19:15:39.230Z",
-      "dateLastSeen": "2026-05-31T19:15:39.230Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
       "sz": 14,
       "fullName": "CoT Grading Contamination (Accidental Chain-of-Thought Grading in RL)",
       "proposalReason": "A specific and technically important training failure mode at the intersection of CoT faithfulness and RL reward signal integrity."
@@ -12979,12 +12995,20 @@
           "sourceLabel": "Google AI Blog",
           "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
           "firstSeen": "2026-12-08T05:58:14.013Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "domain": "blog.google",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-08T05:58:14.013Z",
-      "dateLastSeen": "2026-12-08T05:58:14.013Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
       "sz": 14,
       "fullName": "Genie 4 (Google DeepMind Real-Time World Generation Model)",
       "nodeType": "product",
@@ -13728,12 +13752,20 @@
           "sourceLabel": "Hugging Face Blog",
           "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "domain": "openai.com",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-10T08:49:30.702Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
       "sz": 14,
       "fullName": "Shared Message Board (Multi-Agent Coordination Primitive)",
       "proposalReason": "A specific coordination primitive that emerges naturally in multi-agent engineering workflows and may recur across industrial deployments — worth tracking as a pattern distinct from direct agent-to-agent handoff."
@@ -14728,12 +14760,20 @@
           "sourceLabel": "Google AI Blog",
           "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
           "firstSeen": "2026-12-13T07:19:15.326Z"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "domain": "blog.google",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Mon, 28 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-13T07:19:15.326Z",
-      "dateLastSeen": "2026-12-13T07:19:15.326Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
       "sz": 14,
       "fullName": "Search Live (Google Search)",
       "nodeType": "product",
@@ -16593,6 +16633,328 @@
       "dateLastSeen": "2026-12-28T15:42:11.826Z",
       "sz": 14,
       "proposalReason": "The article surfaces a values-laden framing of AI's labor impact specifically within open source and developer communities — worth tracking as a distinct framing from generic job displacement discourse."
+    },
+    {
+      "id": "control-room",
+      "label": "Control Room",
+      "workingDef": "A central system at OpenAI that tracks model workloads across research infrastructure and automatically enforces the requirement that every inference research job be covered by an approved safety case before execution. Functions as a mandatory enforcement layer for OpenAI's safety-case governance process.",
+      "clusters": [
+        "safety",
+        "lifecycle"
+      ],
+      "suggestedRels": [
+        "safety-case",
+        "guardrails",
+        "evals",
+        "agent-governance",
+        "ml-observability"
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "domain": "openai.com",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "sourceLabel": "OpenAI News",
+          "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 16,
+      "proposalReason": "A new institutional infrastructure term — an enforcement system for safety cases — with potential durability as AI labs operationalize mandatory pre-run review."
+    },
+    {
+      "id": "personal-intelligence",
+      "label": "Personal Intelligence",
+      "workingDef": "A Google Search feature (available in AI Mode) that allows users to connect personal data sources — such as Google Wallet via Plaid — to enable personalised financial tracking, subscription auditing, and calendar integration. The term positions AI-assisted information synthesis around a user's own data as a distinct product capability, contrasting with general web search.",
+      "clusters": [
+        "tools",
+        "context"
+      ],
+      "suggestedRels": [
+        "ai-mode",
+        "google-ai-mode",
+        "context-window",
+        "memory"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "domain": "blog.google",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Mon, 28 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 14,
+      "fullName": "Personal Intelligence (Google Search)",
+      "proposalReason": "NEW — Google's 'Personal Intelligence' in Search is a named product capability worth tracking as a framing term for persistent, user-data-connected AI features distinct from general search or assistant paradigms."
+    },
+    {
+      "id": "canvas-ai",
+      "label": "Canvas",
+      "workingDef": "An interactive workspace within Google's AI Mode in Search that allows users to collaboratively build structured artefacts — such as training schedules and travel itineraries — through conversational AI interaction.",
+      "clusters": [
+        "tools",
+        "work"
+      ],
+      "suggestedRels": [
+        "ai-mode",
+        "google-ai-mode",
+        "artifact",
+        "workflow"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "domain": "blog.google",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Mon, 28 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 14,
+      "fullName": "Canvas (AI Mode, Google Search)",
+      "nodeType": "product",
+      "proposalReason": "NEW — Canvas as a named collaborative document/artefact workspace inside AI Mode is a distinct product surface worth tracking as an emerging pattern in AI-native productivity tooling."
+    },
+    {
+      "id": "ai-amplification",
+      "label": "AI Amplification",
+      "workingDef": "A framing used in career and leadership development contexts — most prominently here by Lynda Gratton — for the capacity of workers to extend their thinking and judgment through AI tools. In this usage, amplification is a personal capability thread: the skill of discerning which tasks benefit from AI augmentation versus which rely on distinctly human judgment. Distinct from the broader AI-capability framing common in lab marketing, this is a human-development concept focused on the relationship between individual workers and AI tools.",
+      "clusters": [
+        "human",
+        "work"
+      ],
+      "suggestedRels": [
+        "cognitive-offloading",
+        "ai-fluency",
+        "automation-bias",
+        "deskilling",
+        "centaurs-and-cyborgs"
+      ],
+      "sources": [
+        {
+          "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
+          "domain": "sloanreview.mit.edu",
+          "title": "The Trouble With Continuous Personal Growth | Lynda Gratton ",
+          "sourceLabel": "MIT Sloan Management Review",
+          "publishedAt": "Mon, 23 Nov 2026 12:00:07 +0000",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 16,
+      "proposalReason": "Proposes 'Amplification' as a named human capacity thread — the ability to selectively extend one's thinking via AI — which is a potentially trackable framing for how career researchers conceptualize AI-human skill interaction."
+    },
+    {
+      "id": "100-year-career",
+      "label": "100-Year Career",
+      "workingDef": "A framing by Lynda Gratton for the emerging reality of extended working lives, in which individuals must plan for careers that last several decades longer than prior generations, requiring continuous renewal of skills, relationships, and purpose rather than linear progression through fixed career stages. Used to argue that adaptability and renewal are more important than any fixed skill set.",
+      "clusters": [
+        "work",
+        "human"
+      ],
+      "suggestedRels": [
+        "deskilling",
+        "ai-exposure",
+        "canaries-in-the-coal-mine",
+        "outcome-focused-work"
+      ],
+      "sources": [
+        {
+          "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
+          "domain": "sloanreview.mit.edu",
+          "title": "The Trouble With Continuous Personal Growth | Lynda Gratton ",
+          "sourceLabel": "MIT Sloan Management Review",
+          "publishedAt": "Mon, 23 Nov 2026 12:00:07 +0000",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 16,
+      "proposalReason": "A named career-development construct that may appear across future HR, longevity, and future-of-work literature — worth tracking as a framing term."
+    },
+    {
+      "id": "gemini-titanium",
+      "label": "Gemini Titanium",
+      "workingDef": "A frontier cybersecurity-specialised Gemini model from Google DeepMind, described as built to 'help defenders find, validate, and fix vulnerabilities faster.' Rolling out to select partners through the Fairwind Beacon programme. Represents a purpose-built AI system targeting offensive/defensive security workflows at the frontier.",
+      "clusters": [
+        "security",
+        "models"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "ai-speed-cyber-defense",
+        "offense-defense-balance",
+        "fairwind-program"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "domain": "blog.google",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 14,
+      "fullName": "Gemini Titanium (Google DeepMind Frontier Cybersecurity Model)",
+      "nodeType": "product",
+      "proposalReason": "New term: Gemini Titanium is a named, purpose-built cybersecurity frontier model distinct from the other named Gemini variants, warranting tracking as an AI security-focused product."
+    },
+    {
+      "id": "gmail-ai-inbox",
+      "label": "Gmail AI Inbox",
+      "workingDef": "A Gmail feature powered by Gemini that replaces the traditional inbox view with a filtered to-do list, surfacing only emails deemed to require the user's attention and hiding everything else. Distinct from Gemini's earlier 'answer questions about your inbox' prompting capability — AI Inbox reorders the entire interface around AI-curated priority, with options to snooze items, mark them complete, and generate draft replies.",
+      "clusters": [
+        "tools",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "ai-assistant",
+        "agent",
+        "proactive-agent",
+        "google-co"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "domain": "theverge.com",
+          "title": "I’m ready to hand my inbox over to AI",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-28T08:00:00-05:00",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 14,
+      "fullName": "Gmail AI Inbox (Google)",
+      "nodeType": "product",
+      "proposalReason": "New product term naming a qualitatively distinct Gmail mode — interface-level AI curation rather than a chatbot overlay — worth tracking as an example of AI reshaping canonical productivity surfaces."
+    },
+    {
+      "id": "agent-to-agent-email",
+      "label": "Agent-to-Agent Email",
+      "workingDef": "A speculative (and emerging) communication pattern in which AI agents on behalf of two different users exchange email with each other, bypassing direct human authorship of the messages. The article frames this as a natural endpoint of inbox delegation: 'I describe the thing I need to my AI, so it can send a message meant for your AI.' Related to but distinct from A2A protocol-level agent communication — this framing is specifically about email as the medium and consumer delegation as the motivation.",
+      "clusters": [
+        "agentic",
+        "human"
+      ],
+      "suggestedRels": [
+        "a2a",
+        "agent",
+        "autonomous-agent",
+        "handoff",
+        "agentic-commerce"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "domain": "theverge.com",
+          "title": "I’m ready to hand my inbox over to AI",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-28T08:00:00-05:00",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 14,
+      "fullName": "Agent-to-Agent Email (AI Inbox Delegation)",
+      "proposalReason": "Captures a distinct consumer-facing framing of agent-to-agent communication via email — worth tracking as a popularisation of A2A ideas into everyday workflow language."
+    },
+    {
+      "id": "technical-debt-tolerance-shift",
+      "label": "Technical Debt Tolerance Shift",
+      "workingDef": "The observed change in a developer's willingness to address technical debt when coding agents are available. The traditional framing of technical debt as a time trade-off (short-term gain vs. future cost) is disrupted when routine refactoring tasks can be delegated to an agent and reviewed minutes later, lowering the opportunity cost of cleanup to near zero.",
+      "clusters": [
+        "work",
+        "agentic"
+      ],
+      "suggestedRels": [
+        "coding-agent",
+        "agentic-engineering",
+        "delegation",
+        "vibe-coding"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+          "domain": "simonwillison.net",
+          "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-27T10:05:56+00:00",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 16,
+      "proposalReason": "A niche practitioner framing; captured here as an emergent concept around how agentic tooling changes developer economics around technical debt."
+    },
+    {
+      "id": "side-quest",
+      "label": "Side Quest",
+      "workingDef": "An informal practitioner term for a background or delegated task assigned to a coding agent to run in parallel with the developer's primary focus — typically a bounded, low-priority refactoring or cleanup job. Borrowed from gaming vocabulary to describe how agents enable concurrent, asynchronous sub-tasks that do not block the main workflow.",
+      "clusters": [
+        "agentic",
+        "work"
+      ],
+      "suggestedRels": [
+        "coding-agent",
+        "background-agents",
+        "task-decomposition",
+        "delegation"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+          "domain": "simonwillison.net",
+          "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-27T10:05:56+00:00",
+          "firstSeen": "2026-12-29T01:29:42.784Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T01:29:42.784Z",
+      "dateLastSeen": "2026-12-29T01:29:42.784Z",
+      "sz": 16,
+      "proposalReason": "Emerging vernacular in agentic engineering practice; conceptually close to 'background agents' but specifically names the practitioner mental model of parallel low-stakes work."
     }
   ]
 }

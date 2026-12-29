@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T15:42:11.826Z",
+    "generatedAt": "2026-12-29T01:29:42.784Z",
     "unreadCount": 5,
     "totalCount": 465,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."

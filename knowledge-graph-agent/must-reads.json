@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T15:42:11.826Z",
-    "unreadCount": 71,
-    "totalCount": 71,
+    "generatedAt": "2026-12-29T01:29:42.784Z",
+    "unreadCount": 72,
+    "totalCount": 72,
     "note": "Lexi's must-reads — articles she flags as worth Nicole reading in full. Editorial signal, not news feed. Set status to 'read' or 'dismissed' via mark-must-reads.mjs."
   },
   "entries": [
@@ -1233,6 +1233,23 @@
       ],
       "novelTermsInArticle": 4,
       "flaggedAt": "2026-12-28T15:42:11.826Z",
+      "status": "unread"
+    },
+    {
+      "id": "c0efd3bb69fc754a",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "summary": "OpenAI publishes a detailed update on its safety case framework — now mandatory for all inference research workloads — including a redacted safety case for a frontier RL training run, details on pausing large-agent fleet experiments, and governance structures including a Safety Advisory Group and Safety and Security Committee. The piece is a primary-source account of an emerging institutional safety practice.",
+      "priority": 1,
+      "reason": "A rare primary-source document from a frontier AI lab: OpenAI publishes its actual safety-case framework, a redacted frontier RL training run safety case, and an account of pausing 10,000-agent experiments mid-research. For anyone tracking how AI governance is being operationalized inside labs — not just promised — this is essential reading.",
+      "clusters": [
+        "safety",
+        "agentic"
+      ],
+      "novelTermsInArticle": 1,
+      "flaggedAt": "2026-12-29T01:29:42.784Z",
       "status": "unread"
     }
   ]

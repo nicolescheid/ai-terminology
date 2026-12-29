@@ -1,8 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T15:44:25.747Z",
-    "pendingCount": 9,
-    "approvedCount": 0,
+    "generatedAt": "2026-12-29T01:31:40.458Z",
+    "pendingCount": 10,
     "appliedCount": 59,
     "rejectedCount": 11,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
@@ -5032,6 +5031,79 @@
       "tierReason": "reviewer flagged it: sources do not support, stale or dated",
       "digestId": "D-20261228-5f82",
       "digestN": 2
+    },
+    {
+      "id": "92fa8b4e1d053dba",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-29T01:31:40.458Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "cot-grading-contamination"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "cot-grading-contamination",
+          "label": "CoT Grading Contamination",
+          "clusters": [
+            "safety",
+            "models"
+          ],
+          "sz": 14,
+          "def": "A failure mode in reinforcement learning training pipelines where the model's chain-of-thought reasoning trace is accidentally used as part of the reward or grading signal, rather than only the final output. OpenAI investigated the consequences of this occurring unintentionally, raising concerns about whether the model learns to game its own reasoning process rather than solve the underlying task.",
+          "rels": [
+            "rlhf",
+            "reasoning-models",
+            "cot-faithfulness",
+            "evals"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "Last Week in AI, Wed, 20 May 2026 07:45:49 GMT",
+              "q": "LWiAI Podcast #245 - TML-Interaction, Claude For Legal, Sam Altman on Stand Last Week in AI"
+            },
+            {
+              "n": 2,
+              "src": "OpenAI News, Tue, 22 Dec 2026 12:00:00 GMT",
+              "q": "An update on OpenAI’s approach to safety cases OpenAI News"
+            }
+          ],
+          "fullName": "CoT Grading Contamination (Accidental Chain-of-Thought Grading in RL)"
+        }
+      },
+      "reason": "2 sources, 2 independent (lastweekin.ai + openai.com), 211d on longlist.",
+      "runId": "876fd186-5f23-40d5-8857-47455c570c35",
+      "review": {
+        "verdict": "flag",
+        "summary": "Neither excerpt uses the name 'CoT Grading Contamination'; it appears to be Lexi's coinage. Only the LWiAI podcast blurb mentions 'OpenAI's investigation of accidental chain-of-thought grading in RL', and the visible OpenAI safety-cases excerpt doesn't address it, so there aren't two independent supporting uses. The concept is closely tied to cot-monitoring, which already covers training pressure on chains of thought.",
+        "sources_support": "does_not_support",
+        "duplicate_of": "",
+        "nearest_node_id": "cot-monitoring",
+        "nearest_relation": "related (training pressure on CoT that undermines monitoring)",
+        "is_fad": false,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "sources_do_not_support",
+          "other"
+        ],
+        "nearest": {
+          "id": "cot-monitoring",
+          "label": "Chain-of-Thought Monitoring",
+          "relation": "related (training pressure on CoT that undermines monitoring)"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-29T01:31:48.227Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: sources do not support, other",
+      "digestId": "D-20261229-1558",
+      "digestN": 1
     }
   ],
   "usedLinks": {
