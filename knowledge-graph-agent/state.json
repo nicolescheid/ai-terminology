@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-29T01:29:42.784Z",
-  "reviewCursor": 424,
+  "lastRunAt": "2026-12-29T23:05:57.255Z",
+  "reviewCursor": 434,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -2149,6 +2149,42 @@
       "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
       "publishedAt": "2026-12-27T10:05:56+00:00",
       "seenAt": "2026-12-29T01:29:42.784Z"
+    },
+    "17a126bdef40b599": {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "title": "60 of our biggest announcements in 2026",
+      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "seenAt": "2026-12-29T23:05:57.255Z"
+    },
+    "8f5e311dbe3680de": {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "title": "The latest AI news we announced in December 2026",
+      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "seenAt": "2026-12-29T23:05:57.255Z"
+    },
+    "1f1acd691f07bad7": {
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "title": "Datasette video advent calendar retrospective",
+      "publishedAt": "2026-12-29T20:24:35+00:00",
+      "seenAt": "2026-12-29T23:05:57.255Z"
+    },
+    "f8c877cc7fa48dc0": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "publishedAt": "2026-12-29T17:44:41-05:00",
+      "seenAt": "2026-12-29T23:05:57.255Z"
+    },
+    "91e4d69ff76f2535": {
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "publishedAt": "2026-12-29T08:57:14-05:00",
+      "seenAt": "2026-12-29T23:05:57.255Z"
+    },
+    "6577ca1e06b83efc": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "publishedAt": "2026-12-29T08:00:00-05:00",
+      "seenAt": "2026-12-29T23:05:57.255Z"
     }
   },
   "nodeReviews": {
@@ -3063,44 +3099,44 @@
       "reason": "No source material addresses tokens. Definition remains accurate."
     },
     "tool-misuse": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
-      "reason": "No source material addresses tool misuse. Definition remains accurate and detailed."
+      "reason": "No source material addresses tool misuse. The existing definition is thorough and accurate."
     },
     "tool-use": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
-      "reason": "No source material addresses tool use. Definition remains accurate."
+      "reason": "No source material addresses tool use capabilities in a way that would change this definition."
     },
     "tpu": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
-      "reason": "No source material addresses TPUs. Definition remains accurate."
+      "reason": "No source material provides new information about TPUs or Google's chip roadmap that would update this definition."
     },
     "training": {
-      "lastReviewedAt": "2026-05-16T19:02:56.992Z",
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
-      "reason": "The Stratechery excerpt briefly distinguishes 'answer inference' from 'agentic inference' but does not provide substantive new information about the training process itself that would justify revising the definition."
+      "reason": "No source material addresses the training process in a way that would update this definition."
     },
     "trainium": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
-      "reason": "No source material addresses Trainium or AWS AI chip infrastructure. Definition remains accurate as stated."
+      "reason": "No source material addresses Trainium or AWS AI infrastructure developments that would update this definition."
     },
     "transformer": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
-      "reason": "No source material addresses the Transformer architecture. Definition remains accurate and comprehensive."
+      "reason": "No source material addresses the transformer architecture in a way that would update this definition."
     },
     "undercover-mode": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
-      "reason": "No source material addresses Claude Code's undercover mode or related features. Definition unchanged."
+      "reason": "No source material addresses Claude Code's undercover mode feature."
     },
     "vector-database": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
-      "reason": "No source material addresses vector databases or embedding search. Definition remains accurate."
+      "reason": "No source material addresses vector databases or RAG infrastructure that would update this definition."
     },
     "vendor-lock-in": {
       "lastReviewedAt": "2026-05-17T19:07:50.069Z",
@@ -3981,6 +4017,16 @@
       "lastReviewedAt": "2026-12-29T01:29:42.784Z",
       "status": "keep",
       "reason": "No source material addresses tokenmaxxing. Definition remains accurate."
+    },
+    "tool-poisoning": {
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
+      "status": "keep",
+      "reason": "No source material addresses tool poisoning or MCP ecosystem developments that would update this definition."
+    },
+    "uplift": {
+      "lastReviewedAt": "2026-12-29T23:05:57.255Z",
+      "status": "keep",
+      "reason": "No source material addresses uplift studies or CBRN capability thresholds that would update this definition."
     }
   }
 }

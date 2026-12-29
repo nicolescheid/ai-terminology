@@ -1,119 +1,135 @@
 {
-  "generatedAt": "2026-12-29T01:29:42.784Z",
+  "generatedAt": "2026-12-29T23:05:57.255Z",
   "model": "claude-sonnet-4-6",
   "sourcesConfigured": 15,
   "articlesConsidered": [
     {
-      "id": "c0efd3bb69fc754a",
-      "source": "OpenAI News",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "id": "4489be778a72fadf",
+      "id": "17a126bdef40b599",
       "source": "Google AI Blog",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "publishedAt": "Mon, 28 Dec 2026 16:00:00 +0000"
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000"
     },
     {
-      "id": "5ae9fa1e95250ba0",
-      "source": "MIT Sloan Management Review",
-      "title": "The Trouble With Continuous Personal Growth | Lynda Gratton ",
-      "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
-      "publishedAt": "Mon, 23 Nov 2026 12:00:07 +0000"
-    },
-    {
-      "id": "2311d667b1478598",
+      "id": "8f5e311dbe3680de",
       "source": "Google AI Blog",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000"
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000"
     },
     {
-      "id": "a996544897333d40",
-      "source": "The Verge — AI",
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "publishedAt": "2026-12-28T08:00:00-05:00"
-    },
-    {
-      "id": "1f42131e05e11d36",
+      "id": "1f1acd691f07bad7",
       "source": "Simon Willison's Weblog",
-      "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "publishedAt": "2026-12-27T10:05:56+00:00"
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "publishedAt": "2026-12-29T20:24:35+00:00"
+    },
+    {
+      "id": "f8c877cc7fa48dc0",
+      "source": "The Verge — AI",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "publishedAt": "2026-12-29T17:44:41-05:00"
+    },
+    {
+      "id": "91e4d69ff76f2535",
+      "source": "The Verge — AI",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "publishedAt": "2026-12-29T08:57:14-05:00"
+    },
+    {
+      "id": "6577ca1e06b83efc",
+      "source": "The Verge — AI",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "publishedAt": "2026-12-29T08:00:00-05:00"
     }
   ],
   "harvestedTerms": [
     {
       "article": {
-        "title": "An update on OpenAI’s approach to safety cases",
-        "url": "https://openai.com/index/openai-safety-cases-update"
+        "title": "60 of our biggest announcements in 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
       },
-      "summary": "OpenAI publishes a detailed update on its safety case framework — now mandatory for all inference research workloads — including a redacted safety case for a frontier RL training run, details on pausing large-agent fleet experiments, and governance structures including a Safety Advisory Group and Safety and Security Committee. The piece is a primary-source account of an emerging institutional safety practice.",
+      "summary": "Google's 2026 year-in-review roundup covers 60 product and model launches month by month — new Gemini model variants, TPU generations, Googlebook hardware, Nano Banana 2, Stitch/vibe design, and AI Mode expansions. It's a dense product recap with minimal conceptual depth, though several specific named items warrant tracking.",
       "longlistAdditions": [
         {
-          "id": "control-room",
-          "label": "Control Room"
-        }
-      ],
-      "longlistUpdates": [
-        {
-          "id": "shared-message-board",
-          "label": "Shared Message Board",
-          "sourceAdded": true,
-          "sourceCount": 3,
-          "independentSourceCount": 2
+          "id": "gemini-31-pro",
+          "label": "Gemini 3.1 Pro"
         },
         {
-          "id": "cot-grading-contamination",
-          "label": "CoT Grading Contamination",
-          "sourceAdded": true,
-          "sourceCount": 2,
-          "independentSourceCount": 2
-        }
-      ],
-      "rejections": [
+          "id": "gemini-3-deep-think",
+          "label": "Gemini 3 Deep Think"
+        },
         {
-          "label": "Safety Case",
-          "reason": "already in graph (label match)"
+          "id": "vibe-design",
+          "label": "Vibe Design"
+        },
+        {
+          "id": "tpu-8th-gen",
+          "label": "TPU 8t / TPU 8i"
         }
       ],
-      "proposalsQueued": [],
-      "mustReadFlagged": {
-        "priority": 1,
-        "reason": "A rare primary-source document from a frontier AI lab: OpenAI publishes its actual safety-case framework, a redacted frontier RL training run safety case, and an account of pausing 10,000-agent experiments mid-research. For anyone tracking how AI governance is being operationalized inside labs — not just promised — this is essential reading."
-      }
+      "longlistUpdates": [],
+      "rejections": [],
+      "proposalsQueued": []
     },
     {
       "article": {
-        "title": "6 ways to stick to your 2027 resolutions with Search",
-        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        "title": "The latest AI news we announced in December 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
       },
-      "summary": "A consumer-facing Google Search blog post for New Year's resolutions 2027, showcasing AI Mode features including Personal Intelligence, Canvas, and Search Live. Primarily a product/feature announcement with no substantive conceptual framing. Very low terminology yield.",
+      "summary": "Google's December 2026 AI roundup announces Gemini Helium (efficiency-focused frontier model), Gemini Titanium (cybersecurity model), Nano Banana 3 (image editing), Lyria 4 (music generation), Gemini Live Duplex 1 (full-duplex audio-visual), and new speech-to-text models. Primarily a product launch roundup with several model names worth tracking.",
       "longlistAdditions": [
         {
-          "id": "personal-intelligence",
-          "label": "Personal Intelligence"
+          "id": "gemini-helium",
+          "label": "Gemini Helium"
         },
         {
-          "id": "canvas-ai",
-          "label": "Canvas"
+          "id": "fairwind-beacon",
+          "label": "Fairwind Beacon"
+        },
+        {
+          "id": "lyria-4",
+          "label": "Lyria 4"
+        },
+        {
+          "id": "gemini-live-duplex-1",
+          "label": "Gemini Live Duplex 1"
+        }
+      ],
+      "longlistUpdates": [],
+      "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Datasette video advent calendar retrospective",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      },
+      "summary": "Simon Willison's retrospective on a 25-video December advent calendar documenting Datasette ecosystem features shipped in 2026. The piece is primarily a production diary — covering workflow, tooling (Descript, MacWhisper, coding agents for video editing), and lessons learned. Notable for its casual disclosure that GPT-6.3 Astra and Claude Opus 5.6 were used to edit video and generate annotated transcripts, and for detailing several new Datasette integrations (AT Protocol auth, OpenTelemetry tracing, GraphQL+agent integration, sandbox code execution via Fly.io Sprites).",
+      "longlistAdditions": [
+        {
+          "id": "claude-opus-56",
+          "label": "Claude Opus 5.6"
+        },
+        {
+          "id": "opentelemetry-datasette",
+          "label": "OpenTelemetry Tracing (Datasette)"
         }
       ],
       "longlistUpdates": [
         {
-          "id": "ai-mode",
-          "label": "AI Mode",
+          "id": "datasette",
+          "label": "Datasette",
           "sourceAdded": true,
-          "sourceCount": 7,
-          "independentSourceCount": 5
+          "sourceCount": 8,
+          "independentSourceCount": 1
         },
         {
-          "id": "search-live",
-          "label": "Search Live",
+          "id": "datasette-agent",
+          "label": "Datasette Agent",
           "sourceAdded": true,
           "sourceCount": 2,
           "independentSourceCount": 1
@@ -124,18 +140,26 @@
     },
     {
       "article": {
-        "title": "The Trouble With Continuous Personal Growth | Lynda Gratton ",
-        "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/"
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
       },
-      "summary": "MIT Sloan Management Review article by Lynda Gratton on obstacles to continuous personal growth and career renewal, based on diagnostic data from 550 respondents. Touches on AI as a tool for 'Amplification' of human thinking and decision-making, but the article's core subject is career development and human adaptability, not AI specifically.",
+      "summary": "Leaked recording from a private event reveals Meta's AI chief Alexandr Wang predicting AI will surpass human capability at building businesses, calling humans 'stupid,' warning of societal collapse risks, and suggesting wealth redistribution as AI displaces workers. The article is primarily news-of-the-day reporting on a leaked recording rather than a conceptual piece.",
       "longlistAdditions": [
         {
-          "id": "ai-amplification",
-          "label": "AI Amplification"
+          "id": "post-labor-society",
+          "label": "Post-Labor Society"
         },
         {
-          "id": "100-year-career",
-          "label": "100-Year Career"
+          "id": "wealth-redistribution-ai",
+          "label": "Wealth Redistribution (AI)"
+        },
+        {
+          "id": "societal-collapse-risk-ai",
+          "label": "Societal Collapse Risk (AI)"
+        },
+        {
+          "id": "ai-lab-insider-critique",
+          "label": "AI Lab Insider Critique"
         }
       ],
       "longlistUpdates": [],
@@ -144,133 +168,103 @@
     },
     {
       "article": {
-        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        "title": "PlayStation has been training AI on your personal data for months",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
       },
-      "summary": "Google's 2026 AI research year-in-review highlights frontier model advances across the Gemini family (Helium, Titanium, Robotics 2.5, Omni, Nano Banana 3, Lyria 4), open models (Gemma 4, EmbeddingGemma 2), and interactive world models (Genie 4), framing these collectively as breakthroughs of 'the agentic era.' The piece is primarily a corporate year-in-review — broad, promotional, and light on technical depth.",
+      "summary": "Sony PlayStation quietly updated its privacy policy in September 2026 to allow use of personal data for AI training, notifying users only in late December. The article covers the retroactive consent issue and lack of opt-out mechanisms. It is primarily a news-of-the-day item with modest terminological yield.",
       "longlistAdditions": [
         {
-          "id": "gemini-titanium",
-          "label": "Gemini Titanium"
-        }
-      ],
-      "longlistUpdates": [
-        {
-          "id": "genie-4",
-          "label": "Genie 4",
-          "sourceAdded": true,
-          "sourceCount": 2,
-          "independentSourceCount": 1
-        }
-      ],
-      "rejections": [
-        {
-          "label": "Agentic Era",
-          "reason": "already in graph (label match)"
+          "id": "retroactive-ai-training-consent",
+          "label": "Retroactive AI Training Consent"
         },
         {
-          "label": "Fairwind Program",
-          "reason": "already in graph (label match)"
-        }
-      ],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "I’m ready to hand my inbox over to AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
-      },
-      "summary": "An opinion/experience piece from The Verge about Gmail's AI Inbox feature and the broader idea of delegating email management entirely to AI agents. The author describes using Gmail AI Inbox, OpenAI's Dot agent, and Meta's Muse agent for inbox management, and muses on a future where AI agents communicate with each other in email on our behalf. Light, consumer-facing piece with minimal new technical framing.",
-      "longlistAdditions": [
-        {
-          "id": "gmail-ai-inbox",
-          "label": "Gmail AI Inbox"
-        },
-        {
-          "id": "agent-to-agent-email",
-          "label": "Agent-to-Agent Email"
-        }
-      ],
-      "longlistUpdates": [],
-      "rejections": [
-        {
-          "label": "Muse",
-          "reason": "already in graph (label match)"
-        }
-      ],
-      "proposalsQueued": []
-    },
-    {
-      "article": {
-        "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
-        "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
-      },
-      "summary": "Simon Willison shares a brief personal observation on Hacker News about how coding agents have changed his relationship to technical debt: tasks that once required developer time can now be delegated to an agent as a 'side quest,' dramatically lowering the threshold for addressing debt. The excerpt is a short comment, not a substantive article.",
-      "longlistAdditions": [
-        {
-          "id": "technical-debt-tolerance-shift",
-          "label": "Technical Debt Tolerance Shift"
-        },
-        {
-          "id": "side-quest",
-          "label": "Side Quest"
+          "id": "no-opt-out-ai-training",
+          "label": "No-Opt-Out AI Training Policy"
         }
       ],
       "longlistUpdates": [],
       "rejections": [],
+      "proposalsQueued": []
+    },
+    {
+      "article": {
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+      },
+      "summary": "The Verge opinion piece critiques Anthropic's new Claude office suite (Docs, Sheets, Slides within Claude.ai), arguing that embedding productivity tools inside a chatbot accelerates 'workplace slopification' — the blurring of human and AI-generated contributions in professional documents. The author's central concern is cognitive and epistemic: when AI fills in gaps, formats ideas, and smooths outputs, workers lose track of their own thinking. The piece touches on AI slop, artifact-based workflows, and the implications for junior workers' development.",
+      "longlistAdditions": [],
+      "longlistUpdates": [],
+      "rejections": [
+        {
+          "label": "AI Slop",
+          "reason": "already in graph (label match)"
+        },
+        {
+          "label": "Workslop",
+          "reason": "already in graph (label match)"
+        },
+        {
+          "label": "Cognitive Debt",
+          "reason": "already in graph (label match)"
+        },
+        {
+          "label": "Artifact",
+          "reason": "already in graph (label match)"
+        }
+      ],
       "proposalsQueued": []
     }
   ],
   "definitionReviews": [
     {
-      "id": "task-decomposition",
+      "id": "tool-misuse",
       "status": "keep",
-      "reason": "No source excerpt addresses task decomposition in a way that adds to or contradicts the existing definition."
+      "reason": "No source material addresses tool misuse. The existing definition is thorough and accurate."
     },
     {
-      "id": "temperature",
+      "id": "tool-poisoning",
       "status": "keep",
-      "reason": "No source excerpt covers temperature as a sampling parameter. Definition remains accurate."
+      "reason": "No source material addresses tool poisoning or MCP ecosystem developments that would update this definition."
     },
     {
-      "id": "test-time-compute-scaling",
+      "id": "tool-use",
       "status": "keep",
-      "reason": "No source material addresses test-time compute scaling. Definition remains accurate."
+      "reason": "No source material addresses tool use capabilities in a way that would change this definition."
     },
     {
-      "id": "test-time-training",
+      "id": "tpu",
       "status": "keep",
-      "reason": "No source material addresses test-time training. Definition remains accurate."
+      "reason": "No source material provides new information about TPUs or Google's chip roadmap that would update this definition."
     },
     {
-      "id": "text-degeneration",
+      "id": "training",
       "status": "keep",
-      "reason": "No source material addresses text degeneration. Definition remains accurate."
+      "reason": "No source material addresses the training process in a way that would update this definition."
     },
     {
-      "id": "text-to-game",
-      "status": "insufficient_evidence",
-      "reason": "The definition references Google's Playground platform as an exemplar, but none of the provided source excerpts confirm or elaborate on this. The claim may be accurate but cannot be verified or updated from the supplied sources."
+      "id": "trainium",
+      "status": "keep",
+      "reason": "No source material addresses Trainium or AWS AI infrastructure developments that would update this definition."
     },
     {
-      "id": "the-ai",
+      "id": "transformer",
       "status": "keep",
-      "reason": "No source material addresses this concept. Definition remains accurate."
+      "reason": "No source material addresses the transformer architecture in a way that would update this definition."
     },
     {
-      "id": "token",
+      "id": "undercover-mode",
       "status": "keep",
-      "reason": "No source material addresses tokens. Definition remains accurate."
+      "reason": "No source material addresses Claude Code's undercover mode feature."
     },
     {
-      "id": "tokenizer",
+      "id": "uplift",
       "status": "keep",
-      "reason": "No source material addresses tokenizers or byte-level alternatives. Definition remains accurate."
+      "reason": "No source material addresses uplift studies or CBRN capability thresholds that would update this definition."
     },
     {
-      "id": "tokenmaxxing",
+      "id": "vector-database",
       "status": "keep",
-      "reason": "No source material addresses tokenmaxxing. Definition remains accurate."
+      "reason": "No source material addresses vector databases or RAG infrastructure that would update this definition."
     }
   ],
   "notes": []

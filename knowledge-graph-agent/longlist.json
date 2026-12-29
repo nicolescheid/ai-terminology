@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T01:29:42.784Z",
-    "entryCount": 443,
+    "generatedAt": "2026-12-29T23:05:57.255Z",
+    "entryCount": 459,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -8074,12 +8074,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-12T23:35:39+00:00",
           "firstSeen": "2026-12-13T08:56:55.884Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+          "domain": "simonwillison.net",
+          "title": "Datasette video advent calendar retrospective",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-29T20:24:35+00:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
         }
       ],
-      "sourceCount": 7,
+      "sourceCount": 8,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-19T22:00:12.148Z",
-      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
       "sz": 14,
       "fullName": "Datasette (LLM Tool Plugin)",
       "nodeType": "product",
@@ -14462,12 +14470,20 @@
           "sourceLabel": "Simon Willison's Weblog",
           "publishedAt": "2026-12-11T23:52:35+00:00",
           "firstSeen": "2026-12-12T09:10:06.151Z"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+          "domain": "simonwillison.net",
+          "title": "Datasette video advent calendar retrospective",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-29T20:24:35+00:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-12-12T09:10:06.151Z",
-      "dateLastSeen": "2026-12-12T09:10:06.151Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
       "sz": 14,
       "fullName": "Datasette Agent (Simon Willison)",
       "nodeType": "product",
@@ -16955,6 +16971,537 @@
       "dateLastSeen": "2026-12-29T01:29:42.784Z",
       "sz": 16,
       "proposalReason": "Emerging vernacular in agentic engineering practice; conceptually close to 'background agents' but specifically names the practitioner mental model of parallel low-stakes work."
+    },
+    {
+      "id": "gemini-31-pro",
+      "label": "Gemini 3.1 Pro",
+      "workingDef": "A Gemini-family model from Google DeepMind, positioned as a step up for 'complex tasks' in science, engineering, and reasoning-heavy work, launched February 2026 as part of Google's model cadence between major generations.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "gemini-omni",
+        "gemini-35-flash",
+        "google-co"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "domain": "blog.google",
+          "title": "60 of our biggest announcements in 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Gemini 3.1 Pro (Google DeepMind)",
+      "nodeType": "product",
+      "proposalReason": "New product entry in the Gemini model lineage; worth tracking for model family coverage."
+    },
+    {
+      "id": "gemini-3-deep-think",
+      "label": "Gemini 3 Deep Think",
+      "workingDef": "A variant of the Gemini 3 model family from Google DeepMind, emphasised for extended reasoning across science and research tasks. Announced February 2026 alongside Gemini 3.1 Pro; the 'Deep Think' branding signals a reasoning-enhanced configuration analogous to reasoning modes seen in other frontier models.",
+      "clusters": [
+        "models",
+        "technical"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "reasoning-models",
+        "test-time-compute-scaling",
+        "adjustable-reasoning-effort",
+        "google-co"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "domain": "blog.google",
+          "title": "60 of our biggest announcements in 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Gemini 3 Deep Think (Google DeepMind)",
+      "nodeType": "product",
+      "proposalReason": "New product variant in the reasoning-model space; tracks the 'Deep Think' branding trend across labs."
+    },
+    {
+      "id": "vibe-design",
+      "label": "Vibe Design",
+      "workingDef": "A term introduced by Google in March 2026 to describe an intent-driven, natural-language-first approach to turning ideas into UI/product designs — analogous to 'vibe coding' applied to design artefacts. Coined in the context of Google's Stitch product. Whether this represents a genuine workflow shift or a marketing extension of the vibe-coding framing is contested; critics may argue it trivialises design craft in the same way vibe-coding has been critiqued in engineering contexts.",
+      "clusters": [
+        "tools",
+        "evolved"
+      ],
+      "suggestedRels": [
+        "vibe-coding",
+        "interactive-prototyping",
+        "claude-design",
+        "handoff-bundle"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "domain": "blog.google",
+          "title": "60 of our biggest announcements in 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Vibe Design (Google Stitch)",
+      "proposalReason": "Extends the vibe-coding concept into design — worth tracking as a potential companion term in the evolving 'vibe' framing cluster."
+    },
+    {
+      "id": "tpu-8th-gen",
+      "label": "TPU 8t / TPU 8i",
+      "workingDef": "Google's eighth-generation Tensor Processing Units, announced at Google Cloud Next 2026. The generation introduces a bifurcated product line: TPU 8t optimised for training and TPU 8i for inference, reflecting an industry trend toward hardware specialisation by workload phase. Relates to the broader inference shift and prefill–decode disaggregation architectural patterns.",
+      "clusters": [
+        "technical",
+        "companies"
+      ],
+      "suggestedRels": [
+        "tpu",
+        "ai-training-chip",
+        "ai-inference-chip",
+        "purpose-built-ai-infrastructure",
+        "inference-shift",
+        "prefill-decode-disaggregation",
+        "google-co"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "domain": "blog.google",
+          "title": "60 of our biggest announcements in 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Eighth-Generation TPU (Google Cloud — TPU 8t / TPU 8i)",
+      "nodeType": "product",
+      "proposalReason": "New hardware entry with architectural significance — the training/inference split at the chip level is a concrete signal of the inference shift trend."
+    },
+    {
+      "id": "gemini-helium",
+      "label": "Gemini Helium",
+      "workingDef": "A Google DeepMind model announced December 2026, positioned as combining 'best-in-class intelligence with speed and efficiency.' Builds on Gemini Hydrogen, matching its top intelligence scores while using over 40% fewer output tokens and reducing live coding costs by 20–30% in internal tests. Rolls out across Gemini API, AI Studio, Google Antigravity, and AI Mode in Search.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "gemini",
+        "google-co",
+        "gemini-4-hydrogen",
+        "google-antigravity",
+        "latency",
+        "cost"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "domain": "blog.google",
+          "title": "The latest AI news we announced in December 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Gemini Helium (Google DeepMind)",
+      "nodeType": "product",
+      "proposalReason": "New named model variant in the Gemini family; worth tracking as a longlist entry alongside sibling models."
+    },
+    {
+      "id": "fairwind-beacon",
+      "label": "Fairwind Beacon",
+      "workingDef": "A new access tier within Google DeepMind's Fairwind Program, introduced with Gemini Titanium's rollout in December 2026. Approved partners gain early access to frontier cybersecurity model capabilities through this tiered release mechanism, extending the phased capability release framework previously established by the Fairwind Program.",
+      "clusters": [
+        "models",
+        "safety"
+      ],
+      "suggestedRels": [
+        "fairwind-program",
+        "gemini-titanium",
+        "gemini-co"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "domain": "blog.google",
+          "title": "The latest AI news we announced in December 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Fairwind Beacon (Google DeepMind Tiered Access Tier)",
+      "nodeType": "product",
+      "proposalReason": "Extends the Fairwind Program terminology with a named sub-tier; relevant to tracking how Google structures controlled capability releases."
+    },
+    {
+      "id": "lyria-4",
+      "label": "Lyria 4",
+      "workingDef": "Google's fourth-generation AI music generation model, announced December 2026. Described as designed to 'collaborate like a partner in the studio,' Lyria 4 pre-structures a song into timestamped sections with identified instruments before generating audio, enabling granular revision of individual verses or stems. Available in Google Flow Music, Gemini API, AI Studio, and YouTube.",
+      "clusters": [
+        "models",
+        "tools"
+      ],
+      "suggestedRels": [
+        "google-co",
+        "ai-assisted-filmmaking",
+        "ai-music-generation",
+        "multimodal"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "domain": "blog.google",
+          "title": "The latest AI news we announced in December 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Lyria 4 (Google AI Music Generation Model)",
+      "nodeType": "product",
+      "proposalReason": "Named model iteration worth tracking; the timestamped sectional generation approach is a notable framing for AI music co-production."
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "label": "Gemini Live Duplex 1",
+      "workingDef": "Google DeepMind's first full-duplex model capable of simultaneous seeing, hearing, and speaking, announced December 2026. Builds on Gemini 4 Live and extends the full-duplex conversational AI paradigm to audio-visual simultaneous interaction, complemented by Gemini Live 1 which powers the global voice engine in the mobile Gemini app.",
+      "clusters": [
+        "models",
+        "tools"
+      ],
+      "suggestedRels": [
+        "gemini-4-live",
+        "full-duplex-conversational-ai",
+        "voice-ai",
+        "gemini",
+        "google-co",
+        "multimodal"
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "domain": "blog.google",
+          "title": "The latest AI news we announced in December 2026",
+          "sourceLabel": "Google AI Blog",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Gemini Live Duplex 1 (Google DeepMind Full-Duplex Audio-Visual Model)",
+      "nodeType": "product",
+      "proposalReason": "Extends the full-duplex voice AI category to multimodal (audio-visual); new named product entry worth tracking alongside related longlist terms."
+    },
+    {
+      "id": "claude-opus-56",
+      "label": "Claude Opus 5.6",
+      "workingDef": "A model variant mentioned by Simon Willison as succeeding GPT-6.3 Astra in his video editing workflow for the Datasette advent calendar, described as offering 'improved skills at video editing' sufficient to match or slightly exceed manual human editing. First sighting in this article; no independent corroboration yet.",
+      "clusters": [
+        "models",
+        "tools"
+      ],
+      "suggestedRels": [
+        "claude",
+        "claude-opus-55",
+        "gpt63-astra",
+        "ai-assisted-filmmaking",
+        "coding-agent"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+          "domain": "simonwillison.net",
+          "title": "Datasette video advent calendar retrospective",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-29T20:24:35+00:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Claude Opus 5.6 (Anthropic)",
+      "nodeType": "product"
+    },
+    {
+      "id": "opentelemetry-datasette",
+      "label": "OpenTelemetry Tracing (Datasette)",
+      "workingDef": "The integration of OpenTelemetry (OTel) distributed tracing into Datasette, shipping in Datasette 1.0a41, enabling query-level performance observability for SQLite-backed applications. Cited in this article as a tool for diagnosing slow SQL. Relates to the broader ML observability cluster — applying distributed systems tracing conventions to data/AI tooling rather than to model inference pipelines.",
+      "clusters": [
+        "technical",
+        "tools"
+      ],
+      "suggestedRels": [
+        "ml-observability",
+        "datasette-agent",
+        "llmops"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+          "domain": "simonwillison.net",
+          "title": "Datasette video advent calendar retrospective",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-29T20:24:35+00:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "OpenTelemetry Integration for Datasette"
+    },
+    {
+      "id": "post-labor-society",
+      "label": "Post-Labor Society",
+      "workingDef": "A speculative framing for a future social order in which AI systems perform most or all economically productive work, rendering human labor largely unnecessary. Used by techno-optimists (including, per this article, Meta's AI chief) to describe an abundance scenario enabled by AI productivity gains. Contested: critics argue this framing obscures distributional questions about who captures the gains and elides structural harms in the transition; labor economists note that prior automation waves did not produce labor-free societies; and the framing is used in both utopian (abundance, redistribution) and dystopian (permanent underclass) registers depending on the speaker's priors about governance and wealth redistribution.",
+      "clusters": [
+        "work",
+        "critical"
+      ],
+      "suggestedRels": [
+        "digital-labor",
+        "permanent-underclass",
+        "ai-exposure",
+        "ai-layoffs",
+        "services-as-software",
+        "superagency"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "domain": "theverge.com",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-29T17:44:41-05:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "proposalReason": "The article surfaces this concept explicitly through Wang's comments about AI replacing human workers and governments redistributing AI-created wealth."
+    },
+    {
+      "id": "wealth-redistribution-ai",
+      "label": "Wealth Redistribution (AI)",
+      "workingDef": "The policy proposal — raised by AI lab figures including, per this article, Meta's AI chief Alexandr Wang — that governments should redistribute productivity gains created by AI automation to workers displaced by AI. Distinct from universal basic income debates in that it ties redistribution explicitly to AI-generated economic surplus. The concept is contested: proponents treat it as a sufficient safety valve for labor displacement; critics argue that voluntary redistribution proposals from AI labs function as rhetorical cover for displacement without binding commitments; and others question whether current governance structures are capable of delivering redistribution at the required scale.",
+      "clusters": [
+        "work",
+        "critical"
+      ],
+      "suggestedRels": [
+        "digital-labor",
+        "permanent-underclass",
+        "ai-exposure",
+        "ai-layoffs",
+        "ai-productivity-paradox"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "domain": "theverge.com",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-29T17:44:41-05:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "proposalReason": "Wang explicitly raised government wealth redistribution as the response to AI-driven worker displacement, making this a named policy framing worth tracking."
+    },
+    {
+      "id": "societal-collapse-risk-ai",
+      "label": "Societal Collapse Risk (AI)",
+      "workingDef": "A category of catastrophic risk framing — articulated by some AI lab insiders, including per this article Meta's AI chief — that describes pathways by which AI development could destabilize societal structures, distinct from narrow x-risk (extinction) framings. Wang's formulation explicitly bundled bio-risk, macro-war, and AI-driven economic hollowing under a 'ways humanity could fuck itself' taxonomy. Overlaps with but is distinct from existential risk in that it emphasizes social and economic fragmentation rather than terminal outcomes. Used inconsistently across the field: effective altruist-adjacent speakers tend to conflate it with x-risk; critics argue the framing is used selectively to gesture at risk concern while continuing capability development.",
+      "clusters": [
+        "safety",
+        "critical"
+      ],
+      "suggestedRels": [
+        "catastrophic-risk",
+        "loss-of-control",
+        "ai-bubble",
+        "permanent-underclass",
+        "eacc",
+        "societal-resilience"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "domain": "theverge.com",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-29T17:44:41-05:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "proposalReason": "Wang's talk explicitly enumerated societal collapse as a named risk pathway alongside bio-risk and war, making this a distinct framing worth tracking separately from narrow extinction-risk discourse."
+    },
+    {
+      "id": "ai-lab-insider-critique",
+      "label": "AI Lab Insider Critique",
+      "workingDef": "Candid negative assessments of an AI lab's own products, culture, or prior work made by senior insiders — in this case Meta's chief AI officer Alexandr Wang characterizing Meta's previous AI work as a 'shit show' and calling Llama 4 a 'bad model' at a private event. Distinct from external criticism in that it carries evidential weight about internal conditions. The phenomenon is contested in terms of framing: labs and their spokespeople tend to characterize such statements as 'exploratory debate' or 'taken out of context'; journalists and critics treat them as rare candid disclosures; and the speakers themselves often walk statements back once public, complicating the evidentiary status of the original remarks.",
+      "clusters": [
+        "critical",
+        "companies"
+      ],
+      "suggestedRels": [
+        "ai-washing",
+        "agent-washing",
+        "trial-error-release-culture",
+        "llama",
+        "meta-co"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "domain": "theverge.com",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-29T17:44:41-05:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "proposalReason": "Wang's private remarks constitute a named pattern — senior AI lab insiders making candid negative assessments of their own products — worth tracking as a recurring phenomenon in AI organizational culture."
+    },
+    {
+      "id": "retroactive-ai-training-consent",
+      "label": "Retroactive AI Training Consent",
+      "workingDef": "A practice in which a platform updates its privacy policy to permit use of previously-collected personal data for AI model training, with the effective date preceding user notification. The Sony PlayStation case (September 2026 effective date, December 2026 notification) illustrates the pattern: data collection and policy change occur before users are informed, leaving no practical opt-out for data already gathered. Critics argue this violates the spirit of informed consent; platforms typically frame it as a clarification of existing data-use terms rather than a new permission grant.",
+      "clusters": [
+        "critical",
+        "safety"
+      ],
+      "suggestedRels": [
+        "fair-use-ai",
+        "ai-content-licensing",
+        "data-sovereignty",
+        "data-residency",
+        "synthetic-data",
+        "training"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "domain": "theverge.com",
+          "title": "PlayStation has been training AI on your personal data for months",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-29T08:57:14-05:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "Retroactive AI Training Consent (Silent Policy Backdating)",
+      "proposalReason": "A clean example of a recurring industry pattern worth tracking: retroactive privacy policy changes that expand AI training permissions without contemporaneous user notice or meaningful opt-out."
+    },
+    {
+      "id": "no-opt-out-ai-training",
+      "label": "No-Opt-Out AI Training Policy",
+      "workingDef": "A data governance posture in which a platform's terms permit personal data to be used for AI training without providing users a clear mechanism to exclude their data. Distinguished from opt-in consent models and even standard opt-out regimes by the absence of any disclosed exclusion pathway. The Sony PlayStation 2026 policy update is cited as an example. Regulators in some jurisdictions (notably the EU under GDPR) contest whether such arrangements are lawful absent explicit consent or a legitimate-interest basis.",
+      "clusters": [
+        "critical",
+        "safety"
+      ],
+      "suggestedRels": [
+        "fair-use-ai",
+        "ai-content-licensing",
+        "data-sovereignty",
+        "training",
+        "guardrails",
+        "shadow-ai"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "domain": "theverge.com",
+          "title": "PlayStation has been training AI on your personal data for months",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-29T08:57:14-05:00",
+          "firstSeen": "2026-12-29T23:05:57.255Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-29T23:05:57.255Z",
+      "dateLastSeen": "2026-12-29T23:05:57.255Z",
+      "sz": 14,
+      "fullName": "No-Opt-Out AI Training Policy (Default-In AI Training)",
+      "proposalReason": "Captures a distinct and recurring policy posture — the absence of any opt-out — which is terminologically separable from the broader fair-use and consent debates already in the graph."
     }
   ]
 }
