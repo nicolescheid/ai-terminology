@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-29T23:05:57.255Z",
-  "reviewCursor": 434,
+  "lastRunAt": "2026-12-30T23:16:18.247Z",
+  "reviewCursor": 444,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -2185,6 +2185,42 @@
       "title": "Claude’s office suite is a logical step toward workplace slopification",
       "publishedAt": "2026-12-29T08:00:00-05:00",
       "seenAt": "2026-12-29T23:05:57.255Z"
+    },
+    "03a6920f747cbb6f": {
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "title": "A quote from Helen Toner",
+      "publishedAt": "2026-12-30T12:44:22+00:00",
+      "seenAt": "2026-12-30T23:16:18.247Z"
+    },
+    "cbb9f8e25f6fdb74": {
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "publishedAt": "2026-12-30T09:28:47-05:00",
+      "seenAt": "2026-12-30T23:16:18.247Z"
+    },
+    "14b2d5809146cac6": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "publishedAt": "2026-12-30T08:00:00-05:00",
+      "seenAt": "2026-12-30T23:16:18.247Z"
+    },
+    "8914a7e818718d3d": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "title": "The year AI hacked it all",
+      "publishedAt": "2026-12-30T07:00:00-05:00",
+      "seenAt": "2026-12-30T23:16:18.247Z"
+    },
+    "1651f3127d97653f": {
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "title": "Jarvis",
+      "publishedAt": "2026-12-30T01:28:11+00:00",
+      "seenAt": "2026-12-30T23:16:18.247Z"
+    },
+    "01bbc1661e753794": {
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "title": "A quote from Amos Wenger",
+      "publishedAt": "2026-12-30T01:19:23+00:00",
+      "seenAt": "2026-12-30T23:16:18.247Z"
     }
   },
   "nodeReviews": {
@@ -3139,39 +3175,39 @@
       "reason": "No source material addresses vector databases or RAG infrastructure that would update this definition."
     },
     "vendor-lock-in": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
       "status": "keep",
-      "reason": "No source material addresses vendor lock-in in the AI context. Definition remains accurate."
+      "reason": "No source material addresses vendor lock-in, MCP, or open-weight model portability in a way that would update this definition."
     },
     "verifiability": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
       "status": "keep",
-      "reason": "No source material addresses verifiability as an AI concept. Definition remains accurate."
+      "reason": "No source material touches on verifiability as a property of AI outputs or its role in agentic autonomy decisions."
     },
     "verifiable-domain": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
       "status": "keep",
-      "reason": "No source material addresses verifiable domains in AI. Definition remains accurate."
+      "reason": "No source material addresses verifiable domains or the feedback-loop characteristics of code/calculation tasks."
     },
     "vertical-ai": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
       "status": "keep",
-      "reason": "No source material addresses vertical AI products or differentiation. Definition remains accurate."
+      "reason": "No source material addresses vertical AI, domain-specific training, or the wrapper problem."
     },
     "vibe-coding": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
-      "status": "insufficient_evidence",
-      "reason": "A Simon Willison post title ('Vibe coding and agentic engineering are getting closer than I'd like', dated 6 May 2026) is tangentially relevant and could suggest the distinction between vibe coding and agentic engineering is evolving, but no excerpt content is available to draw substantive conclusions. The existing definition, which already notes Karpathy coined 'agentic engineering' as a successor, does not require revision based on available evidence."
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "status": "keep",
+      "reason": "No source material updates or contradicts the Karpathy origin story or the relationship to agentic engineering."
     },
     "voice-ai": {
-      "lastReviewedAt": "2026-05-17T19:07:50.069Z",
-      "status": "keep",
-      "reason": "No source material addresses voice AI systems or pipelines. Definition remains accurate."
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "status": "insufficient_evidence",
+      "reason": "The Jarvis snippet from Simon Willison references OpenAI's 'Skydive' for voice-controlled 3D modelling, suggesting new voice AI products exist, but the excerpt is too brief to justify a definitional update. Worth monitoring for future sources."
     },
     "vulnpocalypse": {
-      "lastReviewedAt": "2026-05-18T19:43:41.150Z",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses Project Glasswing, Mythos, or AI-discovered zero-day vulnerability volumes. Cannot confirm or update the definition's specific claims."
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "status": "keep",
+      "reason": "The Verge 'year AI hacked it all' headline and AI security auditor piece is directionally consistent with the vulnpocalypse definition, but the excerpt contains no substantive detail that would change or extend the existing definition."
     },
     "work-iq": {
       "lastReviewedAt": "2026-05-18T19:43:41.150Z",
@@ -4027,6 +4063,21 @@
       "lastReviewedAt": "2026-12-29T23:05:57.255Z",
       "status": "keep",
       "reason": "No source material addresses uplift studies or CBRN capability thresholds that would update this definition."
+    },
+    "vibe-engineering": {
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "status": "keep",
+      "reason": "No source material addresses vibe engineering or Simon Willison's coinage of the term."
+    },
+    "vla-model": {
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "status": "keep",
+      "reason": "No source material covers VLA models or vision-language-action robotics."
+    },
+    "vllm": {
+      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "status": "keep",
+      "reason": "No source material addresses vLLM, PagedAttention, or LLM serving infrastructure."
     }
   }
 }
