@@ -34,6 +34,18 @@
       "decidedBy": "nicole",
       "sourceCount": null,
       "graphLink": "/observing/"
+    },
+    {
+      "id": "manual-2026-12-28-misalignment-report",
+      "action": "curated",
+      "term": "Misalignment Report reworded",
+      "termId": "misalignment-report",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T16:40:00.000Z",
+      "rationale": "The first version misdated the reports and cited sources that didn't use the term. The definition and both sources were replaced.",
+      "decidedBy": "nicole",
+      "sourceCount": null,
+      "graphLink": "/#misalignment-report"
     }
   ]
 }
