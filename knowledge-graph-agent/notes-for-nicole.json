@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T23:05:57.255Z",
-    "unreadCount": 10,
+    "generatedAt": "2026-12-30T14:28:46.819Z",
+    "unreadCount": 6,
     "totalCount": 470,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
@@ -12086,7 +12086,7 @@
       "writtenAt": "2026-12-26T21:24:06.485Z",
       "runId": "ad4c2c51-611f-4b4a-9bde-dc99c67cf31b",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Over-Compliance'",
       "details": "The term 'Over-Compliance' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -12098,7 +12098,8 @@
         "sourceUrl": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
         "sourceLabel": "Simon Willison's Weblog"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-30T14:28:46.819Z"
     },
     {
       "id": "048a6cb0cff54e49",
@@ -12106,7 +12107,7 @@
       "writtenAt": "2026-12-26T21:24:06.485Z",
       "runId": "ad4c2c51-611f-4b4a-9bde-dc99c67cf31b",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Self-Imposed Constraint'",
       "details": "The term 'Self-Imposed Constraint' matches the contested-cluster pattern 'responsible AI' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -12118,7 +12119,8 @@
         "sourceUrl": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
         "sourceLabel": "Simon Willison's Weblog"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-30T14:28:46.819Z"
     },
     {
       "id": "6f02f35965dfc025",
@@ -12126,7 +12128,7 @@
       "writtenAt": "2026-12-26T21:24:06.485Z",
       "runId": "ad4c2c51-611f-4b4a-9bde-dc99c67cf31b",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Contested cluster term added without naming the contestation: 'Model Export Control Directive'",
       "details": "The term 'Model Export Control Directive' matches the contested-cluster pattern 'frontier model' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
       "evidence": {
@@ -12138,7 +12140,8 @@
         "sourceUrl": "https://www.anthropic.com/news/policy",
         "sourceLabel": "Anthropic Newsroom"
       },
-      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case.",
+      "readAt": "2026-12-30T14:28:46.819Z"
     },
     {
       "id": "97c70bd54066357e",
@@ -12146,7 +12149,7 @@
       "writtenAt": "2026-12-26T21:24:06.485Z",
       "runId": "ad4c2c51-611f-4b4a-9bde-dc99c67cf31b",
       "phase": 1,
-      "status": "unread",
+      "status": "read",
       "subject": "Throughput cap hit: pendingProposalsBeforePause (limit 10, current 14)",
       "details": "Would exceed cap of 10 pending proposals (current: 14). Approve or reject pending items in proposals.json before Lexi queues more.",
       "evidence": {
@@ -12163,7 +12166,8 @@
         "suppressedReason": "A fresh, documented real-world example (Opus 5.6 silently stripping protein sequences from SFT data, noted by an Anthropic researcher on Simon Willison's blog) directly illustrates the concept and adds concrete grounding worth incorporating.",
         "source": "definition-review"
       },
-      "suggestedAction": "Approve or reject the oldest pending proposals so Lexi can resume queueing new ones."
+      "suggestedAction": "Approve or reject the oldest pending proposals so Lexi can resume queueing new ones.",
+      "readAt": "2026-12-30T14:28:46.819Z"
     },
     {
       "id": "c7d9b125dd132cc1",
@@ -12361,6 +12365,7 @@
     "Vc0HjBU5KJ5RW_Wr": "2026-12-06T00:37:39.344Z",
     "J9BJMCqa-uHpOttY": "2026-12-08T08:13:53.666Z",
     "ISD6K3o-BJUpNImu": "2026-12-12T12:20:34.714Z",
-    "BDTL37-RtzjTb8N6": "2026-12-25T01:10:10.239Z"
+    "BDTL37-RtzjTb8N6": "2026-12-25T01:10:10.239Z",
+    "UHUn-Rjnf48bHVtX": "2026-12-30T14:28:46.819Z"
   }
 }
