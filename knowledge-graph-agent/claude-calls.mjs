@@ -138,12 +138,26 @@ export async function reviewDefinitions(nodesToReview, articles, config, client)
  * Send a json_schema-constrained Messages API request and return the
  * parsed JSON from the first text block. Throws if the response has no
  * text block (which would indicate a refusal or unusual stop_reason).
+ *
+ * A reply can arrive cut off, which leaves JSON that doesn't parse. That
+ * ended the 2026-12-25 run, so ask once more before giving up. The error
+ * carries stop_reason, because the original log couldn't say why the reply
+ * was cut off ("max_tokens" would mean maxTokensPerCall is too low).
  */
 export async function callStructuredOutput(client, params) {
-  const response = await client.messages.create(params);
-  const textBlock = response.content.find(block => block.type === "text");
-  if (!textBlock) {
-    throw new Error(`Claude response contained no text block (stop_reason: ${response.stop_reason}).`);
+  const attempts = 2;
+  for (let attempt = 1; ; attempt++) {
+    const response = await client.messages.create(params);
+    const textBlock = response.content.find(block => block.type === "text");
+    if (!textBlock) {
+      throw new Error(`Claude response contained no text block (stop_reason: ${response.stop_reason}).`);
+    }
+    try {
+      return JSON.parse(textBlock.text);
+    } catch (err) {
+      const why = `Claude reply was not valid JSON (stop_reason: ${response.stop_reason}, ${textBlock.text.length} characters): ${err.message}`;
+      if (attempt >= attempts) throw new Error(why, { cause: err });
+      console.warn(`${why} Asking once more.`);
+    }
   }
-  return JSON.parse(textBlock.text);
 }

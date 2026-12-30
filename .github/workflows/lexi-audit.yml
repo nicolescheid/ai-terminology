@@ -78,8 +78,7 @@ jobs:
             git commit -m "Lexi audit $(date -u +%Y-%m-%d)" \
               -m "Auto-committed by .github/workflows/lexi-audit.yml"
             # Defensive: see lexi-run.yml — remote may have moved during run.
-            git pull --rebase --strategy-option=theirs origin main
-            git push
+            bash .github/scripts/push-with-retry.sh
             echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi
 

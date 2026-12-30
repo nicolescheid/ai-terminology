@@ -60,8 +60,7 @@ jobs:
             echo "No build stamp change — skipping commit."
           else
             git commit -m "Build stamp $SHORT [skip ci]"
-            git pull --rebase --strategy-option=theirs origin main
-            git push
+            bash .github/scripts/push-with-retry.sh
           fi
 
   deploy:
