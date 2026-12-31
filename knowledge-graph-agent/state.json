@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-30T23:16:18.247Z",
-  "reviewCursor": 444,
+  "lastRunAt": "2026-12-31T23:10:08.851Z",
+  "reviewCursor": 454,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -2221,6 +2221,18 @@
       "title": "A quote from Amos Wenger",
       "publishedAt": "2026-12-30T01:19:23+00:00",
       "seenAt": "2026-12-30T23:16:18.247Z"
+    },
+    "5ad9c8e16bd3f669": {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-31T23:10:08.851Z"
+    },
+    "c6effd7a310eec97": {
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "title": "2026’s biggest power play",
+      "publishedAt": "2026-12-31T07:00:00-05:00",
+      "seenAt": "2026-12-31T23:10:08.851Z"
     }
   },
   "nodeReviews": {
@@ -3190,24 +3202,24 @@
       "reason": "No source material addresses verifiable domains or the feedback-loop characteristics of code/calculation tasks."
     },
     "vertical-ai": {
-      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
       "status": "keep",
-      "reason": "No source material addresses vertical AI, domain-specific training, or the wrapper problem."
+      "reason": "No source material addresses vertical AI definitions or domain-specific AI differentiation."
     },
     "vibe-coding": {
-      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
       "status": "keep",
-      "reason": "No source material updates or contradicts the Karpathy origin story or the relationship to agentic engineering."
+      "reason": "No source material references vibe coding, Karpathy, or related terminology."
     },
     "voice-ai": {
-      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
-      "status": "insufficient_evidence",
-      "reason": "The Jarvis snippet from Simon Willison references OpenAI's 'Skydive' for voice-controlled 3D modelling, suggesting new voice AI products exist, but the excerpt is too brief to justify a definitional update. Worth monitoring for future sources."
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
+      "status": "keep",
+      "reason": "No source material addresses voice AI, speech recognition, or conversational latency."
     },
     "vulnpocalypse": {
-      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
       "status": "keep",
-      "reason": "The Verge 'year AI hacked it all' headline and AI security auditor piece is directionally consistent with the vulnpocalypse definition, but the excerpt contains no substantive detail that would change or extend the existing definition."
+      "reason": "No source material addresses AI-discovered vulnerabilities, zero-days, or security patching pipelines."
     },
     "work-iq": {
       "lastReviewedAt": "2026-05-18T19:43:41.150Z",
@@ -4065,19 +4077,34 @@
       "reason": "No source material addresses uplift studies or CBRN capability thresholds that would update this definition."
     },
     "vibe-engineering": {
-      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
       "status": "keep",
-      "reason": "No source material addresses vibe engineering or Simon Willison's coinage of the term."
+      "reason": "No source material references vibe engineering, Simon Willison, or agentic engineering naming conventions."
     },
     "vla-model": {
-      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
       "status": "keep",
-      "reason": "No source material covers VLA models or vision-language-action robotics."
+      "reason": "No source material addresses vision-language-action models or physical robotics."
     },
     "vllm": {
-      "lastReviewedAt": "2026-12-30T23:16:18.247Z",
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
       "status": "keep",
-      "reason": "No source material addresses vLLM, PagedAttention, or LLM serving infrastructure."
+      "reason": "No source material references vLLM, PagedAttention, or LLM serving engines."
+    },
+    "wafer-scale-engine": {
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
+      "status": "keep",
+      "reason": "No source material addresses Cerebras, wafer-scale chips, or token generation hardware."
+    },
+    "watermarking": {
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
+      "status": "keep",
+      "reason": "No source material addresses watermarking, C2PA, SynthID, or content credentials."
+    },
+    "word-error-rate": {
+      "lastReviewedAt": "2026-12-31T23:10:08.851Z",
+      "status": "keep",
+      "reason": "No source material addresses speech recognition metrics or word error rate."
     }
   }
 }

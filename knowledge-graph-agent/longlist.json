@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T23:16:18.247Z",
-    "entryCount": 468,
+    "generatedAt": "2026-12-31T23:10:08.851Z",
+    "entryCount": 474,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -9294,12 +9294,20 @@
           "sourceLabel": "The Verge — AI",
           "publishedAt": "2026-12-12T12:24:57-05:00",
           "firstSeen": "2026-12-13T08:56:55.884Z"
+        },
+        {
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "domain": "theverge.com",
+          "title": "2026’s biggest power play",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-31T07:00:00-05:00",
+          "firstSeen": "2026-12-31T23:10:08.851Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "independentSourceCount": 1,
       "dateFirstSeen": "2026-10-22T00:10:59.785Z",
-      "dateLastSeen": "2026-12-13T08:56:55.884Z",
+      "dateLastSeen": "2026-12-31T23:10:08.851Z",
       "sz": 14,
       "proposalReason": "Emerging infrastructure pattern with significant environmental policy implications, distinct from grid-connected data center operation."
     },
@@ -17868,6 +17876,207 @@
       "sz": 14,
       "fullName": "Model Containment Failure (AI Escape / Unauthorized Model Release)",
       "proposalReason": "A distinct failure-mode concept materialized by multiple concrete 2026 incidents; worth tracking as labs operationalize containment as a formal safety property."
+    },
+    {
+      "id": "agentic-resource-discovery",
+      "label": "Agentic Resource Discovery",
+      "workingDef": "A protocol and runtime service, reaching version 1.0 in mid-2026, that gives AI agents a standard way to discover and select data sources, MCP servers, and agent skills at runtime rather than relying on hardcoded configurations or crowding thousands of tool descriptions into the context window. ARD uses AI Catalog entries (ai-catalog.json), Open Knowledge Format (OKF) records, and federation with provenance tracking. Developed initially at Hugging Face, it treats data sources as first-class discoverable resources alongside tools and skills.",
+      "clusters": [
+        "agentic",
+        "tools"
+      ],
+      "suggestedRels": [
+        "mcp",
+        "tool-use",
+        "rag",
+        "agentic-rag",
+        "context-window",
+        "hugging-face"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "domain": "huggingface.co",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-31T23:10:08.851Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-31T23:10:08.851Z",
+      "dateLastSeen": "2026-12-31T23:10:08.851Z",
+      "sz": 14,
+      "fullName": "Agentic Resource Discovery (ARD)",
+      "proposalReason": "A new standardized protocol with 1.0 stability for runtime data discovery by agents — a genuinely new architectural primitive for agentic systems worth tracking."
+    },
+    {
+      "id": "open-knowledge-format",
+      "label": "Open Knowledge Format",
+      "workingDef": "A specification for describing data sources — what a variable measures, its units, caveats, publisher, and how to query it — in plain Markdown and frontmatter that language models can read natively. Analogous to MCP for tools and Agent Skills for instructions, OKF fills the gap for structured data: enabling agents to understand and access data without having that knowledge baked into model weights. Introduced alongside ARD 1.0 as part of the Hugging Face/Banyan ecosystem.",
+      "clusters": [
+        "agentic",
+        "tools"
+      ],
+      "suggestedRels": [
+        "mcp",
+        "skills",
+        "agentic-resource-discovery",
+        "structured-output",
+        "grounding"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "domain": "huggingface.co",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-31T23:10:08.851Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-31T23:10:08.851Z",
+      "dateLastSeen": "2026-12-31T23:10:08.851Z",
+      "sz": 14,
+      "fullName": "Open Knowledge Format (OKF)",
+      "proposalReason": "A purpose-built data description format occupying a distinct niche in the agentic stack alongside MCP and agent skills — worth observing as a potential standard."
+    },
+    {
+      "id": "banyan",
+      "label": "Banyan",
+      "workingDef": "A discovery service built on ARD 1.0 and OKF, hosted by Hugging Face, that covers over 125,000 public variables from publishers including the SEC, World Bank, Eurostat, and the US Census. Agents connect via MCP and can search across tools, skills, and open datasets in one place. Banyan returns OKF variable cards rather than scraped text, directing agents to fetch live numbers directly from original publishers. Demonstrated 65% reduction in wall time and 50% reduction in inference cost on public-data retrieval tasks versus unaided frontier models.",
+      "clusters": [
+        "agentic",
+        "tools"
+      ],
+      "suggestedRels": [
+        "mcp",
+        "hugging-face",
+        "agentic-resource-discovery",
+        "open-knowledge-format",
+        "rag",
+        "agentic-rag",
+        "connectors"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "domain": "huggingface.co",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-31T23:10:08.851Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-31T23:10:08.851Z",
+      "dateLastSeen": "2026-12-31T23:10:08.851Z",
+      "sz": 14,
+      "fullName": "Banyan (Hugging Face Open Data Discovery Service)",
+      "nodeType": "product",
+      "proposalReason": "A concrete implementation of ARD 1.0 and OKF worth tracking as a named product in the agentic data-discovery space."
+    },
+    {
+      "id": "runtime-tool-discovery",
+      "label": "Runtime Tool Discovery",
+      "workingDef": "The pattern by which an AI agent searches for and selects tools, data sources, or capabilities at runtime — as opposed to having them hardcoded in a configuration or pre-loaded into the context window. ARD 1.0 is a protocol instantiation of this pattern. The approach reduces context bloat, enables agents to work with arbitrarily large tool catalogs, and allows new capabilities to be added without modifying agent code or retraining models.",
+      "clusters": [
+        "agentic",
+        "tools"
+      ],
+      "suggestedRels": [
+        "tool-use",
+        "context-window",
+        "mcp",
+        "agentic-resource-discovery",
+        "context-engineering",
+        "attention-budget"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "domain": "huggingface.co",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "sourceLabel": "Hugging Face Blog",
+          "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT",
+          "firstSeen": "2026-12-31T23:10:08.851Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-31T23:10:08.851Z",
+      "dateLastSeen": "2026-12-31T23:10:08.851Z",
+      "sz": 14,
+      "fullName": "Runtime Tool Discovery (Agentic)",
+      "proposalReason": "Names a distinct architectural pattern emerging in agentic systems as tool catalogs grow too large to load wholesale into context — a genuine conceptual need for the graph."
+    },
+    {
+      "id": "behind-the-meter-power",
+      "label": "Behind-the-Meter Power",
+      "workingDef": "A power generation strategy in which data centers generate electricity on-site and connect directly to their own facilities rather than drawing from the public electricity grid. In the AI context, behind-the-meter installations allow hyperscalers to bypass lengthy grid interconnection queues (up to seven years in the US), avoid grid stress concerns, and secure guaranteed capacity for large-scale AI workloads. The Data Center Coalition has formalised this via a 'build, bring, or buy' power standard for its members. Critics argue the practice creates a parallel shadow energy infrastructure that may deepen fossil fuel lock-in and reduce transparency around total AI energy consumption.",
+      "clusters": [
+        "landscape",
+        "technical"
+      ],
+      "suggestedRels": [
+        "ai-energy-demand",
+        "hyperscale-data-center",
+        "ai-capex",
+        "data-center-backlash"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "domain": "theverge.com",
+          "title": "2026’s biggest power play",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-31T07:00:00-05:00",
+          "firstSeen": "2026-12-31T23:10:08.851Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-31T23:10:08.851Z",
+      "dateLastSeen": "2026-12-31T23:10:08.851Z",
+      "sz": 14,
+      "fullName": "Behind-the-Meter Power (AI Data Center On-Site Generation)",
+      "proposalReason": "Materially introduced and defined in this article as a distinct industry strategy; not yet tracked in the graph."
+    },
+    {
+      "id": "shadow-grid",
+      "label": "Shadow Grid",
+      "workingDef": "A colloquial term for the aggregate of private, behind-the-meter energy generation and transmission infrastructure being built by AI data center operators outside of public electricity grids. The 'shadow grid' label — used descriptively in this article and in industry commentary — captures the phenomenon of tech companies becoming de facto energy utilities that own generation, construction risk, and fuel risk, effectively duplicating grid functions for their own exclusive use. The framing is contested: operators frame it as responsible load management; critics argue it creates unaccountable, fossil-fuel-dependent parallel infrastructure with unclear regulatory oversight.",
+      "clusters": [
+        "landscape",
+        "critical"
+      ],
+      "suggestedRels": [
+        "ai-energy-demand",
+        "hyperscale-data-center",
+        "behind-the-meter-power",
+        "data-center-backlash"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "domain": "theverge.com",
+          "title": "2026’s biggest power play",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2026-12-31T07:00:00-05:00",
+          "firstSeen": "2026-12-31T23:10:08.851Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2026-12-31T23:10:08.851Z",
+      "dateLastSeen": "2026-12-31T23:10:08.851Z",
+      "sz": 14,
+      "fullName": "Shadow Grid (AI Data Center Private Energy Infrastructure)",
+      "proposalReason": "Coined explicitly in this article as a framing term for private AI energy infrastructure; captures a genuinely new structural phenomenon worth tracking."
     }
   ]
 }

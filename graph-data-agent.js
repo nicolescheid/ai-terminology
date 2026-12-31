@@ -1,7 +1,7 @@
 window.AGENT_GRAPH_PATCH = {
   "meta": {
-    "generatedAt": "2026-12-30T23:18:26.827Z",
-    "sourceCount": 6,
+    "generatedAt": "2026-12-31T23:10:08.851Z",
+    "sourceCount": 2,
     "note": "Agent-managed overlay. Graph-affecting changes are routed through the permissions matrix (actions.mjs) — see proposals.json for pending items."
   },
   "nodes": [

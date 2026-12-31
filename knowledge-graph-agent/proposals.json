@@ -1,8 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T23:18:26.827Z",
-    "pendingCount": 3,
-    "approvedCount": 0,
+    "generatedAt": "2026-12-31T23:11:14.459Z",
+    "pendingCount": 4,
     "appliedCount": 68,
     "rejectedCount": 11,
     "note": "Lexi proposals queue. Actions gated as PROPOSE land here as status: 'pending'. Edit a proposal's status to 'approved' or 'rejected' and run the apply step (TBD) to commit."
@@ -5224,6 +5223,80 @@
       "tier": "nicole",
       "tierReason": "reviewer flagged it: sources do not support, other",
       "digestId": "D-20261229-1558",
+      "digestN": 1
+    },
+    {
+      "id": "44c7a77697ba3eeb",
+      "action": "promote_to_graph",
+      "gate": "propose",
+      "proposedAt": "2026-12-31T23:11:14.459Z",
+      "status": "pending",
+      "source": "promote-eligibility-scan",
+      "target": {
+        "kind": "longlist_entry",
+        "id": "skydive-openai"
+      },
+      "payload": {
+        "graphNode": {
+          "id": "skydive-openai",
+          "label": "Skydive",
+          "clusters": [
+            "tools",
+            "agentic"
+          ],
+          "sz": 14,
+          "def": "OpenAI's voice-activated computer-use interface, described in this article as 'impressive but less important than it seems' — a product enabling voice-driven agentic interaction with computers. First sighted here as a named product release; distinct from the existing computer-use capability node.",
+          "rels": [
+            "computer-use",
+            "voice-ai",
+            "agentic-era"
+          ],
+          "refs": [
+            {
+              "n": 1,
+              "src": "Stratechery, Fri, 18 Dec 2026 18:00:00 +0000",
+              "q": "2026.51: Widgets and Workbenches Stratechery"
+            },
+            {
+              "n": 2,
+              "src": "Simon Willison's Weblog, 2026-12-30T01:28:11+00:00",
+              "q": "Jarvis Simon Willison's Weblog"
+            }
+          ],
+          "fullName": "Skydive (OpenAI)",
+          "nodeType": "product"
+        }
+      },
+      "reason": "2 sources, 2 independent (stratechery.com + simonwillison.net), 3d on longlist. Trusted: stratechery.com, simonwillison.net.",
+      "runId": "11250442-5c50-4081-b084-23cd58afafb5",
+      "review": {
+        "verdict": "flag",
+        "summary": "The definition attributes the quote 'impressive but less important than it seems' to the article, but neither excerpt contains it; Stratechery actually calls Skydive 'a incredible product.' Both sources do confirm Skydive as OpenAI's voice-activated computer-use interface, but the misquote and the source-relative wording ('this article', 'first sighted here') need fixing.",
+        "sources_support": "partially_supports",
+        "duplicate_of": "",
+        "nearest_node_id": "operator",
+        "nearest_relation": "sibling OpenAI computer-use product; instance of computer-use",
+        "is_fad": false,
+        "contested_framing": "not_applicable",
+        "edit_size": "not_applicable",
+        "flags": [
+          "factual_error",
+          "sources_do_not_support",
+          "other"
+        ],
+        "nearest": {
+          "id": "operator",
+          "label": "Operator",
+          "relation": "sibling OpenAI computer-use product; instance of computer-use"
+        },
+        "model": "claude-opus-5-5",
+        "promptVersion": "reviewer-v1",
+        "reviewedAt": "2026-12-31T23:11:19.841Z",
+        "sourcesChecked": 2
+      },
+      "tier": "nicole",
+      "tierReason": "reviewer flagged it: factual error, sources do not support, other",
+      "digestId": "D-20261231-f673",
       "digestN": 1
     }
   ],

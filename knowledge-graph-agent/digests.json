@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T01:31:48.356Z",
-    "count": 21,
+    "generatedAt": "2026-12-31T23:11:19.969Z",
+    "count": 22,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -1813,6 +1813,55 @@
       "waitingEarlier": 9,
       "thread": [],
       "subject": "1 item to review [Lexi D-20261229-1558]"
+    },
+    {
+      "id": "D-20261231-f673",
+      "createdAt": "2026-12-31T23:11:19.969Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2027-01-03T23:11:19.969Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "44c7a77697ba3eeb",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Skydive",
+          "termId": "skydive-openai",
+          "definition": "OpenAI's voice-activated computer-use interface, described in this article as 'impressive but less important than it seems' — a product enabling voice-driven agentic interaction with computers. First sighted here as a named product release; distinct from the existing computer-use capability node.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Stratechery: 2026.51: Widgets and Workbenches",
+              "url": "https://stratechery.com/2026/widgets-and-workbenches/"
+            },
+            {
+              "label": "Simon Willison's Weblog: Jarvis",
+              "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+            }
+          ],
+          "nearest": {
+            "id": "operator",
+            "label": "Operator",
+            "relation": "sibling OpenAI computer-use product; instance of computer-use"
+          },
+          "rationale": "2 sources, 2 independent (stratechery.com + simonwillison.net), 3d on longlist. Trusted: stratechery.com, simonwillison.net.",
+          "review": {
+            "verdict": "flag",
+            "summary": "The definition attributes the quote 'impressive but less important than it seems' to the article, but neither excerpt contains it; Stratechery actually calls Skydive 'a incredible product.' Both sources do confirm Skydive as OpenAI's voice-activated computer-use interface, but the misquote and the source-relative wording ('this article', 'first sighted here') need fixing.",
+            "flags": [
+              "factual_error",
+              "sources_do_not_support",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: factual error, sources do not support, other"
+        }
+      ],
+      "waitingEarlier": 3,
+      "thread": []
     }
   ]
 }
