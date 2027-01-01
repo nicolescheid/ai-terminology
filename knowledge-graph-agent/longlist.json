@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T23:10:08.851Z",
-    "entryCount": 474,
+    "generatedAt": "2027-01-01T23:15:32.850Z",
+    "entryCount": 489,
     "note": "Lexi-managed Tier 2 longlist — terms under observation, awaiting evidence to support promotion to the graph (Tier 1)."
   },
   "entries": [
@@ -16040,12 +16040,20 @@
           "sourceLabel": "Anthropic Newsroom",
           "publishedAt": null,
           "firstSeen": "2026-12-26T21:24:06.485Z"
+        },
+        {
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "domain": "theverge.com",
+          "title": "Meet the new tech laws of 2027",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T08:00:00-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
         }
       ],
-      "sourceCount": 1,
-      "independentSourceCount": 1,
+      "sourceCount": 2,
+      "independentSourceCount": 2,
       "dateFirstSeen": "2026-12-26T21:24:06.485Z",
-      "dateLastSeen": "2026-12-26T21:24:06.485Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
       "sz": 14,
       "fullName": "Transparency in Frontier AI Act (California Frontier AI Disclosure Law)"
     },
@@ -18077,6 +18085,484 @@
       "sz": 14,
       "fullName": "Shadow Grid (AI Data Center Private Energy Infrastructure)",
       "proposalReason": "Coined explicitly in this article as a framing term for private AI energy infrastructure; captures a genuinely new structural phenomenon worth tracking."
+    },
+    {
+      "id": "ai-voice-recorder",
+      "label": "AI Voice Recorder",
+      "workingDef": "A category of consumer hardware devices — including AI pins, card-shaped recorders, and recording earbuds — designed to continuously or passively capture ambient audio and automatically produce transcriptions and AI-generated summaries. Plaud is a prominent brand in this category with over 3 million users. The category raises distinct privacy concerns because recordings capture third parties who have not consented to being recorded or to having their speech processed by cloud AI services.",
+      "clusters": [
+        "security",
+        "human"
+      ],
+      "suggestedRels": [
+        "voice-ai",
+        "shadow-ai",
+        "data-sovereignty",
+        "ai-companion"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "domain": "theverge.com",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T16:08:31-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "AI Voice Recorder (Always-On AI Recording Device)",
+      "nodeType": "product",
+      "proposalReason": "Distinct product category with compounding privacy/security implications distinct from voice AI generally — third-party non-consent is an important definitional feature."
+    },
+    {
+      "id": "luxury-surveillance",
+      "label": "Luxury Surveillance",
+      "workingDef": "A framing — used by privacy advocates and technology journalists (notably cited at The Verge) — describing consumer AI devices that users voluntarily purchase and carry that continuously surveil the user's environment, including third parties who have not consented. The term contrasts with state surveillance by emphasising the consumer's active role in adopting and funding the surveillance infrastructure. The framing is contested: device manufacturers characterise the same products as productivity and memory tools; critics argue the voluntary framing obscures structural coercion and third-party harm.",
+      "clusters": [
+        "human",
+        "security"
+      ],
+      "suggestedRels": [
+        "voice-ai",
+        "shadow-ai",
+        "data-sovereignty",
+        "ai-companion"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "domain": "theverge.com",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T16:08:31-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "Luxury Surveillance (Consumer AI Privacy Pattern)",
+      "proposalReason": "A recurring editorial framing at The Verge with definitional legs — names a real phenomenon that bridges consumer tech, privacy, and AI deployment patterns."
+    },
+    {
+      "id": "ai-cloud-storage-breach",
+      "label": "Cloud Storage Data Breach (AI)",
+      "workingDef": "A security incident pattern specific to AI services in which an unauthorised actor gains access to cloud storage containing user-generated AI outputs — transcriptions, summaries, embeddings, or recordings — rather than (or in addition to) traditional personal data like credentials. The Plaud breach (December 2026) exemplifies the pattern: AWS-hosted recordings and AI summaries were accessed before the company detected the intrusion. The category is distinct from generic cloud breaches because the exposed data is semantically rich, often includes third-party speech, and may include AI-generated inferences about individuals.",
+      "clusters": [
+        "security"
+      ],
+      "suggestedRels": [
+        "voice-ai",
+        "data-sovereignty",
+        "shadow-ai",
+        "ai-incident"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "domain": "theverge.com",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T16:08:31-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "AI Cloud Storage Data Breach (AI-Generated Content Exposure)",
+      "proposalReason": "Names an emerging and practically important breach pattern distinct from credential leaks — the semantic richness of AI-processed output makes these incidents a different risk class."
+    },
+    {
+      "id": "third-party-data-disclosure",
+      "label": "Third-Party Data Disclosure",
+      "workingDef": "The unintentional or undisclosed sharing of user data — including chat histories, location information, or behavioural signals — with external vendors integrated into an AI platform's operational stack (e.g., fraud-detection, analytics, or trust-and-safety services). Distinct from deliberate data-sharing policies; typically surfaces when a vendor integration is broader in scope than intended or disclosed to users. The Anthropic/Sift incident (2024–2026) is a documented instance: chat titles, location data, and pre-filled prompt URLs were sent to Sift without users being informed.",
+      "clusters": [
+        "security",
+        "critical"
+      ],
+      "suggestedRels": [
+        "anthropic-co",
+        "claude-ai",
+        "shadow-ai",
+        "privacy-by-design",
+        "data-residency"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "domain": "theverge.com",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T11:56:47-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "proposalReason": "A newly surfaced incident category relevant to AI privacy governance; the term captures a recurring failure mode (vendor integrations that exceed disclosed scope) worth tracking as AI platforms multiply third-party dependencies."
+    },
+    {
+      "id": "ai-fraud-detection-integration",
+      "label": "AI Fraud Detection Integration",
+      "workingDef": "The use of third-party trust-and-safety or fraud-prevention platforms (such as Sift) embedded within AI product pipelines to detect fake accounts, bot activity, or abuse patterns. These integrations typically require passing user behavioural signals — which may include metadata about interactions — to the vendor, creating tension between fraud prevention goals and user privacy expectations. The Anthropic/Sift case illustrates how the data scope of such integrations may exceed what users or even the integrating company intended.",
+      "clusters": [
+        "security",
+        "business"
+      ],
+      "suggestedRels": [
+        "anthropic-co",
+        "claude-ai",
+        "shadow-ai",
+        "guardrails",
+        "data-residency"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "domain": "theverge.com",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T11:56:47-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "proposalReason": "Captures a specific and under-examined infrastructure layer in AI products that creates privacy risk; likely to recur across the industry as fraud detection becomes standard in AI consumer platforms."
+    },
+    {
+      "id": "vendor-privacy-audit",
+      "label": "Vendor Privacy Audit",
+      "workingDef": "A systematic review by an AI company of its third-party vendor relationships and associated data flows, typically triggered by a privacy incident or public disclosure. Encompasses assessment of what data is being shared with vendors, whether that sharing is necessary and disclosed, and what data-retention or deletion obligations apply. Distinct from a model behavioral audit; focused on the data-pipeline layer of AI platform operations. Anthropic's CTO publicly committed to conducting such an audit following the Sift disclosure.",
+      "clusters": [
+        "security",
+        "business"
+      ],
+      "suggestedRels": [
+        "anthropic-co",
+        "behavioral-audit",
+        "privacy-by-design",
+        "data-residency",
+        "agent-governance"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "domain": "theverge.com",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T11:56:47-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "proposalReason": "An emerging governance practice category for AI companies managing complex vendor ecosystems; likely to become a standard compliance term as AI privacy incidents multiply."
+    },
+    {
+      "id": "raise-act",
+      "label": "RAISE Act",
+      "workingDef": "New York's Responsible AI Safety and Education Act, requiring frontier AI model developers to develop and publish safety frameworks and to report major safety incidents to the state attorney general. The law was significantly narrowed from its original form before signing: the definition of 'frontier models' was tightened, developers with ≤$500 million in annual gross revenue were exempted, and civil penalties were reduced substantially. It is comparable in scope to California's Transparency in Frontier Artificial Intelligence Act (TFAIA/SB 53).",
+      "clusters": [
+        "critical",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "frontier-model",
+        "system-card",
+        "high-risk-ai-system",
+        "critical-safety-incident",
+        "misalignment-report"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "domain": "theverge.com",
+          "title": "Meet the new tech laws of 2027",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T08:00:00-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "New York Responsible AI Safety and Education Act (RAISE Act)",
+      "proposalReason": "A new longlist candidate for tracking state-level AI governance mandates on frontier developers."
+    },
+    {
+      "id": "algorithmic-feed-ban",
+      "label": "Algorithmic Feed Ban",
+      "workingDef": "A category of US state laws — exemplified by New York's SAFE for Kids Act — that prohibit social media platforms from serving algorithmically recommended content feeds or late-night notifications to users under 18 without verified parental consent. Platforms must implement age verification to gate these features. The term covers an emerging regulatory pattern across multiple states rather than a single statute.",
+      "clusters": [
+        "critical",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "ai-content-labelling",
+        "high-risk-ai-system",
+        "guardrails"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "domain": "theverge.com",
+          "title": "Meet the new tech laws of 2027",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T08:00:00-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "Algorithmic Feed Ban for Minors (State-Level Social Media Regulation)",
+      "proposalReason": "A new longlist candidate naming a regulatory pattern (state-level algorithmic feed restrictions for minors) that is accumulating momentum and will likely appear repeatedly as more states act."
+    },
+    {
+      "id": "daaa",
+      "label": "Digital Age Assurance Act",
+      "workingDef": "California legislation requiring operating system providers (e.g., Apple, Google) to collect user age in device accounts and transmit an age-range signal to apps, allowing platforms to serve age-appropriate features without requiring stricter individual verification methods such as facial scans or government ID. Endorsed by Google, the law takes a platform-layer approach to age-gating, potentially influencing federal discussions on minors' online access.",
+      "clusters": [
+        "critical",
+        "landscape"
+      ],
+      "suggestedRels": [
+        "high-risk-ai-system",
+        "guardrails",
+        "privacy-by-design"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "domain": "theverge.com",
+          "title": "Meet the new tech laws of 2027",
+          "sourceLabel": "The Verge — AI",
+          "publishedAt": "2027-01-01T08:00:00-05:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "Digital Age Assurance Act (California DAAA)",
+      "proposalReason": "A new longlist candidate for tracking OS-layer age-signal approaches to minor protection online — a distinct regulatory mechanism worth watching as federal debate continues."
+    },
+    {
+      "id": "wasm-sandbox",
+      "label": "WebAssembly Sandbox",
+      "workingDef": "A sandboxing approach using WebAssembly (WASM) as the isolation boundary for untrusted code execution. Projects like unkernel compile a real Linux kernel to WASM, enabling lightweight micro-VM execution without full hardware emulation. Relevant to AI agent infrastructure as a low-cost, fast mechanism for isolating tool-use and code execution in agent harnesses.",
+      "clusters": [
+        "technical",
+        "security"
+      ],
+      "suggestedRels": [
+        "sandboxing",
+        "tool-use",
+        "agent"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+          "domain": "simonwillison.net",
+          "title": "unkernel",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-31T23:47:39+00:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "WebAssembly Sandbox (WASM-Based Isolation)",
+      "proposalReason": "A technically specific concept with growing relevance to agentic infrastructure — WASM-based isolation is a credible alternative to heavier sandboxing approaches and is attracting active development."
+    },
+    {
+      "id": "micro-vm",
+      "label": "Micro-VM",
+      "workingDef": "An extremely lightweight virtual machine abstraction — typically a minimal OS or kernel running in a restricted execution environment — designed for fast startup, low overhead, and strong isolation. Distinct from full-system emulation (which virtualises hardware) and from containers (which share a kernel). Projects like unkernel and Firecracker represent this pattern; increasingly relevant to serverless and agentic code-execution use cases.",
+      "clusters": [
+        "technical"
+      ],
+      "suggestedRels": [
+        "sandboxing",
+        "infrastructure"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+          "domain": "simonwillison.net",
+          "title": "unkernel",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-31T23:47:39+00:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "Micro-VM (Lightweight Virtual Machine)",
+      "proposalReason": "Micro-VMs are becoming a meaningful infrastructure primitive for safe code execution, especially in AI agent contexts where sandboxing is a hard requirement."
+    },
+    {
+      "id": "grok5",
+      "label": "Grok 5",
+      "workingDef": "Grok 5 is a 1.8 trillion parameter looped transformer model released by SpaceX Super Intelligence (formerly xAI/SpaceXSI) on 31 December 2026, trained on 100 trillion tokens using 220,000 NVIDIA GB300 GPUs over 11 days. The announcement was notable for disclosing hardware power utilization metrics (median rack at 86% of rated 136kW) and internal benchmarks on SpaceX and Tesla engineering tasks. Artificial Analysis scored it equal to Gemini 4 Neon, 25 points above predecessor Grok 4.7.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "grok",
+        "xai-co",
+        "training",
+        "parameters",
+        "frontier-model"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "domain": "simonwillison.net",
+          "title": "Grok 5 and River-1-Base",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-31T23:33:36+00:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "Grok 5 (SpaceX Super Intelligence)",
+      "nodeType": "product",
+      "proposalReason": "New named model release from a rebranded lab; worth tracking as a graph entry for the Grok product lineage."
+    },
+    {
+      "id": "river-1-base",
+      "label": "River-1-Base",
+      "workingDef": "River-1-Base is a 2.66 trillion-parameter (52.8B active) open-weight mixture-of-experts model with a 1M-token context window, released on 31 December 2026 by River, a new lab co-founded by Igor Babuschkin (previously a co-founder of xAI). Built by a team of four in approximately 60 days at a reported all-in cost of ~$7.5M. Released on Hugging Face under an open-weight licence requiring downstream models to carry 'River' in their name.",
+      "clusters": [
+        "models",
+        "companies"
+      ],
+      "suggestedRels": [
+        "open-weight",
+        "hugging-face",
+        "parameters",
+        "training",
+        "mixture-of-experts"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "domain": "simonwillison.net",
+          "title": "Grok 5 and River-1-Base",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-31T23:33:36+00:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "River-1-Base (River)",
+      "nodeType": "product",
+      "proposalReason": "New named model from a notable newcomer lab with unusual cost and compute transparency; worth tracking as a new graph entry."
+    },
+    {
+      "id": "spacex-super-intelligence",
+      "label": "SpaceX Super Intelligence",
+      "workingDef": "The rebranded name adopted in 2026 (Terms of Service updated October 12, 2026) for the AI lab previously known as xAI and briefly SpaceXSI. The renaming — which Simon Willison notes the company 'embraced the SI embarrassment' of — reflects a corporate rebrand tying the AI effort to SpaceX and Elon Musk's broader ventures. Develops and releases the Grok series of models.",
+      "clusters": [
+        "companies",
+        "models"
+      ],
+      "suggestedRels": [
+        "xai-co",
+        "grok",
+        "frontier-model"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "domain": "simonwillison.net",
+          "title": "Grok 5 and River-1-Base",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-31T23:33:36+00:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "SpaceX Super Intelligence (formerly xAI / SpaceXSI)",
+      "proposalReason": "A notable corporate rebrand with editorial relevance to tracking the organizational identity of the lab behind Grok."
+    },
+    {
+      "id": "looped-transformer",
+      "label": "Looped Transformer",
+      "workingDef": "An architectural variant of the transformer in which layers are applied iteratively in a loop rather than passed through strictly once per forward pass. Referenced in the Grok 5 announcement as a key architectural choice ('a 1.8 trillion parameter looped transformer model'). The looped design is related to recursive or iterative depth-expansion approaches and connects to test-time compute scaling research, but 'looped transformer' as a named architecture for a production frontier model is a relatively novel public disclosure.",
+      "clusters": [
+        "technical",
+        "models"
+      ],
+      "suggestedRels": [
+        "transformer",
+        "test-time-compute-scaling",
+        "parameters",
+        "reasoning-models"
+      ],
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "domain": "simonwillison.net",
+          "title": "Grok 5 and River-1-Base",
+          "sourceLabel": "Simon Willison's Weblog",
+          "publishedAt": "2026-12-31T23:33:36+00:00",
+          "firstSeen": "2027-01-01T23:15:32.850Z"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSourceCount": 1,
+      "dateFirstSeen": "2027-01-01T23:15:32.850Z",
+      "dateLastSeen": "2027-01-01T23:15:32.850Z",
+      "sz": 14,
+      "fullName": "Looped Transformer (Architecture)",
+      "proposalReason": "A named architectural term disclosed in a frontier model announcement; worth tracking to see if it becomes a stable label in the field."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T23:10:08.851Z",
-    "unreadCount": 9,
-    "totalCount": 473,
+    "generatedAt": "2027-01-01T23:15:32.850Z",
+    "unreadCount": 10,
+    "totalCount": 474,
     "note": "Notes for Nicole — Lexi's manager channel (spec §6). Mandatory entry types fire when their triggering condition is met; discretionary entries are observations Lexi thinks Nicole should see. Set status to 'read', 'actioned', or 'dismissed' as appropriate."
   },
   "entries": [
@@ -12416,6 +12416,26 @@
         "workingDef": "The pattern by which an AI agent searches for and selects tools, data sources, or capabilities at runtime — as opposed to having them hardcoded in a configuration or pre-loaded into the context window. ARD 1.0 is a protocol instantiation of this pattern. The approach reduces context bloat, enables agents to work with arbitrarily large tool catalogs, and allows new capabilities to be added without modifying agent code or retraining models.",
         "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
         "sourceLabel": "Hugging Face Blog"
+      },
+      "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
+    },
+    {
+      "id": "51d3a6199d5d066f",
+      "type": "contested_cluster_omission",
+      "writtenAt": "2027-01-01T23:15:32.850Z",
+      "runId": "67a19cc7-4982-4f61-a184-accf9d214e42",
+      "phase": 1,
+      "status": "unread",
+      "subject": "Contested cluster term added without naming the contestation: 'RAISE Act'",
+      "details": "The term 'RAISE Act' matches the contested-cluster pattern 'AI safety' (per spec §10), but the working definition does not appear to acknowledge that the term is contested or that different camps use it differently. Per spec §6 entry type 5, this requires review before any move toward graph promotion.",
+      "evidence": {
+        "entryId": "raise-act",
+        "label": "RAISE Act",
+        "fullName": "New York Responsible AI Safety and Education Act (RAISE Act)",
+        "matchedContestedTerm": "AI safety",
+        "workingDef": "New York's Responsible AI Safety and Education Act, requiring frontier AI model developers to develop and publish safety frameworks and to report major safety incidents to the state attorney general. The law was significantly narrowed from its original form before signing: the definition of 'frontier models' was tightened, developers with ≤$500 million in annual gross revenue were exempted, and civil penalties were reduced substantially. It is comparable in scope to California's Transparency in Frontier Artificial Intelligence Act (TFAIA/SB 53).",
+        "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "sourceLabel": "The Verge — AI"
       },
       "suggestedAction": "Either revise the working definition to name the contestation (who uses it to mean what), or confirm this term doesn't warrant the contested treatment in this case."
     }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T23:11:19.969Z",
-    "count": 22,
+    "generatedAt": "2027-01-01T23:17:39.708Z",
+    "count": 23,
     "note": "Lexi's email digests to Nicole. Written by build-digest.mjs; sentAt/messageId/thread written by the Worker (src/lexi-mail)."
   },
   "digests": [
@@ -1863,6 +1863,90 @@
       "waitingEarlier": 3,
       "thread": [],
       "subject": "1 item to review [Lexi D-20261231-f673]"
+    },
+    {
+      "id": "D-20270101-ff9d",
+      "createdAt": "2027-01-01T23:17:39.708Z",
+      "autoApplyHours": 72,
+      "autoApplyAt": "2027-01-04T23:17:39.708Z",
+      "sentAt": null,
+      "messageId": null,
+      "items": [
+        {
+          "n": 1,
+          "proposalId": "2c4d8d7a26509ca9",
+          "action": "edit_graph_def_substantive",
+          "kind": "edit",
+          "term": "xAI",
+          "termId": "xai-co",
+          "definition": "Elon Musk's AI lab, founded 2023, subsequently rebranded as SpaceX Super Intelligence (SpaceXSI). Creator of the Grok model series — Grok 5, released December 2026, is a 1.8 trillion parameter looped transformer trained on 100 trillion tokens across 220,000 NVIDIA GPUs. Models are integrated into X (formerly Twitter) and distinguished by real-time social data access.",
+          "previousDefinition": "Elon Musk's AI lab, founded 2023. Creator of Grok, integrated into X (formerly Twitter). Distinguished by real-time social data access.",
+          "sources": [
+            {
+              "label": "The Verge — AI, 2027-01-01T16:08:31-05:00: Plaud says a hacker may have accessed your private recordings and conversations The Verge — AI",
+              "url": null
+            },
+            {
+              "label": "The Verge — AI, 2027-01-01T11:56:47-05:00: Anthropic says it ‘unintentionally’ sent chat and location data to a third party The Verge — AI",
+              "url": null
+            }
+          ],
+          "nearest": {
+            "id": "xai-co",
+            "label": "xAI",
+            "relation": "same node being edited"
+          },
+          "rationale": "The Grok 5/River-1-Base source confirms xAI has been renamed SpaceX Super Intelligence (SpaceXSI) and that Grok 5 has launched with significant technical details. The current definition omits the rebrand and the latest model release, both material changes.",
+          "review": {
+            "verdict": "flag",
+            "summary": "The listed sources are unrelated Verge headlines (Plaud breach, Anthropic data leak), and the 'Grok 5/River-1-Base' source Lexi cites isn't provided, so none of the new claims can be verified: the SpaceXSI rebrand, the Grok 5 release date, the 1.8T looped transformer, 100T tokens and 220k GPUs. This is a substantive edit resting on unsupported facts and should not auto-apply.",
+            "flags": [
+              "sources_do_not_support",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "reviewer flagged it: sources do not support, other"
+        },
+        {
+          "n": 2,
+          "proposalId": "4d98c58dd592844e",
+          "action": "promote_to_graph",
+          "kind": "new_term",
+          "term": "Transparency in Frontier AI Act",
+          "termId": "transparency-in-frontier-ai-act",
+          "definition": "California legislation requiring frontier AI companies to disclose how they assess and manage catastrophic AI risks. Anthropic published a compliance framework in December 2025 specifically for this act. The law represents a state-level attempt to institutionalise mandatory safety disclosure for the most capable AI systems — an approach contested between those who see mandatory transparency as essential accountability infrastructure and those who argue it rewards well-resourced incumbents (who can produce compliance documents) over smaller actors, or that state-level patchwork regulation is inferior to federal or international frameworks.",
+          "previousDefinition": null,
+          "sources": [
+            {
+              "label": "Anthropic Newsroom: Policy",
+              "url": "https://www.anthropic.com/news/policy"
+            },
+            {
+              "label": "The Verge — AI: Meet the new tech laws of 2027",
+              "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+            }
+          ],
+          "nearest": {
+            "id": "frontier-ai-framework",
+            "label": "Frontier AI Framework",
+            "relation": "related: that node is the document this law (SB 53) requires"
+          },
+          "rationale": "2 sources, 2 independent (anthropic.com + theverge.com), 6d on longlist.",
+          "review": {
+            "verdict": "flag",
+            "summary": "Only the Anthropic excerpt uses the term. The Verge excerpt is cut off before it mentions the act, so there is not two-source support. The definition also omits that this is SB 53, the name the graph already uses in frontier-ai-framework and critical-safety-incident. It centres on Anthropic's compliance post rather than the law's substance (passage and effective dates, reporting duties), and the alias 'California Frontier AI Disclosure Law' appears to be invented.",
+            "flags": [
+              "sources_do_not_support",
+              "other"
+            ]
+          },
+          "tier": "nicole",
+          "tierReason": "contested cluster (§10: frontier model)"
+        }
+      ],
+      "waitingEarlier": 4,
+      "thread": []
     }
   ]
 }

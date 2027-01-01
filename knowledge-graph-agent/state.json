@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-31T23:10:08.851Z",
-  "reviewCursor": 454,
+  "lastRunAt": "2027-01-01T23:15:32.850Z",
+  "reviewCursor": 1,
   "seenArticles": {
     "93a049d060bc295b": {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next/",
@@ -2233,13 +2233,49 @@
       "title": "2026’s biggest power play",
       "publishedAt": "2026-12-31T07:00:00-05:00",
       "seenAt": "2026-12-31T23:10:08.851Z"
+    },
+    "51d23a277cd237a0": {
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "publishedAt": "2027-01-01T16:08:31-05:00",
+      "seenAt": "2027-01-01T23:15:32.850Z"
+    },
+    "953292800cf8febc": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "publishedAt": "2027-01-01T11:56:47-05:00",
+      "seenAt": "2027-01-01T23:15:32.850Z"
+    },
+    "c6fd94d5401c2a25": {
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "title": "Meet the new tech laws of 2027",
+      "publishedAt": "2027-01-01T08:00:00-05:00",
+      "seenAt": "2027-01-01T23:15:32.850Z"
+    },
+    "c530fce9a48a9259": {
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "title": "A quote from Ben Collins",
+      "publishedAt": "2027-01-01T01:39:12+00:00",
+      "seenAt": "2027-01-01T23:15:32.850Z"
+    },
+    "7e12399281ecf091": {
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "title": "unkernel",
+      "publishedAt": "2026-12-31T23:47:39+00:00",
+      "seenAt": "2027-01-01T23:15:32.850Z"
+    },
+    "3c8da843a2a499da": {
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "title": "Grok 5 and River-1-Base",
+      "publishedAt": "2026-12-31T23:33:36+00:00",
+      "seenAt": "2027-01-01T23:15:32.850Z"
     }
   },
   "nodeReviews": {
     "a2a": {
-      "lastReviewedAt": "2026-05-18T19:43:41.150Z",
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
       "status": "keep",
-      "reason": "Definition is consistent with known facts about Google's A2A protocol. No source material contradicts it. The Anthropic/Stainless acquisition excerpt reinforces the importance of agent connectivity but does not change the A2A definition."
+      "reason": "No source material addresses Google's A2A protocol or agent-to-agent communication standards. Definition stands."
     },
     "abstraction": {
       "lastReviewedAt": "2026-05-18T19:43:41.150Z",
@@ -3222,29 +3258,29 @@
       "reason": "No source material addresses AI-discovered vulnerabilities, zero-days, or security patching pipelines."
     },
     "work-iq": {
-      "lastReviewedAt": "2026-05-18T19:43:41.150Z",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses Microsoft Copilot Cowork or the Work IQ concept."
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
+      "status": "keep",
+      "reason": "No source material touches Microsoft's Work IQ or Copilot Cowork concepts. Definition stands."
     },
     "workflow": {
-      "lastReviewedAt": "2026-05-18T19:43:41.150Z",
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
       "status": "keep",
-      "reason": "Definition is a stable conceptual description. No source material contradicts or meaningfully expands it."
+      "reason": "No source material addresses the definition of workflows in AI contexts. Definition stands."
     },
     "wrapper": {
-      "lastReviewedAt": "2026-05-18T19:43:41.150Z",
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
       "status": "keep",
-      "reason": "Definition is a stable industry-usage description. No source material contradicts or expands it."
+      "reason": "No source material addresses the wrapper/harness distinction or AI product moats. Definition stands."
     },
     "xai-co": {
-      "lastReviewedAt": "2026-05-18T19:43:41.150Z",
-      "status": "keep",
-      "reason": "No source material updates the foundational facts about xAI. The Simon Willison blog mentions an 'xAI/Anthropic data center deal' in a sidebar link title but provides no substantive excerpt to justify a revision."
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
+      "status": "refresh",
+      "reason": "The Grok 5/River-1-Base source confirms xAI has been renamed SpaceX Super Intelligence (SpaceXSI) and that Grok 5 has launched with significant technical details. The current definition omits the rebrand and the latest model release, both material changes."
     },
     "zero-day": {
-      "lastReviewedAt": "2026-05-18T19:43:41.150Z",
-      "status": "insufficient_evidence",
-      "reason": "No source material addresses Claude Mythos Preview or its zero-day findings. The specific claims cannot be verified or updated from the provided excerpts."
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
+      "status": "keep",
+      "reason": "No source material addresses zero-day vulnerabilities or AI security research. Definition stands."
     },
     "ai-accelerator": {
       "lastReviewedAt": "2026-05-29T20:24:10.894Z",
@@ -4105,6 +4141,26 @@
       "lastReviewedAt": "2026-12-31T23:10:08.851Z",
       "status": "keep",
       "reason": "No source material addresses speech recognition metrics or word error rate."
+    },
+    "workslop": {
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
+      "status": "keep",
+      "reason": "No source material references workslop, the BetterUp/Stanford research, or AI-generated low-quality work. Definition stands."
+    },
+    "world-models": {
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
+      "status": "keep",
+      "reason": "No source material addresses world models, generative simulation, or JEPA. Definition stands."
+    },
+    "yolo-mode": {
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
+      "status": "keep",
+      "reason": "No source material addresses YOLO mode or coding agent permissions. Definition stands."
+    },
+    "zombie-internet": {
+      "lastReviewedAt": "2027-01-01T23:15:32.850Z",
+      "status": "keep",
+      "reason": "No source material references the zombie internet concept or agent-generated content loops. Definition stands."
     }
   }
 }
